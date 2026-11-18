@@ -79,11 +79,17 @@ const config: Config = {
           "0%": { backgroundPosition: "50% 50%, 50% 50%" },
           "100%": { backgroundPosition: "350% 50%, 350% 50%" },
         },
+        // The list is rendered twice, so -50% lands on an identical frame.
+        marquee: {
+          "0%": { transform: "translateX(0)" },
+          "100%": { transform: "translateX(-50%)" },
+        },
       },
       animation: {
         "footer-shine": "footer-shine 14s ease-in-out infinite",
         floatChart: "floatChart 6s ease-in-out infinite",
         aurora: "aurora 60s linear infinite",
+        marquee: "marquee 46s linear infinite",
       },
     },
   },
