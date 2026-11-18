@@ -43,19 +43,19 @@ export const automationMedia = {
 
 export const automationHero = {
   label: "Automation & Robotics",
-  headline: "Automation Built for Real Operations.",
-  accent: "Tested on the Floor.",
+  headline: "We Design and Build the Equipment",
+  accent: "That Runs Our Own Line.",
   intro:
-    "We develop and customize automation equipment for selected mobile-device refurbishment processes, combining engineering know-how with hands-on operations experience. We also support AMR robots used for material movement within our facility.",
-  primary: { label: "Discuss Your Project", href: "/contact" },
-  secondary: { label: "View Applications", href: "#application-areas" },
+    "ITS engineers automation equipment for mobile-device refurbishment processes and runs it in its own facility every day. The same team takes on custom equipment work: tell us the process and we will specify, design and build for it.",
+  primary: { label: "Discuss a Custom Build", href: "/contact" },
+  secondary: { label: "See Our Equipment", href: "#equipment" },
 };
 
 export const automationCapabilities = {
   label: "Our Capabilities",
-  title: "Practical Automation, Built Around the Process.",
+  title: "What Our Engineers Can Build.",
   intro:
-    "Focused technical solutions informed by day-to-day refurbishment operations—not a claim to automate entire warehouses.",
+    "Five technical capabilities, each proven on our own refurbishment line before it is offered to anyone else. We are not a general warehouse-automation integrator.",
   cards: [
     {
       key: "custom",
@@ -151,6 +151,39 @@ export const automationEquipment = {
       alt: "Front view of the ITS Auto Screw Machine with two operator screens",
     },
   ],
+} as const;
+
+/** Custom equipment consulting: the offer the owner wants emphasized.
+ *  TODO(owner): confirm the four stages and what ITS will commit to. */
+export const automationConsulting = {
+  label: "Custom Equipment Consulting",
+  title: "Bring Us a Process. We Will Engineer the Machine.",
+  intro:
+    "Our engineers are available for custom equipment work beyond our own line. We start from the process, not from a catalogue.",
+  steps: [
+    {
+      key: "assess",
+      title: "Process Assessment",
+      description: "We study the actual step: cycle time, handling, tolerances and where the variability comes from.",
+    },
+    {
+      key: "specify",
+      title: "Specification",
+      description: "We define what the equipment must do, what it will not do, and how it fits the line around it.",
+    },
+    {
+      key: "build",
+      title: "Design & Build",
+      description: "Mechanical design, fixtures, controls and testing systems, built and bench-tested before install.",
+    },
+    {
+      key: "support",
+      title: "Integration & Service",
+      description: "Installation, operator handover, troubleshooting and ongoing technical service within the agreed scope.",
+    },
+  ],
+  note: "Scope, timeline and cost are set per project. Tell us the process you want to automate.",
+  cta: { label: "Start a Conversation", href: "/contact" },
 } as const;
 
 export const automationClosing = {

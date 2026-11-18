@@ -10,9 +10,9 @@ import GlobalBusinessTrustSection from "@/components/services/global-business-su
 import WhyChooseITSGlobal from "@/components/services/global-business-support/WhyChooseITSGlobal";
 
 export const metadata: Metadata = {
-  title: "U.S. Market Entry & Business Support",
+  title: "U.S. Market Entry | Launch in Texas With an Operating Team",
   description:
-    "U.S. market entry partner for Korean companies — workforce deployment, facility setup, manufacturing launch and bilingual coordination from Dallas, Texas.",
+    "ITS is headquartered in Plano, Texas and runs workforce and site operations here daily. Korean and global companies entering the U.S. get that expertise and an existing bilingual talent pool from day one.",
   alternates: { canonical: "/services/global-business-support" },
 };
 

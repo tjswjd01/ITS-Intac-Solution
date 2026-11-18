@@ -133,7 +133,7 @@ export default function GlobalBusinessServices() {
   return (
     <section
       id="what-we-support"
-      className="border-t border-[#E3E5E8] bg-[#F5F6F8] py-16 md:py-20 lg:py-24"
+      className="border-t border-[#E3E5E8] bg-white py-16 md:py-20 lg:py-24"
     >
       <div className="mx-auto w-full min-w-0 max-w-[1280px] px-5 sm:px-6 lg:px-8">
         <GlobalSectionHeader

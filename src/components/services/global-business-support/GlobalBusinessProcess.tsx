@@ -97,7 +97,7 @@ export default function GlobalBusinessProcess() {
   return (
     <section
       id="global-business-process"
-      className="border-t bg-[#F5F6F8] py-16 md:py-20 lg:py-24"
+      className="border-t bg-white py-16 md:py-20 lg:py-24"
       style={{ borderColor: GBS_BORDER }}
     >
       <div className="mx-auto w-full min-w-0 max-w-[1200px] px-5 sm:px-6 lg:px-8">

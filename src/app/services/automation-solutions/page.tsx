@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 
 import Header from "@/components/Header";
 import AutomationCapabilities from "@/components/services/automation-solutions/AutomationCapabilities";
+import AutomationConsulting from "@/components/services/automation-solutions/AutomationConsulting";
 import AutomationEquipment from "@/components/services/automation-solutions/AutomationEquipment";
 import AutomationFeaturedAmr from "@/components/services/automation-solutions/AutomationFeaturedAmr";
 import AutomationHeroV2 from "@/components/services/automation-solutions/AutomationHeroV2";
@@ -10,9 +11,9 @@ import { automationClosing } from "@/components/services/automation-solutions/au
 import { CtaBanner } from "@/components/site/primitives";
 
 export const metadata: Metadata = {
-  title: "Automation & Robotics",
+  title: "Automation & Robotics | Equipment We Engineer and Run",
   description:
-    "ITS develops and customizes automation equipment for mobile-device refurbishment processes and supports AMR robots used for material movement within its facility.",
+    "ITS designs and builds automation equipment for mobile-device refurbishment and runs it on its own line. Our engineers also take on custom equipment work: bring the process, we specify, design and build for it.",
   alternates: { canonical: "/services/automation-solutions" },
 };
 
@@ -28,6 +29,8 @@ export default function AutomationSolutionsPage() {
       <AutomationEquipment />
 
       <AutomationFeaturedAmr />
+
+      <AutomationConsulting />
 
       <AutomationApplicationAreas />
 

@@ -187,7 +187,7 @@ export default function GlobalBusinessIntro() {
   return (
     <section
       id="global-business-intro"
-      className="border-t border-black/[0.06] bg-white py-16 md:py-20 lg:py-[120px]"
+      className="border-t border-black/[0.06] bg-[#F5F6F8] py-16 md:py-20 lg:py-[120px]"
     >
       <div className="mx-auto w-full min-w-0 max-w-[1280px] px-5 sm:px-6 lg:px-8">
         <div className="grid w-full min-w-0 grid-cols-1 gap-10 lg:grid-cols-[0.95fr_0.8fr_1fr] lg:items-center lg:gap-12">
@@ -231,7 +231,7 @@ export default function GlobalBusinessIntro() {
               className="mt-5 text-[clamp(1.75rem,4vw,2.65rem)] font-medium leading-[1.08] tracking-[-0.04em]"
               style={{ color: GBS_HEADING }}
             >
-              Beyond Staffing
+              We Are Already Operating Here
             </h2>
 
             <div className="mt-6 space-y-4">
@@ -239,8 +239,10 @@ export default function GlobalBusinessIntro() {
                 className="text-[15px] leading-[1.8] md:text-base"
                 style={{ color: GBS_BODY }}
               >
-                Expanding into the United States requires more than hiring
-                employees.
+                ITS is headquartered in Plano, Texas, and runs workforce and
+                site operations here every day. A company entering the U.S.
+                market gets a partner that has already solved the problems it
+                is about to meet.
               </p>
               <p
                 className="text-[15px] leading-[1.8] md:text-base"

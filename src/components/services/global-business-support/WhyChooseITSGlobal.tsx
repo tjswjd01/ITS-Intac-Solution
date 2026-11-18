@@ -14,7 +14,6 @@ import {
   Globe2,
   Headset,
   MapPin,
-  Quote,
   Settings2,
   UserPlus,
   Users,
@@ -257,7 +256,7 @@ export default function WhyChooseITSGlobal() {
   return (
     <section
       id="why-choose-its-global"
-      className="border-t bg-white py-16 lg:py-20"
+      className="border-t bg-[#F5F6F8] py-16 lg:py-20"
       style={{ borderColor: GBS_BORDER }}
     >
       <div className="mx-auto w-full min-w-0 max-w-[1280px] px-5 sm:px-6 lg:px-8">
@@ -339,27 +338,29 @@ export default function WhyChooseITSGlobal() {
             className="relative lg:border-l lg:pl-10"
             style={{ borderColor: GBS_BORDER }}
           >
-            <Quote
-              className="h-9 w-9"
+            <h3
+              className="text-[14px] font-bold uppercase tracking-[0.16em]"
               style={{ color: GBS_ACCENT }}
-              aria-hidden
-            />
+            >
+              The Pool We Start From
+            </h3>
 
-            <blockquote className="mt-4">
-              <p
-                className="text-[15px] leading-[1.75] md:text-base"
-                style={{ color: GBS_BODY }}
-              >
-                ITS serves as a trusted local operational partner for Korean
-                companies entering the U.S. market.
-              </p>
-              <footer
-                className="mt-4 text-[13px]"
-                style={{ color: GBS_BODY }}
-              >
-                — Korean Manufacturing Client
-              </footer>
-            </blockquote>
+            <p
+              className="mt-5 text-[15px] leading-[1.8] md:text-base"
+              style={{ color: GBS_BODY }}
+            >
+              A U.S. launch does not start from an empty list. ITS recruits in
+              this market continuously, so the bilingual managers, engineers and
+              operational staff a new site needs come from a pool we already
+              know and have already placed.
+            </p>
+
+            <p
+              className="mt-4 text-[15px] leading-[1.8] md:text-base"
+              style={{ color: GBS_BODY }}
+            >
+              The same team then stays on to run the site, or hands it to yours.
+            </p>
           </div>
         </motion.div>
       </div>

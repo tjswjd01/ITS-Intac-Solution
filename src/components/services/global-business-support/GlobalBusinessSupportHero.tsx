@@ -77,8 +77,8 @@ export default function GlobalBusinessSupportHero() {
             transition={{ duration: 0.55, ease: entranceEase }}
             className="flex items-center justify-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#566173]"
           >
-            <span className="h-2 w-2 rounded-full bg-[#566173]" />
-            Global Business Support
+            <span className="h-2 w-2 rounded-full bg-its-coral" />
+            U.S. Market Entry
           </motion.p>
 
           {/* Headline */}
@@ -101,7 +101,7 @@ export default function GlobalBusinessSupportHero() {
                 lg:text-[clamp(2.4rem,4vw,4rem)]
               "
             >
-              U.S. Market Entry
+              Launch in Texas with a
             </motion.span>
 
             <motion.span
@@ -126,7 +126,7 @@ export default function GlobalBusinessSupportHero() {
                 lg:text-[clamp(2.8rem,4.4vw,4.65rem)]
               "
             >
-              &amp; Workforce Setup
+              Team That Already Runs One.
             </motion.span>
           </h1>
 
