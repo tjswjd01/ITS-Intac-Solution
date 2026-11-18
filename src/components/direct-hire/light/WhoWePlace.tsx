@@ -14,10 +14,10 @@ const tierIcons: Record<(typeof placement.tiers)[number]["key"], LucideIcon> = {
  *  with the functions ITS recruits for. */
 export default function WhoWePlace() {
   return (
-    <section id="specializations" aria-labelledby="placement-heading" className="bg-white py-16 md:py-24">
+    <section id="specializations" aria-labelledby="placement-heading" className="bg-its-offwhite py-16 md:py-24">
       <div className="layout-container">
         <div className="max-w-[640px]">
-          <Eyebrow rule index={1}>{placement.label}</Eyebrow>
+          <Eyebrow rule index={2}>{placement.label}</Eyebrow>
           <h2
             id="placement-heading"
             className="mt-5 text-[clamp(1.9rem,3.4vw,2.75rem)] font-semibold leading-[1.1] tracking-[-0.035em] text-its-navy"

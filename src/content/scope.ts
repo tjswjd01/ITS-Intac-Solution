@@ -39,17 +39,18 @@ export type ScopeModel = {
 
 export const scopeModels: ScopeModel[] = [
   {
-    key: "direct-hire",
-    title: "Direct Hire",
-    summary: "You employ the hire.",
-    href: "/services/direct-hire",
+    key: "managed-operations",
+    title: "Managed Operations",
+    summary: "ITS runs the operation.",
+    href: "/services/operations",
+    widest: true,
     owners: {
       recruiting: "its",
-      employment: "client",
-      supervision: "client",
-      process: "client",
-      equipment: "n/a",
-      reporting: "n/a",
+      employment: "its",
+      supervision: "its",
+      process: "its",
+      equipment: "its",
+      reporting: "its",
     },
   },
   {
@@ -67,18 +68,17 @@ export const scopeModels: ScopeModel[] = [
     },
   },
   {
-    key: "managed-operations",
-    title: "Managed Operations",
-    summary: "ITS runs the operation.",
-    href: "/services/operations",
-    widest: true,
+    key: "direct-hire",
+    title: "Direct Hire",
+    summary: "You employ the hire.",
+    href: "/services/direct-hire",
     owners: {
       recruiting: "its",
-      employment: "its",
-      supervision: "its",
-      process: "its",
-      equipment: "its",
-      reporting: "its",
+      employment: "client",
+      supervision: "client",
+      process: "client",
+      equipment: "n/a",
+      reporting: "n/a",
     },
   },
 ];
@@ -93,7 +93,7 @@ export const ownerLabel: Record<Owner, string> = {
 export const scopeSection = {
   eyebrow: "How Much We Take On",
   title: "You Decide Where Your Work Ends.",
-  copy: "The three engagement models differ in one thing: how much of the operation ITS carries. Start anywhere on this table and move right as the need grows.",
+  copy: "The three engagement models differ in one thing: how much of the operation ITS carries. Start wherever you are today and move left as you hand over more.",
   footnote:
     "Supervision under Staffing depends on the assignment and contract. Managed Operations covers the scope agreed for the engagement.",
   cta: { label: "Talk Through Your Scope", href: "/contact" },

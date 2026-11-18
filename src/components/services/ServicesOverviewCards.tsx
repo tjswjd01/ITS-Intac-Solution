@@ -43,33 +43,33 @@ type CategoryCard = {
 const categoryCards: CategoryCard[] = [
   {
     number: "01",
-    title: "Direct Hire",
+    title: "Managed Operations",
     description:
-      "Executive, professional, technical and bilingual talent acquisition. Your company employs the hire.",
-    href: "/services/direct-hire",
-    exploreLabel: "Explore Direct Hire",
-    image: "/images/global-business-support/korean-business-meeting.jpg",
+      "Engineering-led management of people, processes, quality and KPIs within a defined, contracted scope.",
+    href: "/services/operations",
+    exploreLabel: "Explore Managed Operations",
+    image: "/images/its-hhp.png",
     subServices: [
       {
-        title: "Executive & Professional Search",
+        title: "Site & Process Management",
         description:
-          "Leaders, managers, finance, supply chain and HR professionals.",
-        icon: UserPlus,
-        href: "/services/direct-hire",
+          "Production and process oversight led by technical managers.",
+        icon: Workflow,
+        href: "/services/operations",
       },
       {
-        title: "Engineering & Technical Recruiting",
+        title: "Quality & KPI Control",
         description:
-          "Equipment and field service engineers, technicians and specialists.",
-        icon: Cog,
-        href: "/services/direct-hire",
+          "Quality, productivity and cost tracked against agreed KPIs.",
+        icon: ShieldCheck,
+        href: "/services/operations",
       },
       {
-        title: "Korean–English Bilingual Talent",
+        title: "Mobile Device Refurbishment",
         description:
-          "Professionals who work across Korean headquarters and U.S. teams.",
-        icon: Languages,
-        href: "/services/direct-hire",
+          "Repair, testing, grading and packaging operations as a working example.",
+        icon: Smartphone,
+        href: "/services/operations",
       },
     ],
   },
@@ -107,33 +107,33 @@ const categoryCards: CategoryCard[] = [
   },
   {
     number: "03",
-    title: "Managed Operations",
+    title: "Direct Hire",
     description:
-      "Engineering-led management of people, processes, quality and KPIs within a defined, contracted scope.",
-    href: "/services/operations",
-    exploreLabel: "Explore Managed Operations",
-    image: "/images/its-hhp.png",
+      "Executive, professional, technical and bilingual talent acquisition. Your company employs the hire.",
+    href: "/services/direct-hire",
+    exploreLabel: "Explore Direct Hire",
+    image: "/images/global-business-support/korean-business-meeting.jpg",
     subServices: [
       {
-        title: "Site & Process Management",
+        title: "Executive & Professional Search",
         description:
-          "Production and process oversight led by technical managers.",
-        icon: Workflow,
-        href: "/services/operations",
+          "Leaders, managers, finance, supply chain and HR professionals.",
+        icon: UserPlus,
+        href: "/services/direct-hire",
       },
       {
-        title: "Quality & KPI Control",
+        title: "Engineering & Technical Recruiting",
         description:
-          "Quality, productivity and cost tracked against agreed KPIs.",
-        icon: ShieldCheck,
-        href: "/services/operations",
+          "Equipment and field service engineers, technicians and specialists.",
+        icon: Cog,
+        href: "/services/direct-hire",
       },
       {
-        title: "Mobile Device Refurbishment",
+        title: "Korean–English Bilingual Talent",
         description:
-          "Repair, testing, grading and packaging operations as a working example.",
-        icon: Smartphone,
-        href: "/services/operations",
+          "Professionals who work across Korean headquarters and U.S. teams.",
+        icon: Languages,
+        href: "/services/direct-hire",
       },
     ],
   },
@@ -301,7 +301,7 @@ export default function ServicesOverviewCards() {
           </Eyebrow>
 
           <h2 className="section-title mx-auto mt-5 max-w-[760px]">
-            Five solutions, from a single hire to a fully managed operation.
+            Five solutions, from a fully managed operation down to a single hire.
           </h2>
 
           <p className="section-copy mx-auto mt-6 max-w-2xl">

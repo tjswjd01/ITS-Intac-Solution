@@ -108,7 +108,7 @@ export default function IndustrySupportAreas() {
   return (
     <section
       id="industry-support"
-      className="section-shell border-t border-black/[0.06] bg-white"
+      className="section-shell border-t border-black/[0.06] bg-[#F5F6F8]"
     >
       <div className="layout-container">
         <OperationsSectionHeader

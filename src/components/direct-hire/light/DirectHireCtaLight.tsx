@@ -9,9 +9,9 @@ import { ctaV3 } from "@/content/directHire";
  *  three plain points instead of a form (the site has no form backend yet). */
 export default function DirectHireCtaLight() {
   return (
-    <section aria-labelledby="direct-hire-cta-heading" className="bg-white py-16 md:py-24">
+    <section aria-labelledby="direct-hire-cta-heading" className="bg-its-offwhite py-16 md:py-24">
       <div className="layout-container">
-        <div className="grid gap-10 rounded-[28px] border border-its-line bg-its-offwhite px-7 py-10 sm:px-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:items-center lg:px-14 lg:py-14">
+        <div className="grid gap-10 rounded-[28px] border border-its-line bg-white px-7 py-10 sm:px-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:items-center lg:px-14 lg:py-14">
           <div>
             <Eyebrow rule>{ctaV3.label}</Eyebrow>
             <h2

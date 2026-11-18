@@ -1,18 +1,18 @@
 import type { Metadata } from "next";
 
 import Header from "@/components/Header";
+import ScopeSplit from "@/components/site/ScopeSplit";
 import CompaniesWeSupport from "@/components/services/workforce-solutions/CompaniesWeSupport";
 import IndustrySupportAreas from "@/components/services/workforce-solutions/IndustrySupportAreas";
 import IssuePreventionVisibility from "@/components/services/workforce-solutions/IssuePreventionVisibility";
-import ProfessionalManagementInfrastructure from "@/components/services/workforce-solutions/ProfessionalManagementInfrastructure";
 import WorkforceAdvantage from "@/components/services/workforce-solutions/WorkforceAdvantage";
 import WorkforceCTA from "@/components/services/workforce-solutions/WorkforceCTA";
 import WorkforceSolutionsHero from "@/components/services/workforce-solutions/WorkforceSolutionsHero";
 
 export const metadata: Metadata = {
-  title: "Managed Workforce Solutions",
+  title: "Staffing & Workforce | We Employ, Manage and Report",
   description:
-    "Scalable workforce programs for warehouse, refurbishment, quality assurance and operational environments — beyond staffing, these are managed operations.",
+    "ITS is the employer of record: we recruit, employ and administer the workforce and report on it, while your team keeps the process and the work direction set by the contract.",
   alternates: { canonical: "/services/workforce-solutions" },
 };
 
@@ -23,9 +23,15 @@ export default function WorkforceSolutionsPage() {
 
       <WorkforceSolutionsHero />
 
-      <WorkforceAdvantage />
+      <ScopeSplit
+        modelKey="staffing"
+        index={1}
+        eyebrow="What We Take On"
+        title="We Employ the Workforce. You Keep the Work."
+        copy="Under Staffing, ITS is the employer of record and carries everything that comes with employing people. Your team keeps the process and the output. Day-to-day work direction depends on the assignment and contract."
+      />
 
-      <ProfessionalManagementInfrastructure />
+      <WorkforceAdvantage />
 
       <IssuePreventionVisibility />
 

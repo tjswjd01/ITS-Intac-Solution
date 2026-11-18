@@ -46,13 +46,13 @@ export const solutions: {
   alt: string;
 }[] = [
   {
-    key: "direct-hire",
-    title: "Direct Hire",
+    key: "managed-operations",
+    title: "Managed Operations",
     description:
-      "Targeted executive, professional, technical, and bilingual recruiting for long-term roles.",
-    href: "/services/direct-hire",
-    image: "/images/who-team.jpeg",
-    alt: "Team members at work on an ITS operations floor",
+      "Engineering-led management of workforce, processes, technical operations, quality, and KPIs.",
+    href: "/services/operations",
+    image: "/images/its-hhp.png",
+    alt: "Technicians at repair stations on an ITS-run line",
   },
   {
     key: "staffing",
@@ -64,13 +64,13 @@ export const solutions: {
     alt: "Warehouse floor with pallets staged for handling",
   },
   {
-    key: "managed-operations",
-    title: "Managed Operations",
+    key: "direct-hire",
+    title: "Direct Hire",
     description:
-      "Engineering-led management of workforce, processes, technical operations, quality, and KPIs.",
-    href: "/services/operations",
-    image: "/images/its-hhp.png",
-    alt: "Technicians at repair stations on an ITS-run line",
+      "Targeted executive, professional, technical, and bilingual recruiting for long-term roles.",
+    href: "/services/direct-hire",
+    image: "/images/who-team.jpeg",
+    alt: "Team members at work on an ITS operations floor",
   },
   {
     key: "automation",

@@ -91,7 +91,7 @@ export default function IssuePreventionVisibility() {
   return (
     <section
       id="issue-prevention"
-      className="section-shell border-t border-black/[0.06] bg-[#F5F6F8]"
+      className="section-shell border-t border-black/[0.06] bg-white"
     >
       <div className="layout-container">
         <div className="grid w-full min-w-0 gap-10 lg:grid-cols-[0.42fr_0.58fr] lg:items-start lg:gap-12 xl:gap-16">

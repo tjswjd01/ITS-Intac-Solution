@@ -6,11 +6,11 @@ import { processV3 } from "@/content/directHire";
  *  highlighted card, matching the deck's emphasis. */
 export default function ProcessTimeline() {
   return (
-    <section id="process" aria-labelledby="process-heading" className="scroll-mt-24 bg-its-offwhite py-16 md:py-24">
+    <section id="process" aria-labelledby="process-heading" className="scroll-mt-24 bg-white py-16 md:py-24">
       <div className="layout-container">
         <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.9fr)] lg:items-end lg:gap-16">
           <div>
-            <Eyebrow rule index={2}>{processV3.label}</Eyebrow>
+            <Eyebrow rule index={3}>{processV3.label}</Eyebrow>
             <h2
               id="process-heading"
               className="mt-5 max-w-[560px] text-[clamp(1.9rem,3.4vw,2.75rem)] font-semibold leading-[1.1] tracking-[-0.035em] text-its-navy"

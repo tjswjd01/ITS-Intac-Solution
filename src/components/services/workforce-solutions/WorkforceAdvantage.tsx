@@ -63,7 +63,7 @@ export default function WorkforceAdvantage() {
       <div className="layout-container">
         <OperationsSectionHeader
           eyebrow="Workforce Advantage"
-          title="Operational advantages that go beyond staffing coverage."
+          title="What changes when one partner employs the whole team."
           description="ITS workforce programs are designed to help teams operate with greater visibility, accountability, and consistency — delivering outcomes that basic staffing alone cannot provide."
           descriptionClassName="max-w-3xl"
           eyebrowTone="black"

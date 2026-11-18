@@ -13,11 +13,11 @@ const supportingIcons: Record<(typeof whyIts.supporting)[number]["key"], LucideI
  *  supporting points in a divided row. */
 export default function WhyItsLight() {
   return (
-    <section aria-labelledby="why-heading" className="bg-its-offwhite py-16 md:py-24">
+    <section aria-labelledby="why-heading" className="bg-white py-16 md:py-24">
       <div className="layout-container">
         <div className="grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16">
           <div className="lg:sticky lg:top-32 lg:self-start">
-            <Eyebrow rule index={4}>{whyIts.label}</Eyebrow>
+            <Eyebrow rule index={5}>{whyIts.label}</Eyebrow>
             <h2
               id="why-heading"
               className="mt-5 max-w-[420px] text-[clamp(1.9rem,3.4vw,2.75rem)] font-semibold leading-[1.1] tracking-[-0.035em] text-its-navy"

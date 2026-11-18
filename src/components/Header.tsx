@@ -20,9 +20,9 @@ const navItems = [
 
 const solutionItems: NavDropdownItem[] = [
   {
-    label: "Direct Hire",
-    subtext: "Executive, professional, technical and bilingual talent.",
-    href: "/services/direct-hire",
+    label: "Managed Operations",
+    subtext: "Engineering-led management of people, processes, quality and KPIs.",
+    href: "/services/operations",
   },
   {
     label: "Staffing & Workforce",
@@ -30,9 +30,9 @@ const solutionItems: NavDropdownItem[] = [
     href: "/services/workforce-solutions",
   },
   {
-    label: "Managed Operations",
-    subtext: "Engineering-led management of people, processes, quality and KPIs.",
-    href: "/services/operations",
+    label: "Direct Hire",
+    subtext: "Executive, professional, technical and bilingual talent.",
+    href: "/services/direct-hire",
   },
   {
     label: "Automation & Robotics",

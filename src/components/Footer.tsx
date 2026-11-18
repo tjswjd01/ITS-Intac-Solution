@@ -9,9 +9,9 @@ const companyLinks = [
 ];
 
 const serviceLinks = [
-  { label: "Direct Hire", href: "/services/direct-hire" },
-  { label: "Staffing & Workforce", href: "/services/workforce-solutions" },
   { label: "Managed Operations", href: "/services/operations" },
+  { label: "Staffing & Workforce", href: "/services/workforce-solutions" },
+  { label: "Direct Hire", href: "/services/direct-hire" },
   { label: "Automation & Robotics", href: "/services/automation-solutions" },
   { label: "U.S. Market Entry", href: "/services/global-business-support" },
   { label: "All Solutions", href: "/services" },

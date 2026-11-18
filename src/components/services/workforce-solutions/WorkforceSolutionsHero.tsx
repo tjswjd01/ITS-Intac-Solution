@@ -32,7 +32,7 @@ export default function WorkforceSolutionsHero() {
   return (
     <section
       id="hero"
-      className="relative overflow-hidden border-b border-black/[0.06] bg-white pt-28 pb-14 sm:pt-32 sm:pb-16 md:pb-20 lg:pt-36 lg:pb-24"
+      className="relative overflow-hidden border-b border-black/[0.06] bg-its-offwhite pt-28 pb-14 sm:pt-32 sm:pb-16 md:pb-20 lg:pt-36 lg:pb-24"
     >
       <div className="pointer-events-none absolute inset-0 z-0" aria-hidden>
         <GridPattern
@@ -46,12 +46,12 @@ export default function WorkforceSolutionsHero() {
         <div className="mx-auto flex w-full min-w-0 max-w-5xl flex-col items-center justify-center text-center lg:max-w-6xl">
           <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-its-coral-ink">
             <span className="h-2 w-2 rounded-full bg-its-coral" aria-hidden />
-            Beyond staffing. Managed workforce operations.
+            Staffing & Workforce
           </p>
 
           <h1 className="mt-6 w-full">
             <span className="block text-[clamp(1.5rem,5.5vw,2.75rem)] font-medium leading-[1.2] tracking-[-0.04em] text-[#14243D] lg:whitespace-nowrap">
-              Warehouse staffing and managed workforce solutions.
+              We employ the workforce. You keep the work.
             </span>
 
             <span
