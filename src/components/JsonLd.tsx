@@ -6,7 +6,7 @@ const ORG = {
   alternateName: "ITS",
   url: "https://www.intacsolution.com/",
   description:
-    "INTAC Solution (ITS) provides direct hire recruiting, staffing and workforce management, engineering-led managed operations, refurbishment-process automation and U.S. market entry support for Korean and global companies in the United States.",
+    "INTAC Solution (ITS) provides total workforce and operations management for Korean and global companies in the United States, taking on as much of a client's operation as the engagement calls for: from recruiting a single hire to employing the workforce, supervising the site, and running process, quality and equipment end to end.",
   address: {
     "@type": "PostalAddress",
     streetAddress: "5550 Granite Parkway STE 295",
@@ -61,6 +61,7 @@ const ORG = {
     },
   ],
   knowsAbout: [
+    "Total workforce and operations management",
     "Direct hire recruiting",
     "Korean-English bilingual recruiting",
     "Staffing and workforce management",

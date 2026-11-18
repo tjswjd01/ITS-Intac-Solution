@@ -5,11 +5,12 @@ import ServicesOverviewCards from "@/components/services/ServicesOverviewCards";
 import FieldOperationsGallery from "@/components/services/FieldOperationsGallery";
 import HomeNemo from "@/components/home/HomeNemo";
 import ServicesCTA from "@/components/services/ServicesCTA";
+import ScopeTable from "@/components/site/ScopeTable";
 
 export const metadata: Metadata = {
-  title: "Workforce & Operations Solutions",
+  title: "Solutions | From One Hire to a Fully Managed Operation",
   description:
-    "Direct hire, staffing and workforce management, managed operations, refurbishment-process automation and U.S. market entry support — the five ITS solutions.",
+    "Five ITS solutions and one scope model: see exactly how much of your workforce and operation ITS takes on, from direct hire through staffing to fully managed operations.",
   alternates: { canonical: "/services" },
 };
 
@@ -19,6 +20,7 @@ export default function ServicesPage() {
       <Header />
       <ServicesHero2 />
       <ServicesOverviewCards />
+      <ScopeTable className="bg-its-offwhite py-16 md:py-24" index={2} />
       <FieldOperationsGallery />
       <HomeNemo />
       <ServicesCTA />

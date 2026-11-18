@@ -1,40 +1,40 @@
 import type { Metadata } from "next";
+
 import Header from "@/components/Header";
-import MobileRefurbishmentIntro from "@/components/services/operations/MobileRefurbishmentIntro";
-import NEMOPlatform from "@/components/services/operations/NEMOPlatform";
-import PackagingOperationalSupportIntro from "@/components/services/operations/PackagingOperationalSupportIntro";
-import QualityAssuranceIntro from "@/components/services/operations/QualityAssuranceIntro";
-import RelatedServices from "@/components/services/RelatedServices";
-import RBKPI from "@/components/services/operations/RBKPI";
-import RBProcess from "@/components/services/operations/RBProcess";
-import RBTechnology from "@/components/services/operations/RBTechnology";
-import WorkforceManagement from "@/components/services/operations/WorkforceManagement";
 
 import OperationsHero from "./OperationsHero";
+import OperationsApplications from "@/components/operations/OperationsApplications";
+import OperationsCaseTeaser from "@/components/operations/OperationsCaseTeaser";
+import OperationsManagedScope from "@/components/operations/OperationsManagedScope";
+import NEMOPlatform from "@/components/services/operations/NEMOPlatform";
+import WorkforceManagement from "@/components/services/operations/WorkforceManagement";
+import { closing } from "@/content/managedOperations";
+import { CtaBanner } from "@/components/site/primitives";
 
 export const metadata: Metadata = {
-  title: "Device Operations, QA & Packaging",
+  title: "Managed Operations | We Run the Operation End to End",
   description:
-    "ITS runs device refurbishment, quality assurance, and packaging and operational support programs at enterprise scale.",
+    "ITS takes on a whole function: the workforce, the supervisors, the process, the quality and the reporting, within an agreed scope, in logistics, production, QA and device refurbishment.",
   alternates: { canonical: "/services/operations" },
 };
 
+// Nov 2026: this page is about the managed-operations model in any
+// environment. The mobile-device refurbishment detail (twelve-step flow,
+// equipment, KPIs) lives at /case-studies/mobile-refurbishment.
+// Surfaces alternate navy, white, off-white, white, off-white, white.
 export default function OperationsPage() {
   return (
     <main className="page-shell">
       <Header variant="dark" />
 
       <OperationsHero />
-      <MobileRefurbishmentIntro />
-      <RBProcess />
-      <RBTechnology />
+      <OperationsManagedScope />
+      <OperationsApplications />
       <WorkforceManagement />
       <NEMOPlatform />
-      <RBKPI />
+      <OperationsCaseTeaser />
 
-      <QualityAssuranceIntro />
-      <PackagingOperationalSupportIntro />
-      <RelatedServices />
+      <CtaBanner title={closing.title} copy={closing.copy} label={closing.label} />
     </main>
   );
 }

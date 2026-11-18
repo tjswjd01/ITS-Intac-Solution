@@ -35,11 +35,11 @@ const pretendardKr = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.intacsolution.com"),
   title: {
-    default: "Workforce, Operations & Automation Solutions | INTAC Solution",
+    default: "Total Workforce & Operations Management | INTAC Solution",
     template: "%s | INTAC Solution",
   },
   description:
-    "ITS provides direct hire, staffing and workforce management, engineering-led managed operations, refurbishment-process automation and U.S. market entry support in the United States.",
+    "ITS takes on as much of your U.S. workforce and operations as you need, from a single hire to a fully managed site: recruiting, employment administration, supervision, process and quality.",
   openGraph: {
     type: "website",
     siteName: "INTAC Solution",

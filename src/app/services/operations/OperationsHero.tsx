@@ -1,29 +1,27 @@
 "use client";
 
 import { motion } from "framer-motion";
-import {
-  CheckCircle2,
-  PackageCheck,
-  Smartphone,
-} from "lucide-react";
+import { BarChart3, Users, Workflow } from "lucide-react";
+import Link from "next/link";
+
+import { lightButtonClassName } from "@/components/site/primitives";
+import { hero } from "@/content/managedOperations";
 
 const capabilities = [
   {
-    title: "Mobile Refurbishment",
-    description:
-      "Device repair, testing, grading, and restoration support.",
-    icon: Smartphone,
+    title: "The Workforce",
+    description: "Recruited, employed and supervised by ITS, with backfill covered.",
+    icon: Users,
   },
   {
-    title: "Quality Assurance",
-    description: "Inspection, verification, and quality control workflows.",
-    icon: CheckCircle2,
+    title: "The Process",
+    description: "Standard work, quality checkpoints and the equipment behind them.",
+    icon: Workflow,
   },
   {
-    title: "Packaging & Operational Support",
-    description:
-      "Kitting, packaging, labeling, and operational execution support.",
-    icon: PackageCheck,
+    title: "The Reporting",
+    description: "Productivity, quality and attendance against the measures we agree.",
+    icon: BarChart3,
   },
 ] as const;
 
@@ -61,8 +59,8 @@ export default function OperationsHero() {
             transition={{ duration: 0.55 }}
             className="flex items-center gap-2 text-[9px] font-semibold uppercase tracking-[0.24em] text-[#C8D1DC]"
           >
-            <span className="h-1.5 w-1.5 rounded-full bg-blue-300/70" aria-hidden />
-            Operations
+            <span className="h-1.5 w-1.5 rounded-full bg-its-coral" aria-hidden />
+            {hero.eyebrow}
           </motion.p>
 
           <motion.h1
@@ -71,10 +69,8 @@ export default function OperationsHero() {
             transition={{ duration: 0.65, delay: 0.08 }}
             className="mt-4 max-w-[780px] text-[clamp(29px,3.38vw,51px)] font-medium leading-[1.04] tracking-[-0.045em] text-white"
           >
-            Device refurbishment, quality inspection and packaging{" "}
-            <span className="bg-gradient-to-r from-[#bfdbfe] via-[#A5B5C5] to-[#EDF1F5] bg-clip-text text-transparent">
-              at enterprise scale.
-            </span>
+            {hero.headline}{" "}
+            <span className="text-[#F2B4A6]">{hero.headlineAccent}</span>
           </motion.h1>
 
           <motion.p
@@ -83,10 +79,25 @@ export default function OperationsHero() {
             transition={{ duration: 0.65, delay: 0.16 }}
             className="mt-5 max-w-[640px] text-[14px] leading-[1.575] text-slate-400 md:text-[15px] md:leading-[1.75]"
           >
-            ITS supports end-to-end device lifecycle operations through mobile
-            refurbishment, quality assurance, packaging, and operational
-            support.
+            {hero.copy}
           </motion.p>
+
+          <motion.div
+            initial={{ opacity: 0, y: 14 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.65, delay: 0.22 }}
+            className="mt-8 flex flex-col gap-3 sm:flex-row"
+          >
+            <Link href={hero.primary.href} className={lightButtonClassName}>
+              {hero.primary.label}
+            </Link>
+            <Link
+              href={hero.secondary.href}
+              className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-white/40 px-6 py-3 text-[15px] font-medium text-white transition-colors duration-200 hover:border-white/80 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            >
+              {hero.secondary.label}
+            </Link>
+          </motion.div>
         </div>
 
         <motion.div

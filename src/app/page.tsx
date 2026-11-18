@@ -7,12 +7,13 @@ import HomeIndustries from "../components/home/HomeIndustries";
 import HomeInsights from "../components/home/HomeInsights";
 import HomeNemo from "../components/home/HomeNemo";
 import HomeProofStrip from "../components/home/HomeProofStrip";
+import ScopeTable from "../components/site/ScopeTable";
 import HomeSolutions from "../components/home/HomeSolutions";
 import HomeWhyIts from "../components/home/HomeWhyIts";
 
-const title = "Workforce, Operations & Automation Solutions | INTAC Solution";
+const title = "Total Workforce & Operations Management | INTAC Solution";
 const description =
-  "ITS provides direct hire, workforce staffing and management, engineering-led operations, specialized process automation and U.S. market entry support in the United States.";
+  "You decide how much to hand over. ITS recruits, employs, supervises and runs the operation \u2014 from a single hire to a fully managed site in the United States.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -34,6 +35,7 @@ export default function Home() {
       <Header />
       <HomeHero />
       <HomeSolutions />
+      <ScopeTable className="bg-its-cool py-16 md:py-24" index={2} />
       <HomeProofStrip />
       <HomeWhyIts />
       <HomeIndustries />

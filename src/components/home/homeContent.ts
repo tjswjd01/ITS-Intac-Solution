@@ -6,10 +6,10 @@
  */
 
 export const hero = {
-  eyebrow: "Workforce & Operations Partner",
-  headline: ["People, Operations,", "and Technology"],
-  headlineAccent: "for Your U.S. Growth.",
-  copy: "ITS combines talent solutions, engineering-led operations management, and technical execution to support businesses operating and expanding in the U.S.",
+  eyebrow: "Total Workforce & Operations Management",
+  headline: ["From One Hire to a", "Fully Managed"],
+  headlineAccent: "Operation.",
+  copy: "You decide how much to hand over. ITS recruits, employs, supervises and runs the operation \u2014 as far as your business needs, in the United States.",
   primary: { label: "Explore Our Solutions", href: "/services" },
   secondary: { label: "About ITS", href: "/about" },
   // TODO(owner): the clip has a caption baked in. Replace when a clean clip exists.
@@ -27,7 +27,7 @@ export type SolutionKey =
 
 export const solutionsIntro = {
   eyebrow: "Our Solutions",
-  title: "Five Integrated Solutions, One Trusted Partner",
+  title: "One Partner, However Much You Hand Over",
   copy: "From talent acquisition to full operations, we deliver the people, technology, and execution to keep your business moving.",
   link: { label: "View All Solutions", href: "/services" },
 };

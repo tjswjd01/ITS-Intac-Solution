@@ -6,7 +6,10 @@ const nextConfig = {
     return [
       { source: "/about-us", destination: "/about", permanent: true },
       { source: "/services-4", destination: "/services", permanent: true },
-      { source: "/production-operation", destination: "/services/mobile-refurbishment", permanent: true },
+      { source: "/production-operation", destination: "/case-studies/mobile-refurbishment", permanent: true },
+      // Nov 2026: the refurbishment detail moved off the services tree and
+      // became a case study under Managed Operations.
+      { source: "/services/mobile-refurbishment", destination: "/case-studies/mobile-refurbishment", permanent: true },
       { source: "/quality-assurance", destination: "/services/operations", permanent: true },
       { source: "/quality-inspection", destination: "/services/operations", permanent: true },
       // Paycor's feed, and job boards that copy it, link to a job as
