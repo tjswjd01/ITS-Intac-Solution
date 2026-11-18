@@ -11,14 +11,14 @@ export default function IndustriesHero() {
   return (
     <section className="bg-white pt-24 md:pt-28">
       <div className="layout-container">
-        <div className="grid items-stretch gap-4 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)]">
-          <div className="relative min-h-[320px] overflow-hidden rounded-[28px] bg-its-dusty-soft lg:min-h-[520px]">
+        <div className="grid items-stretch gap-4 lg:grid-cols-[minmax(0,0.85fr)_minmax(0,1.15fr)]">
+          <div className="relative min-h-[240px] overflow-hidden rounded-[28px] bg-its-dusty-soft sm:min-h-[280px] lg:min-h-[400px]">
             <Image
               src={industriesHero.image}
               alt={industriesHero.imageAlt}
               fill
               priority
-              sizes="(min-width: 1024px) 52vw, 100vw"
+              sizes="(min-width: 1024px) 42vw, 100vw"
               className="object-cover"
             />
           </div>

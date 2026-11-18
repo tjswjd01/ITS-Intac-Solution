@@ -31,12 +31,12 @@ export default function IndustryCards() {
                       <span className="h-px flex-1 bg-its-line" aria-hidden />
                     </div>
 
-                    <div className="relative mt-6 aspect-[16/9] overflow-hidden rounded-[18px] bg-white">
+                    <div className="relative mt-6 h-[118px] overflow-hidden rounded-[16px] bg-white sm:h-[140px]">
                       <Image
                         src={industry.image}
                         alt={industry.imageAlt}
                         fill
-                        sizes="(min-width: 768px) 46vw, 100vw"
+                        sizes="(min-width: 768px) 44vw, 100vw"
                         className="object-cover"
                       />
                     </div>
