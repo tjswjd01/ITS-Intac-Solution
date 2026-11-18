@@ -12,15 +12,16 @@ type AccordionItemData = {
   imageUrl: string;
 };
 
-// The five ITS solutions, in the same order as the Home page and the menu.
+// The five ITS solutions, widest scope first — the same order as the Home
+// page, the overview cards below and the menu.
 // Photos are existing ITS assets. TODO(owner): swap in a photo per solution.
 const accordionItems: AccordionItemData[] = [
   {
     id: 1,
-    title: "Direct Hire",
+    title: "Managed Operations",
     description:
-      "Executive, professional, technical and bilingual talent acquisition.",
-    imageUrl: "/images/who-team.jpeg",
+      "Engineering-led management of people, processes, quality and KPIs.",
+    imageUrl: "/images/its-hhp.png",
   },
   {
     id: 2,
@@ -31,10 +32,10 @@ const accordionItems: AccordionItemData[] = [
   },
   {
     id: 3,
-    title: "Managed Operations",
+    title: "Direct Hire",
     description:
-      "Engineering-led management of people, processes, quality and KPIs.",
-    imageUrl: "/images/its-hhp.png",
+      "Executive, professional, technical and bilingual talent acquisition.",
+    imageUrl: "/images/who-team.jpeg",
   },
   {
     id: 4,
