@@ -46,7 +46,7 @@ export default function ServicesAccordion() {
               onClick={() => setOpenKey(expanded ? null : solution.key)}
               className="grid w-full grid-cols-[30px_minmax(0,1fr)_20px] items-center gap-3 px-3 py-3 text-left sm:px-4"
             >
-              <Icon className="h-6 w-6 text-[#D97868]" strokeWidth={1.7} aria-hidden />
+              <Icon className="h-6 w-6 text-[#2B5FB4]" strokeWidth={1.7} aria-hidden />
               <span className="min-w-0">
                 <span className="block text-[14px] font-semibold leading-[1.25] text-its-navy">
                   {solution.title}
@@ -76,7 +76,7 @@ export default function ServicesAccordion() {
                   </p>
                   <Link
                     href={solution.href}
-                    className="mt-3 inline-flex min-h-9 items-center gap-2 text-[12.5px] font-semibold text-its-navy underline decoration-[#D97868] underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-its-navy"
+                    className="mt-3 inline-flex min-h-9 items-center gap-2 text-[12.5px] font-semibold text-its-navy underline decoration-[#2B5FB4] underline-offset-4 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-its-navy"
                   >
                     Explore {solution.title}
                     <span aria-hidden="true">→</span>

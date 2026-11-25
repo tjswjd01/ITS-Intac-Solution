@@ -1,9 +1,9 @@
-export const GBS_ACCENT = "#14243D";
-export const GBS_ACCENT_HOVER = "#1D3252";
+export const GBS_ACCENT = "#13243F";
+export const GBS_ACCENT_HOVER = "#1C3257";
 export const GBS_CONNECTOR = "rgba(20, 36, 61, 0.28)";
 export const GBS_ACCENT_SHADOW = "rgba(20, 36, 61, 0.18)";
-export const GBS_HEADING = "#14243D";
+export const GBS_HEADING = "#13243F";
 export const GBS_BODY = "#566173";
 export const GBS_DIAGRAM_LABEL = "#374151";
-export const GBS_BORDER = "#E3E5E8";
+export const GBS_BORDER = "#E2E5EA";
 export const GBS_LIGHT_BG = "#F5F6F8";

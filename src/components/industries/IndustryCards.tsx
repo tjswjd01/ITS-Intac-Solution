@@ -28,11 +28,11 @@ export default function IndustryCards() {
                       <Image src={industry.image} alt={industry.imageAlt} fill sizes="(min-width: 1280px) 23vw, (min-width: 640px) 46vw, 100vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.035]" />
                     </div>
                     <div className="flex flex-1 flex-col p-5 sm:p-6">
-                      <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-its-coral-ink">0{index + 1} / Industry</p>
+                      <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-its-accent-ink">0{index + 1} / Industry</p>
                       <h3 className="mt-2 text-[19px] font-semibold leading-[1.25] tracking-[-0.025em] text-its-navy">{industry.name}</h3>
                       <p className="mt-3 text-[14px] leading-[1.6] text-its-slate-ink">{industry.description}</p>
                       <ul className="mt-4 space-y-2 border-t border-its-line pt-4">
-                        {industry.support.map((item) => <li key={item} className="flex gap-2 text-[13px] leading-[1.5] text-its-slate-ink"><span aria-hidden className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-[#D97868]" />{item}</li>)}
+                        {industry.support.map((item) => <li key={item} className="flex gap-2 text-[13px] leading-[1.5] text-its-slate-ink"><span aria-hidden className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-[#2B5FB4]" />{item}</li>)}
                       </ul>
                       <div className="mt-auto pt-5">
                         <ul className="flex flex-wrap gap-2">

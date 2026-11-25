@@ -9,7 +9,7 @@ import {
   GBS_HEADING,
 } from "@/components/services/global-business-support/globalBusinessTheme";
 
-const TIMELINE_NAVY = "#14243D";
+const TIMELINE_NAVY = "#13243F";
 const TIMELINE_LINE = "#CBD5E1";
 
 const processSteps = [
@@ -76,7 +76,7 @@ function TimelineStep({
         </p>
 
         <h3
-          className="mt-2 text-[17px] font-semibold tracking-[-0.03em] transition-colors duration-300 group-hover:text-[#14243D] md:text-[18px]"
+          className="mt-2 text-[17px] font-semibold tracking-[-0.03em] transition-colors duration-300 group-hover:text-[#13243F] md:text-[18px]"
           style={{ color: GBS_HEADING }}
         >
           {step.title}

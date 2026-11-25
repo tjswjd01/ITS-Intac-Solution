@@ -10,7 +10,7 @@ const focusRing =
   "focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-its-navy";
 
 export const navyButtonClassName = cn(
-  "inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-its-navy px-6 py-3 text-[15px] font-medium text-white transition-colors duration-200 hover:bg-[#1D3252]",
+  "inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-its-navy px-6 py-3 text-[15px] font-medium text-white transition-colors duration-200 hover:bg-[#1C3257]",
   focusRing,
 );
 
@@ -47,7 +47,7 @@ export function Eyebrow({
     <p
       className={cn(
         "flex items-center gap-3 text-[12px] font-semibold uppercase tracking-[0.16em]",
-        onDark ? "text-[#F2B4A6]" : "text-its-coral-ink",
+        onDark ? "text-[#9CBDF0]" : "text-its-accent-ink",
         className,
       )}
     >
@@ -60,7 +60,7 @@ export function Eyebrow({
       {rule ? (
         <span
           aria-hidden
-          className={cn("h-px w-14", onDark ? "bg-[#F2B4A6]/60" : "bg-its-coral/70")}
+          className={cn("h-px w-14", onDark ? "bg-[#9CBDF0]/60" : "bg-its-accent/70")}
         />
       ) : null}
     </p>
@@ -83,7 +83,7 @@ export function StatementBand({
     <div className={cn("rounded-[20px] bg-its-navy px-7 py-6 text-center sm:px-10 md:py-7", className)}>
       <p className="text-[clamp(1.1rem,1.8vw,1.4rem)] font-semibold leading-[1.4] tracking-[-0.02em] text-white">
         {children}
-        {highlight ? <span className="text-[#F2B4A6]"> {highlight}</span> : null}
+        {highlight ? <span className="text-[#9CBDF0]"> {highlight}</span> : null}
       </p>
     </div>
   );

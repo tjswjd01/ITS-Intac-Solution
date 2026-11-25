@@ -183,7 +183,7 @@ export default function CareersPositions() {
                   <Link
                     href={applyHref}
                     aria-label={`Apply for ${job.title}`}
-                    className="mt-6 inline-flex min-h-11 items-center gap-2 self-end rounded-full bg-its-navy px-5 py-2.5 text-[14px] font-medium text-white transition-colors hover:bg-[#1D3252] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-its-navy"
+                    className="mt-6 inline-flex min-h-11 items-center gap-2 self-end rounded-full bg-its-navy px-5 py-2.5 text-[14px] font-medium text-white transition-colors hover:bg-[#1C3257] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-its-navy"
                   >
                     Apply
                     <ArrowRight className="h-4 w-4" aria-hidden />

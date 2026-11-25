@@ -57,7 +57,7 @@ export default function HowToGetStarted() {
       ref={sectionRef}
       id="how-to-get-started"
       aria-labelledby="how-to-get-started-title"
-      className="bg-[#F7F6F3] px-5 py-16 sm:py-20 md:py-24"
+      className="bg-[#F5F6F8] px-5 py-16 sm:py-20 md:py-24"
     >
       <div className="mx-auto max-w-[1160px]">
         <div
@@ -73,7 +73,7 @@ export default function HowToGetStarted() {
           />
           <h2
             id="how-to-get-started-title"
-            className="mt-4 text-[28px] font-semibold tracking-[-0.035em] text-[#14243D] sm:text-[32px] md:text-[38px]"
+            className="mt-4 text-[28px] font-semibold tracking-[-0.035em] text-[#13243F] sm:text-[32px] md:text-[38px]"
           >
             Three Steps to Working With ITS.
           </h2>
@@ -94,13 +94,13 @@ export default function HowToGetStarted() {
                 }`}
                 style={{ transitionDelay: visible ? `${160 + index * 130}ms` : "0ms" }}
               >
-                <div className="relative z-10 flex h-[46px] w-[46px] items-center justify-center rounded-full border border-[#D6DCE3] bg-white text-[13px] font-medium tabular-nums text-[#14243D]">
+                <div className="relative z-10 flex h-[46px] w-[46px] items-center justify-center rounded-full border border-[#D6DCE3] bg-white text-[13px] font-medium tabular-nums text-[#13243F]">
                   {step.number}
                 </div>
-                <h3 className="mt-6 text-[16px] font-semibold text-[#14243D]">
+                <h3 className="mt-6 text-[16px] font-semibold text-[#13243F]">
                   {step.title}
                 </h3>
-                <p className="mt-3 max-w-[290px] text-[14px] leading-[1.7] text-[#758194]">
+                <p className="mt-3 max-w-[290px] text-[14px] leading-[1.7] text-[#8A94A3]">
                   {step.description}
                 </p>
               </div>
@@ -116,7 +116,7 @@ export default function HowToGetStarted() {
         >
           <Link
             href="/contact"
-            className="inline-flex min-h-12 items-center gap-5 rounded-full bg-[#14243D] px-6 py-3 text-[14px] font-semibold text-white transition-colors hover:bg-[#263B59] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#14243D] motion-reduce:transition-none"
+            className="inline-flex min-h-12 items-center gap-5 rounded-full bg-[#13243F] px-6 py-3 text-[14px] font-semibold text-white transition-colors hover:bg-[#263B59] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#13243F] motion-reduce:transition-none"
           >
             Contact Us
             <span aria-hidden="true" className="text-lg">

@@ -38,13 +38,13 @@ export default function AutomationCapabilities() {
           {automationCapabilities.cards.map((card, index) => {
             const Icon = icons[card.key];
             const highlight = card.key === "amr";
-            const tone = highlight ? accents.coral : accents[accentAt(index)];
+            const tone = highlight ? accents.accent : accents[accentAt(index)];
             return (
               <li key={card.key}>
                 <Reveal delay={index * 0.04} className="h-full">
                   <div
                     className={`flex h-full flex-col rounded-[18px] border p-6 transition-colors ${
-                      highlight ? "border-its-coral bg-its-coral-soft" : "border-its-line bg-its-offwhite hover:border-[#C9CFD8]"
+                      highlight ? "border-its-accent bg-its-accent-soft" : "border-its-line bg-its-offwhite hover:border-[#C9CFD8]"
                     }`}
                   >
                     <span

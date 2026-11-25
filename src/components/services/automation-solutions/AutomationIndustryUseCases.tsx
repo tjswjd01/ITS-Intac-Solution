@@ -116,8 +116,8 @@ function UseCaseCard({
         <h3
           className={
             large
-              ? "max-w-[420px] text-[28px] font-semibold leading-[1.05] tracking-[-0.04em] text-[#14243D]"
-              : "text-[22px] font-semibold leading-[1.08] tracking-[-0.03em] text-[#14243D]"
+              ? "max-w-[420px] text-[28px] font-semibold leading-[1.05] tracking-[-0.04em] text-[#13243F]"
+              : "text-[22px] font-semibold leading-[1.08] tracking-[-0.03em] text-[#13243F]"
           }
         >
           {item.title}

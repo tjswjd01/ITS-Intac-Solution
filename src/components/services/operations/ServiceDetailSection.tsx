@@ -30,8 +30,8 @@ export default function ServiceDetailSection({
       <div className="layout-container">
         <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
           <div className="min-w-0">
-            <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-its-coral-ink">
-              <span className="h-2 w-2 rounded-full bg-its-coral" aria-hidden />
+            <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-its-accent-ink">
+              <span className="h-2 w-2 rounded-full bg-its-accent" aria-hidden />
               {eyebrow}
             </p>
 
@@ -43,7 +43,7 @@ export default function ServiceDetailSection({
               {bullets.map((item) => (
                 <li key={item} className="flex gap-3 text-[15px] leading-[1.65] text-[#566173]">
                   <span
-                    className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#14243D]"
+                    className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#13243F]"
                     aria-hidden
                   />
                   {item}

@@ -39,7 +39,7 @@ function SparkleBackground() {
 
 export default function OperationsHero() {
   return (
-    <section className="relative overflow-hidden bg-[#14243D] pt-28 pb-12 md:pt-36 md:pb-14 lg:pb-16">
+    <section className="relative overflow-hidden bg-[#13243F] pt-28 pb-12 md:pt-36 md:pb-14 lg:pb-16">
       <SparkleBackground />
 
       <div
@@ -59,7 +59,7 @@ export default function OperationsHero() {
             transition={{ duration: 0.55 }}
             className="flex items-center gap-2 text-[9px] font-semibold uppercase tracking-[0.24em] text-[#C8D1DC]"
           >
-            <span className="h-1.5 w-1.5 rounded-full bg-its-coral" aria-hidden />
+            <span className="h-1.5 w-1.5 rounded-full bg-its-accent" aria-hidden />
             {hero.eyebrow}
           </motion.p>
 
@@ -70,7 +70,7 @@ export default function OperationsHero() {
             className="mt-4 max-w-[780px] text-[clamp(29px,3.38vw,51px)] font-medium leading-[1.04] tracking-[-0.045em] text-white"
           >
             {hero.headline}{" "}
-            <span className="text-[#F2B4A6]">{hero.headlineAccent}</span>
+            <span className="text-[#9CBDF0]">{hero.headlineAccent}</span>
           </motion.h1>
 
           <motion.p

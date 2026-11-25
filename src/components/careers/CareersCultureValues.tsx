@@ -65,23 +65,23 @@ const tiles: CultureTile[] = [
 
 const variantStyles = {
   professional: {
-    card: "bg-[#E9E5DF]",
-    title: "text-[#14243D]",
+    card: "bg-[#E5E8ED]",
+    title: "text-[#13243F]",
     description: "text-[#566173]",
   },
   collaboration: {
     card: "bg-[#F8FAFC]",
-    title: "text-[#14243D]",
+    title: "text-[#13243F]",
     description: "text-[#566173]",
   },
   integrity: {
-    card: "border border-[#E3E5E8] bg-white",
-    title: "text-[#14243D]",
+    card: "border border-[#E2E5EA] bg-white",
+    title: "text-[#13243F]",
     description: "text-[#566173]",
   },
   growth: {
     card: "bg-[#E7EEF8]",
-    title: "text-[#14243D]",
+    title: "text-[#13243F]",
     description: "text-[#566173]",
   },
 } as const;
@@ -138,13 +138,13 @@ export default function CareersCultureValues() {
   return (
     <section
       id="culture-values"
-      className="border-t border-[#E3E5E8]/80 bg-white py-16 md:py-20 lg:py-24"
+      className="border-t border-[#E2E5EA]/80 bg-white py-16 md:py-20 lg:py-24"
     >
       <div className="layout-container">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="inline-flex items-center justify-center text-[11px] font-semibold uppercase tracking-[0.18em] text-its-coral-ink">
+          <p className="inline-flex items-center justify-center text-[11px] font-semibold uppercase tracking-[0.18em] text-its-accent-ink">
             <span
-              className="mr-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#14243D]"
+              className="mr-2 h-1.5 w-1.5 shrink-0 rounded-full bg-[#13243F]"
               aria-hidden
             />
             Culture & Values

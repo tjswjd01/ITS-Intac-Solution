@@ -21,7 +21,7 @@ export default function DirectHireHero() {
     <section className="relative isolate overflow-hidden bg-its-navy">
       <div
         aria-hidden
-        className="absolute inset-0 bg-[radial-gradient(110%_85%_at_76%_36%,#263F64_0%,#14243D_46%,#0D1828_100%)]"
+        className="absolute inset-0 bg-[radial-gradient(110%_85%_at_76%_36%,#263F64_0%,#13243F_46%,#0D1828_100%)]"
       />
       <div
         aria-hidden

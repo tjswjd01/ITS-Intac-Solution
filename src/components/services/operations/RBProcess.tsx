@@ -110,8 +110,8 @@ const highlights = [
 
 function Eyebrow({ children }: { children: ReactNode }) {
   return (
-    <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#F2B4A6]">
-      <span className="h-2 w-2 rounded-full bg-its-coral" />
+    <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#9CBDF0]">
+      <span className="h-2 w-2 rounded-full bg-its-accent" />
       {children}
     </p>
   );
@@ -123,7 +123,7 @@ function StepBadge({ number }: { number: string }) {
       className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border-2 border-transparent text-[12px] font-bold text-white"
       style={{
         backgroundImage:
-          "linear-gradient(#08111C,#08111C),linear-gradient(135deg,#A5B5C5,#D97868,#8FAAA5)",
+          "linear-gradient(#08111C,#08111C),linear-gradient(135deg,#A5B5C5,#2B5FB4,#8FA3BE)",
         backgroundClip: "padding-box,border-box",
         backgroundOrigin: "border-box",
       }}
@@ -161,8 +161,8 @@ function RBSerpentinePath() {
       <defs>
         <linearGradient id="rbSerpentineGradient" x1="0%" y1="0%" x2="100%" y2="100%">
           <stop offset="0%" stopColor="#A5B5C5" />
-          <stop offset="34%" stopColor="#8FAAA5" />
-          <stop offset="62%" stopColor="#D97868" />
+          <stop offset="34%" stopColor="#8FA3BE" />
+          <stop offset="62%" stopColor="#2B5FB4" />
           <stop offset="100%" stopColor="#A5B5C5" />
         </linearGradient>
 
@@ -287,7 +287,7 @@ function MobileRBStep({ step, isLast }: { step: RBStep; isLast: boolean }) {
         <StepBadge number={step.number} />
         {!isLast ? (
           <div
-            className="mt-2 min-h-[32px] w-px flex-1 bg-gradient-to-b from-[#A5B5C5] via-[#D97868] to-[#8FAAA5]"
+            className="mt-2 min-h-[32px] w-px flex-1 bg-gradient-to-b from-[#A5B5C5] via-[#2B5FB4] to-[#8FA3BE]"
             aria-hidden
           />
         ) : null}
@@ -316,7 +316,7 @@ function MobileRBStep({ step, isLast }: { step: RBStep; isLast: boolean }) {
 
 export default function RBProcess() {
   return (
-    <section className="relative overflow-hidden bg-[#14243D] py-24 text-white">
+    <section className="relative overflow-hidden bg-[#13243F] py-24 text-white">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_80%_0%,rgba(165,181,197,0.14),transparent_38%),radial-gradient(circle_at_20%_80%,rgba(143,170,165,0.12),transparent_36%)]" />
 
       <div className="layout-container relative">
@@ -341,7 +341,7 @@ export default function RBProcess() {
                   className="rounded-[22px] border border-white/10 bg-white/[0.04] p-5"
                 >
                   <div className="flex gap-4">
-                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white/[0.06] text-[#F2B4A6]">
+                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white/[0.06] text-[#9CBDF0]">
                       <Icon className="h-5 w-5" />
                     </div>
                     <div>

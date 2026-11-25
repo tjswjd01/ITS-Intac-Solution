@@ -40,7 +40,7 @@ function SparkleBackground() {
 
 export default function MobileRefurbishmentHero() {
   return (
-    <section className="relative overflow-hidden bg-[#14243D] pt-28 pb-12 md:pt-36 md:pb-14 lg:pb-16">
+    <section className="relative overflow-hidden bg-[#13243F] pt-28 pb-12 md:pt-36 md:pb-14 lg:pb-16">
       <SparkleBackground />
 
       <div

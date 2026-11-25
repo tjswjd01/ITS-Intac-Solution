@@ -82,7 +82,7 @@ export default function ServicesScopeLadder() {
               className={`flex flex-col rounded-[22px] border border-its-line bg-white p-5 shadow-[0_10px_28px_rgba(20,36,61,0.045)] sm:p-6 ${model.height}`}
             >
               <div className="mb-5">
-                <p className="text-[11px] font-semibold tabular-nums tracking-[0.14em] text-its-coral-ink">
+                <p className="text-[11px] font-semibold tabular-nums tracking-[0.14em] text-its-accent-ink">
                   {model.number}
                 </p>
                 <h3 className="mt-2 text-[19px] font-semibold leading-[1.25] tracking-[-0.02em] text-its-navy sm:text-[21px]">
@@ -103,8 +103,8 @@ export default function ServicesScopeLadder() {
               ) : null}
 
               {"variable" in model ? (
-                <div className="mt-3 rounded-[14px] border border-dashed border-its-coral px-4 py-3">
-                  <p className="text-[12.5px] font-medium leading-[1.5] text-its-coral-ink">
+                <div className="mt-3 rounded-[14px] border border-dashed border-its-accent px-4 py-3">
+                  <p className="text-[12.5px] font-medium leading-[1.5] text-its-accent-ink">
                     {model.variable}
                   </p>
                 </div>
@@ -122,15 +122,15 @@ export default function ServicesScopeLadder() {
               ) : null}
 
               {model.potentialItems ? (
-                <div className="rounded-[16px] border-2 border-dashed border-its-coral/70 bg-[#FDF9F7] p-4 sm:p-5">
-                  <p className="text-[10px] font-semibold uppercase tracking-[0.13em] text-its-coral-ink">
+                <div className="rounded-[16px] border-2 border-dashed border-its-accent/70 bg-[#F7F9FC] p-4 sm:p-5">
+                  <p className="text-[10px] font-semibold uppercase tracking-[0.13em] text-its-accent-ink">
                     May be included by agreement
                   </p>
                   <ul className="mt-3 grid grid-cols-2 gap-2">
                     {model.potentialItems.map((item) => (
                       <li
                         key={item}
-                        className="rounded-[10px] bg-white px-3 py-2 text-[12.5px] font-medium text-its-navy shadow-[0_0_0_1px_#E3E5E8]"
+                        className="rounded-[10px] bg-white px-3 py-2 text-[12.5px] font-medium text-its-navy shadow-[0_0_0_1px_#E2E5EA]"
                       >
                         {item}
                       </li>
@@ -144,7 +144,7 @@ export default function ServicesScopeLadder() {
 
               <Link
                 href={model.href}
-                className="mt-auto inline-flex min-h-11 items-center gap-2 pt-5 text-[13.5px] font-semibold text-its-navy underline decoration-its-coral decoration-2 underline-offset-4 hover:text-its-coral-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-its-navy"
+                className="mt-auto inline-flex min-h-11 items-center gap-2 pt-5 text-[13.5px] font-semibold text-its-navy underline decoration-its-accent decoration-2 underline-offset-4 hover:text-its-accent-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-its-navy"
               >
                 Explore {model.title}
                 <ArrowRight className="h-4 w-4" aria-hidden />
@@ -164,7 +164,7 @@ export default function ServicesScopeLadder() {
               Client retains
             </li>
             <li className="flex items-center gap-2">
-              <span className="h-3 w-3 rounded-sm border border-dashed border-its-coral" aria-hidden />
+              <span className="h-3 w-3 rounded-sm border border-dashed border-its-accent" aria-hidden />
               Varies by agreement
             </li>
           </ul>

@@ -23,7 +23,7 @@
 .copy {
   max-width: 420px;
   margin: 0 0 3px;
-  color: #758194;
+  color: #8A94A3;
   font-size: 14.5px;
   line-height: 1.7;
 }
@@ -39,7 +39,7 @@
 }
 
 .marqueeRegion:focus-visible {
-  outline: 2px solid #14243d;
+  outline: 2px solid #13243F;
   outline-offset: 3px;
 }
 

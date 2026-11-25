@@ -1,6 +1,6 @@
 .section {
   padding: clamp(52px, 5.6vw, 78px) 20px;
-  color: #14243d;
+  color: #13243F;
   background: #f7f8fa;
 }
 
@@ -18,7 +18,7 @@
 
 .eyebrow {
   margin: 0 0 14px;
-  color: #c8614f;
+  color: #2555A6;
   font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.16em;
@@ -78,7 +78,7 @@
 }
 
 .card:focus-visible {
-  outline: 3px solid #d97868;
+  outline: 3px solid #2B5FB4;
   outline-offset: 4px;
 }
 
@@ -150,7 +150,7 @@
 
 .cta span {
   margin-left: 6px;
-  color: #f0a197;
+  color: #8FB4EC;
   font-size: 18px;
   vertical-align: -1px;
 }

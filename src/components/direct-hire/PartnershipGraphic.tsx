@@ -44,25 +44,25 @@ export default function PartnershipGraphic({
             cx={center.x}
             cy={center.y}
             r={radius}
-            stroke="#AAB4BF"
+            stroke="#A3AEBE"
             strokeOpacity={0.46 - index * 0.065}
             strokeWidth={1}
           />
         )),
       )}
 
-      <circle cx={LEFT.x} cy={LEFT.y} r={3} fill="#AAB4BF" fillOpacity={0.7} />
-      <circle cx={RIGHT.x} cy={RIGHT.y} r={3} fill="#AAB4BF" fillOpacity={0.7} />
-      <circle cx={510.1} cy={490.8} r={3} fill="#AAB4BF" fillOpacity={0.7} />
+      <circle cx={LEFT.x} cy={LEFT.y} r={3} fill="#A3AEBE" fillOpacity={0.7} />
+      <circle cx={RIGHT.x} cy={RIGHT.y} r={3} fill="#A3AEBE" fillOpacity={0.7} />
+      <circle cx={510.1} cy={490.8} r={3} fill="#A3AEBE" fillOpacity={0.7} />
 
       {/* where the two 220 rings cross */}
       {accent ? (
         <>
-          <circle cx={449.9} cy={129.2} r={11} stroke="#D97868" strokeOpacity={0.45} strokeWidth={1} />
-          <circle cx={449.9} cy={129.2} r={4} fill="#D97868" />
+          <circle cx={449.9} cy={129.2} r={11} stroke="#2B5FB4" strokeOpacity={0.45} strokeWidth={1} />
+          <circle cx={449.9} cy={129.2} r={4} fill="#2B5FB4" />
         </>
       ) : (
-        <circle cx={449.9} cy={129.2} r={3} fill="#AAB4BF" fillOpacity={0.7} />
+        <circle cx={449.9} cy={129.2} r={3} fill="#A3AEBE" fillOpacity={0.7} />
       )}
     </svg>
   );

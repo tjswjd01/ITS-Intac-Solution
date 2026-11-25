@@ -43,7 +43,7 @@ type Status =
   | { state: "failed"; reason: "general" | "rate_limited" };
 
 const controlClassName =
-  "block w-full rounded-[12px] border border-[#C9CFD8] bg-white px-4 text-[15px] text-its-navy outline-none transition-colors duration-200 placeholder:text-its-slate focus:border-its-navy focus:ring-2 focus:ring-its-navy/15 aria-[invalid=true]:border-[#A93B2B]";
+  "block w-full rounded-[12px] border border-[#C9CFD8] bg-white px-4 text-[15px] text-its-navy outline-none transition-colors duration-200 placeholder:text-its-slate focus:border-its-navy focus:ring-2 focus:ring-its-navy/15 aria-[invalid=true]:border-[#1E4891]";
 
 const fieldId = (name: FieldName) => `contact-${name}`;
 
@@ -81,7 +81,7 @@ function Field({
       <label htmlFor={fieldId(name)} className="mb-2 block text-[14px] font-semibold text-its-navy">
         {label}
         {required ? (
-          <span aria-hidden className="text-its-coral">
+          <span aria-hidden className="text-its-accent">
             {" "}
             *
           </span>
@@ -89,7 +89,7 @@ function Field({
       </label>
       {children}
       {error ? (
-        <p id={`${fieldId(name)}-error`} className="mt-1.5 text-[13.5px] leading-[1.5] text-[#A93B2B]">
+        <p id={`${fieldId(name)}-error`} className="mt-1.5 text-[13.5px] leading-[1.5] text-[#1E4891]">
           {error}
         </p>
       ) : hint ? (
@@ -234,7 +234,7 @@ export default function ContactForm({ deliveryReady }: { deliveryReady: boolean 
       <p className="mt-3 text-[16px] leading-[1.7] text-its-slate-ink">{contactForm.copy}</p>
 
       {!deliveryReady ? (
-        <div className="mt-6 flex gap-3 rounded-[14px] border border-[#EAD9B4] bg-[#FAF1DF] p-4 text-[14.5px] leading-[1.6] text-[#5E4310]">
+        <div className="mt-6 flex gap-3 rounded-[14px] border border-[#C2D2E6] bg-[#EAEDF2] p-4 text-[14.5px] leading-[1.6] text-[#5E4310]">
           <CircleAlert className="mt-0.5 h-5 w-5 shrink-0" strokeWidth={1.6} aria-hidden />
           <p>
             This form is not connected to email yet, so it cannot send. For now, please email{" "}
@@ -374,7 +374,7 @@ export default function ContactForm({ deliveryReady }: { deliveryReady: boolean 
         {status.state === "failed" ? (
           <div
             role="alert"
-            className="flex gap-3 rounded-[14px] border border-[#EBC9C2] bg-[#FBECE8] p-4 text-[14.5px] leading-[1.6] text-[#7A2A1E] sm:col-span-2"
+            className="flex gap-3 rounded-[14px] border border-[#C9D9F2] bg-[#E8EFFA] p-4 text-[14.5px] leading-[1.6] text-[#152F5E] sm:col-span-2"
           >
             <CircleAlert className="mt-0.5 h-5 w-5 shrink-0" strokeWidth={1.6} aria-hidden />
             <p>

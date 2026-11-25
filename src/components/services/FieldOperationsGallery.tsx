@@ -12,12 +12,12 @@ import {
 import type { LucideIcon } from "lucide-react";
 import { useState } from "react";
 
-const NAVY = "#14243D";
-const ACCENT = "#B4523F";
+const NAVY = "#13243F";
+const ACCENT = "#2B5FB4";
 const BODY = "#566173";
-const HEADING = "#14243D";
+const HEADING = "#13243F";
 const LINE = "#CBD5E1";
-const BORDER = "#E3E5E8";
+const BORDER = "#E2E5EA";
 
 type MediaItem = {
   type: "image" | "video";
@@ -309,7 +309,7 @@ export default function FieldOperationsGallery() {
             Field Operations
           </p>
 
-          <h2 className="section-title mx-auto mt-5 max-w-[760px] text-[#14243D]">
+          <h2 className="section-title mx-auto mt-5 max-w-[760px] text-[#13243F]">
             How a Device Program Comes Together
           </h2>
 

@@ -49,10 +49,10 @@ export default function USMapNetwork() {
           </pattern>
 
           <linearGradient id="routeGradient">
-            <stop offset="0%" stopColor="#14243D" stopOpacity="0" />
-            <stop offset="12%" stopColor="#14243D" stopOpacity="1" />
-            <stop offset="88%" stopColor="#14243D" stopOpacity="1" />
-            <stop offset="100%" stopColor="#14243D" stopOpacity="0" />
+            <stop offset="0%" stopColor="#13243F" stopOpacity="0" />
+            <stop offset="12%" stopColor="#13243F" stopOpacity="1" />
+            <stop offset="88%" stopColor="#13243F" stopOpacity="1" />
+            <stop offset="100%" stopColor="#13243F" stopOpacity="0" />
           </linearGradient>
 
           <filter id="softGlow">
@@ -134,7 +134,7 @@ export default function USMapNetwork() {
 
             <motion.circle
               r="4"
-              fill="#14243D"
+              fill="#13243F"
               filter="url(#softGlow)"
               style={{
                 offsetPath: `path('${route.d}')`,
@@ -159,9 +159,9 @@ export default function USMapNetwork() {
         ))}
 
         {/* DALLAS */}
-        <circle cx="365" cy="235" r="5" fill="#14243D" />
+        <circle cx="365" cy="235" r="5" fill="#13243F" />
 
-        <circle cx="365" cy="235" r="5" fill="#14243D" opacity="0.35">
+        <circle cx="365" cy="235" r="5" fill="#13243F" opacity="0.35">
           <animate
             attributeName="r"
             from="5"
@@ -185,13 +185,13 @@ export default function USMapNetwork() {
             cx={point.x}
             cy={point.y}
             r="4"
-            fill="#14243D"
+            fill="#13243F"
             opacity="0.85"
           />
         ))}
       </svg>
 
-      <div className="absolute bottom-8 left-8 rounded-full border border-[#E3E5E8] bg-white/92 px-5 py-3 text-[13px] font-semibold text-[#14243D] shadow-[0_12px_30px_rgba(7,27,59,0.08)] backdrop-blur">
+      <div className="absolute bottom-8 left-8 rounded-full border border-[#E2E5EA] bg-white/92 px-5 py-3 text-[13px] font-semibold text-[#13243F] shadow-[0_12px_30px_rgba(7,27,59,0.08)] backdrop-blur">
         Dallas-Based · Nationwide Support
       </div>
     </div>

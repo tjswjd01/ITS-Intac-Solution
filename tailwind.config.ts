@@ -14,26 +14,22 @@ const config: Config = {
         border: "#E3E5E8",
         // Home redesign palette (Nov 2026). Additive: existing tokens above are unchanged.
         its: {
-          navy: "#14243D", // headings, primary CTAs, the single dark module
-          slate: "#758194", // dividers, large supporting type
-          "slate-ink": "#566173", // body copy on off-white (5.8:1)
-          offwhite: "#F5F6F8", // quiet surface on inner pages (cool, was warm #F7F6F3)
-          cool: "#F0F2F5", // Home section bands and proof cards
+          navy: "#13243F", // headings, primary CTAs, the single dark module
+          slate: "#8A94A3", // dividers, icons, large supporting type only (3.1:1)
+          "slate-ink": "#566173", // body copy (5.3:1 on cool)
+          offwhite: "#F5F6F8", // quiet surface on inner pages
+          cool: "#EAEDF2", // section bands and proof cards
           dusty: "#A5B5C5", // icon strokes
           "dusty-soft": "#EDF1F5", // icon tiles
-          mint: "#8FAAA5", // decorative rules and dots only
-          "mint-ink": "#4F6F69", // eyebrow text (5.1:1 on off-white)
-          coral: "#D97868", // the one highlight per section, under 3% of the page
-          "coral-ink": "#B4523F", // coral text and numbered eyebrows (5.3:1 on white)
-          "coral-soft": "#FBECE8", // highlighted card background
-          line: "#E3E5E8", // card borders
-          periwinkle: "#5A74C9", // Direct Hire accent: primary button, step highlight (white text 4.9:1)
-          "periwinkle-soft": "#E9EEFA", // periwinkle tint for tiles and chips
-          "periwinkle-ink": "#3F57A6", // periwinkle text on light surfaces (6.3:1)
-          // Direct Hire palette (additive). See DESIGN.md, "Direct Hire".
-          charcoal: "#252D35", // the one mid-page dark section and dark tiles
-          warm: "#E7EAED", // mid-tone gray bands and tiles
-          "soft-slate": "#AAB4BF", // lines, icons and secondary text on dark
+          mint: "#8FA3BE", // decorative rules and dots only
+          "mint-ink": "#3D5578", // secondary eyebrow text (7.0:1 on offwhite)
+          accent: "#2B5FB4", // the one highlight per section (white text 6.2:1)
+          "accent-ink": "#2B5FB4", // accent text and numbered eyebrows (6.2:1 on white)
+          "accent-soft": "#E8EFFA", // highlighted card background
+          line: "#E2E5EA", // card borders
+          charcoal: "#1C2430", // the one mid-page dark section and dark tiles
+          warm: "#E5E8ED", // mid-tone gray bands and tiles
+          "soft-slate": "#A3AEBE", // lines, icons and secondary text on dark
         },
       },
       boxShadow: {

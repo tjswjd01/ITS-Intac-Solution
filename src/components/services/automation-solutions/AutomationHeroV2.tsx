@@ -32,10 +32,10 @@ export default function AutomationHeroV2() {
           <div className="flex w-full min-w-0 flex-col justify-center">
             <motion.p
               {...enter(0)}
-              className="flex items-center gap-3 text-[12px] font-semibold uppercase tracking-[0.16em] text-[#B9CDC9]"
+              className="flex items-center gap-3 text-[12px] font-semibold uppercase tracking-[0.16em] text-[#C2D2E6]"
             >
               <span>{automationHero.label}</span>
-              <span aria-hidden className="h-px w-14 bg-[#B9CDC9]/60" />
+              <span aria-hidden className="h-px w-14 bg-[#C2D2E6]/60" />
             </motion.p>
 
             <motion.h1
@@ -56,7 +56,7 @@ export default function AutomationHeroV2() {
             <motion.div {...enter(0.18)} className="mt-9 flex flex-col gap-3 sm:flex-row">
               <Link
                 href={automationHero.primary.href}
-                className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-[15px] font-medium text-[#14243D] transition-colors duration-200 hover:bg-its-offwhite ${focusOnDark}`}
+                className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-[15px] font-medium text-[#13243F] transition-colors duration-200 hover:bg-its-offwhite ${focusOnDark}`}
               >
                 {automationHero.primary.label}
                 <ArrowRight className="h-4 w-4" aria-hidden />

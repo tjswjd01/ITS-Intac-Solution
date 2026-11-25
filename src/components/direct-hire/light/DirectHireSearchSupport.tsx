@@ -66,7 +66,7 @@ export default function DirectHireSearchSupport() {
           <div className="mb-5 hidden items-center gap-3 text-[12px] font-semibold uppercase tracking-[0.14em] text-[#D5DCE4] lg:flex">
             <span className="w-[calc(80%-1.5rem)]">Handled by ITS</span>
             <span className="h-px flex-1 bg-white/20" aria-hidden />
-            <span className="text-[#F2B4A6]">Your decision</span>
+            <span className="text-[#9CBDF0]">Your decision</span>
           </div>
 
           <div className="grid gap-3 lg:grid-cols-[repeat(4,minmax(0,1fr))_minmax(210px,1.08fr)] lg:gap-2">
@@ -90,7 +90,7 @@ export default function DirectHireSearchSupport() {
                   </article>
                   {index < searchSteps.length - 1 ? (
                     <ArrowRight
-                      className="absolute -right-[11px] top-1/2 z-10 hidden h-5 w-5 -translate-y-1/2 text-[#AAB4BF] lg:block"
+                      className="absolute -right-[11px] top-1/2 z-10 hidden h-5 w-5 -translate-y-1/2 text-[#A3AEBE] lg:block"
                       aria-hidden
                     />
                   ) : null}
@@ -99,8 +99,8 @@ export default function DirectHireSearchSupport() {
             })}
 
             <div className="flex min-w-0 items-center lg:pl-3">
-              <div className="w-full rounded-[18px] border border-[#F2B4A6] bg-[#F7F6F3] p-5 text-its-navy sm:p-6">
-                <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-its-coral-ink">
+              <div className="w-full rounded-[18px] border border-[#9CBDF0] bg-[#F5F6F8] p-5 text-its-navy sm:p-6">
+                <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-its-accent-ink">
                   Your decision
                 </p>
                 <h3 className="mt-3 text-[18px] font-semibold leading-[1.3] tracking-[-0.01em]">

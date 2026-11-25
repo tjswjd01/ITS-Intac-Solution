@@ -41,14 +41,14 @@ export default function WhoWePlace() {
                   <div className="flex items-center justify-between">
                     <span
                       className={`text-[11.5px] font-semibold uppercase tracking-[0.14em] ${
-                        featured ? "text-[#AFC0E6]" : "text-its-coral-ink"
+                        featured ? "text-[#AFC0E6]" : "text-its-accent-ink"
                       }`}
                     >
                       {tier.tag}
                     </span>
                     <span
                       className={`flex h-9 w-9 items-center justify-center rounded-[10px] ${
-                        featured ? "bg-white/10 text-white" : "bg-white text-its-coral-ink"
+                        featured ? "bg-white/10 text-white" : "bg-white text-its-accent-ink"
                       }`}
                     >
                       <Icon className="h-4 w-4" strokeWidth={1.7} aria-hidden />
@@ -60,7 +60,7 @@ export default function WhoWePlace() {
                   <ul className={`mt-4 space-y-2 text-[15px] leading-[1.55] ${featured ? "text-[#CBD3E6]" : "text-its-slate-ink"}`}>
                     {tier.roles.map((role) => (
                       <li key={role} className="flex gap-2.5">
-                        <span className={`mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full ${featured ? "bg-[#AFC0E6]" : "bg-its-coral"}`} />
+                        <span className={`mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full ${featured ? "bg-[#AFC0E6]" : "bg-its-accent"}`} />
                         {role}
                       </li>
                     ))}
@@ -90,7 +90,7 @@ export default function WhoWePlace() {
           </ul>
           <a
             href="#process"
-            className="inline-flex shrink-0 items-center gap-1.5 text-[14.5px] font-semibold text-its-coral-ink hover:underline"
+            className="inline-flex shrink-0 items-center gap-1.5 text-[14.5px] font-semibold text-its-accent-ink hover:underline"
           >
             See how we recruit
             <ArrowRight className="h-4 w-4" aria-hidden />

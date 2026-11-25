@@ -78,7 +78,7 @@ export default function OurCommitment() {
       ref={sectionRef}
       id="our-commitment"
       aria-labelledby="commitment-heading"
-      className="bg-[#F7F6F3] px-5 py-16 sm:py-20 md:py-24"
+      className="bg-[#F5F6F8] px-5 py-16 sm:py-20 md:py-24"
     >
       <motion.div
         className="mx-auto max-w-[1160px]"
@@ -99,15 +99,15 @@ export default function OurCommitment() {
           <motion.h2
             id="commitment-heading"
             variants={revealVariants}
-            className="mt-5 text-[clamp(2rem,4vw,2.75rem)] font-semibold leading-[1.15] tracking-[-0.035em] text-[#14243D]"
+            className="mt-5 text-[clamp(2rem,4vw,2.75rem)] font-semibold leading-[1.15] tracking-[-0.035em] text-[#13243F]"
           >
             Different Services.{" "}
-            <span className="text-[#D97868]">One Standard of Excellence.</span>
+            <span className="text-[#2B5FB4]">One Standard of Excellence.</span>
           </motion.h2>
 
           <motion.p
             variants={revealVariants}
-            className="mx-auto mt-5 max-w-[780px] text-[15px] leading-[1.8] text-[#758194] md:text-[16px]"
+            className="mx-auto mt-5 max-w-[780px] text-[15px] leading-[1.8] text-[#8A94A3] md:text-[16px]"
           >
             Whether managing people, improving processes, or operating a production floor, ITS applies
             the same commitment to accountability, measurable performance, and continuous
@@ -129,18 +129,18 @@ export default function OurCommitment() {
                 <Icon
                   size={27}
                   strokeWidth={1.5}
-                  className="text-[#758194]"
+                  className="text-[#8A94A3]"
                   aria-hidden="true"
                 />
-                <span className="text-[13px] font-semibold tabular-nums text-[#D97868]">
+                <span className="text-[13px] font-semibold tabular-nums text-[#2B5FB4]">
                   {number}
                 </span>
               </div>
 
-              <h3 className="mt-8 text-[18px] font-semibold leading-[1.3] text-[#14243D]">
+              <h3 className="mt-8 text-[18px] font-semibold leading-[1.3] text-[#13243F]">
                 {title}
               </h3>
-              <p className="mt-3 text-[14px] leading-[1.7] text-[#758194]">{description}</p>
+              <p className="mt-3 text-[14px] leading-[1.7] text-[#8A94A3]">{description}</p>
             </motion.article>
           ))}
         </motion.div>

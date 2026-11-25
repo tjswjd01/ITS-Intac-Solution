@@ -34,7 +34,7 @@ export default function DirectHireCtaLight() {
           <ul className="space-y-3">
             {ctaV3.points.map((pt) => (
               <li key={pt} className="flex items-center gap-3 rounded-2xl border border-its-line bg-white px-5 py-4 text-[15px] font-medium text-its-navy">
-                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-its-coral-soft text-its-coral-ink">
+                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-its-accent-soft text-its-accent-ink">
                   <Check className="h-3.5 w-3.5" strokeWidth={2.4} aria-hidden />
                 </span>
                 {pt}

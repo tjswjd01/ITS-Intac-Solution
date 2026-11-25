@@ -23,7 +23,7 @@
 .intro {
   max-width: 790px;
   margin: 14px 0 0;
-  color: #758194;
+  color: #8A94A3;
   font-size: 16px;
   line-height: 1.65;
 }
@@ -84,7 +84,7 @@
   justify-content: center;
   border-radius: 11px;
   background: #eef1f5;
-  color: #758194;
+  color: #8A94A3;
 }
 
 .cardNumber {
@@ -97,7 +97,7 @@
 
 .cardTitle {
   margin: 12px 0 0;
-  color: #14243d;
+  color: #13243F;
   font-size: 19px;
   font-weight: 600;
   letter-spacing: -.02em;
@@ -106,7 +106,7 @@
 
 .cardDescription {
   margin: 6px 0 0;
-  color: #758194;
+  color: #8A94A3;
   font-size: 14px;
   line-height: 1.55;
 }

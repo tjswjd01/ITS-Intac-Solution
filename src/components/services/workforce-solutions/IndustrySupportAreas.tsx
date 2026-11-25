@@ -157,12 +157,12 @@ export default function IndustrySupportAreas() {
                     <span
                       className={cn(
                         "mt-[7px] h-2 w-3 shrink-0 rounded-full bg-[#C9D2DC] transition-all duration-300",
-                        "group-hover:w-5 group-hover:bg-[#14243D]",
+                        "group-hover:w-5 group-hover:bg-[#13243F]",
                       )}
                       aria-hidden
                     />
                     <div className="min-w-0">
-                      <p className="text-[15px] font-semibold leading-snug tracking-[-0.02em] text-[#14243D] transition-colors duration-300 group-hover:text-[#14243D] md:text-[16px]">
+                      <p className="text-[15px] font-semibold leading-snug tracking-[-0.02em] text-[#13243F] transition-colors duration-300 group-hover:text-[#13243F] md:text-[16px]">
                         {item.title}
                       </p>
                       <p className="mt-1.5 text-[13px] leading-[1.65] text-[#566173] md:text-[14px]">

@@ -35,7 +35,7 @@ export default function CareersIllustration({ highlights = [] }: { highlights?: 
         </div>
 
         <div className="mt-[9%] flex flex-wrap gap-1.5">
-          {(["dusty", "teal", "slate", "coral"] as const).map((name, index) => (
+          {(["dusty", "teal", "slate", "accent"] as const).map((name, index) => (
             <span
               key={name}
               className="h-5 rounded-full"
@@ -79,7 +79,7 @@ export default function CareersIllustration({ highlights = [] }: { highlights?: 
       {highlights.length > 0 ? (
         <div className="absolute bottom-[3%] right-0 w-[46%] rounded-2xl border border-its-line bg-white p-3.5 shadow-[0_14px_34px_rgba(20,36,61,0.09)] motion-safe:animate-floatChart [animation-delay:-3s]">
           {highlights.slice(0, 3).map((item, index) => {
-            const tone = accents[(["dusty", "coral", "slate"] as const)[index]];
+            const tone = accents[(["dusty", "accent", "slate"] as const)[index]];
             return (
               <div key={item.label} className="flex items-center gap-2.5 py-1">
                 <span
@@ -98,7 +98,7 @@ export default function CareersIllustration({ highlights = [] }: { highlights?: 
       ) : null}
 
       {/* small accent dot */}
-      <span className="absolute left-[3%] top-[30%] h-3 w-3 rounded-full bg-its-coral" />
+      <span className="absolute left-[3%] top-[30%] h-3 w-3 rounded-full bg-its-accent" />
     </div>
   );
 }

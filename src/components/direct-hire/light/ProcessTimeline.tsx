@@ -40,10 +40,10 @@ export default function ProcessTimeline() {
                     </span>
                     <div
                       className={`mt-4 flex flex-1 flex-col rounded-[20px] border p-5 ${
-                        highlight ? "border-its-coral bg-white shadow-[0_14px_34px_rgba(217,120,104,0.14)]" : "border-its-line bg-white"
+                        highlight ? "border-its-accent bg-white shadow-[0_14px_34px_rgba(217,120,104,0.14)]" : "border-its-line bg-white"
                       }`}
                     >
-                      <p className={`text-[11px] font-semibold uppercase tracking-[0.14em] ${highlight ? "text-its-coral-ink" : "text-its-slate"}`}>
+                      <p className={`text-[11px] font-semibold uppercase tracking-[0.14em] ${highlight ? "text-its-accent-ink" : "text-its-slate"}`}>
                         {step.sub}
                       </p>
                       <h3 className="mt-1.5 text-[16px] font-semibold leading-[1.3] tracking-[-0.01em] text-its-navy">

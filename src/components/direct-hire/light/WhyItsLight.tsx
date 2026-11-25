@@ -32,7 +32,7 @@ export default function WhyItsLight() {
               <li key={item.word} className="rounded-[20px] border border-its-line bg-white p-6">
                 <span className="text-[12px] font-semibold tabular-nums text-its-slate">{String(index + 1).padStart(2, "0")}</span>
                 <h3 className="mt-3 text-[28px] font-semibold leading-none tracking-[-0.04em] text-its-navy">
-                  <span className="text-its-coral-ink">{item.word.slice(0, 1)}</span>
+                  <span className="text-its-accent-ink">{item.word.slice(0, 1)}</span>
                   {item.word.slice(1)}
                 </h3>
                 <p className="mt-3 text-[14.5px] leading-[1.65] text-its-slate-ink">{item.text}</p>
@@ -46,7 +46,7 @@ export default function WhyItsLight() {
             const Icon = supportingIcons[item.key];
             return (
               <li key={item.key} className="flex items-start gap-4 py-6 md:px-8 md:py-7 md:first:pl-0 md:last:pr-0">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] bg-white text-its-coral-ink shadow-[0_0_0_1px_#E3E5E8]">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] bg-white text-its-accent-ink shadow-[0_0_0_1px_#E2E5EA]">
                   <Icon className="h-4 w-4" strokeWidth={1.7} aria-hidden />
                 </span>
                 <div>

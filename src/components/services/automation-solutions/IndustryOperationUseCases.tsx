@@ -64,7 +64,7 @@ export default function IndustryOperationUseCases() {
               />
 
               <div className="flex flex-col justify-center p-6 md:p-7">
-                <h3 className="text-[20px] font-semibold tracking-[-0.03em] text-[#14243D]">
+                <h3 className="text-[20px] font-semibold tracking-[-0.03em] text-[#13243F]">
                   {item.title}
                 </h3>
                 <p className="mt-3 text-[14px] leading-[1.7] text-[#566173]">

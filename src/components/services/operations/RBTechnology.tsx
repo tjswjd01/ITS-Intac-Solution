@@ -89,7 +89,7 @@ function TechnologyCard({
       </div>
 
       <div className="p-6">
-        <h3 className="text-[20px] font-semibold tracking-[-0.03em] text-[#14243D]">
+        <h3 className="text-[20px] font-semibold tracking-[-0.03em] text-[#13243F]">
           {item.title}
         </h3>
 

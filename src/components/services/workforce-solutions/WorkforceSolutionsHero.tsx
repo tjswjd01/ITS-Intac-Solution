@@ -44,18 +44,18 @@ export default function WorkforceSolutionsHero() {
 
       <div className="layout-container relative z-10 w-full min-w-0">
         <div className="mx-auto flex w-full min-w-0 max-w-5xl flex-col items-center justify-center text-center lg:max-w-6xl">
-          <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-its-coral-ink">
-            <span className="h-2 w-2 rounded-full bg-its-coral" aria-hidden />
+          <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-its-accent-ink">
+            <span className="h-2 w-2 rounded-full bg-its-accent" aria-hidden />
             Staffing &amp; Workforce Solutions
           </p>
 
           <h1 className="mt-6 w-full">
-            <span className="block text-[clamp(1.5rem,5.5vw,2.75rem)] font-medium leading-[1.2] tracking-[-0.04em] text-[#14243D] lg:whitespace-nowrap">
+            <span className="block text-[clamp(1.5rem,5.5vw,2.75rem)] font-medium leading-[1.2] tracking-[-0.04em] text-[#13243F] lg:whitespace-nowrap">
               We employ the workforce. You keep the work.
             </span>
 
             <span
-              className="relative mx-auto mt-5 flex min-h-[1.3em] w-full max-w-xl items-center justify-center overflow-hidden px-2 pb-1 text-[clamp(2rem,10vw,4.75rem)] font-bold leading-[1.15] tracking-[-0.04em] text-[#1D3252] md:mt-6"
+              className="relative mx-auto mt-5 flex min-h-[1.3em] w-full max-w-xl items-center justify-center overflow-hidden px-2 pb-1 text-[clamp(2rem,10vw,4.75rem)] font-bold leading-[1.15] tracking-[-0.04em] text-[#1C3257] md:mt-6"
               aria-live="polite"
             >
               {words.map((word, index) => (
@@ -89,7 +89,7 @@ export default function WorkforceSolutionsHero() {
             <div className="mt-8 flex justify-center px-2 sm:mt-10">
               <Button
                 href="/contact"
-                className="h-12 w-full max-w-sm gap-2 rounded-full bg-[#14243D] px-7 text-[15px] text-white hover:bg-[#1D3252] sm:w-auto"
+                className="h-12 w-full max-w-sm gap-2 rounded-full bg-[#13243F] px-7 text-[15px] text-white hover:bg-[#1C3257] sm:w-auto"
               >
               Request Workforce Support
               <MoveRight className="h-4 w-4" aria-hidden />

@@ -18,8 +18,8 @@ const eyebrowToneStyles: Record<
   EyebrowTone,
   { text: string; dot: string }
 > = {
-  navy: { text: "text-its-coral-ink", dot: "bg-its-coral" },
-  black: { text: "text-its-coral-ink", dot: "bg-its-coral" },
+  navy: { text: "text-its-accent-ink", dot: "bg-its-accent" },
+  black: { text: "text-its-accent-ink", dot: "bg-its-accent" },
 };
 
 export default function OperationsSectionHeader({

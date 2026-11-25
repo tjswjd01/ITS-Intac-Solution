@@ -73,7 +73,7 @@ export default function DirectHireModelDifference() {
             <ul className="grid flex-1 grid-cols-2 gap-x-5 gap-y-3 sm:grid-cols-4 md:border-l md:border-white/20 md:pl-8">
               {sharedSupport.map((item, index) => (
                 <li key={item} className="flex items-start gap-2.5 text-[14px] leading-[1.45] text-white sm:text-[14.5px]">
-                  <span className="mt-0.5 text-[11px] font-semibold tabular-nums text-[#F2B4A6]">
+                  <span className="mt-0.5 text-[11px] font-semibold tabular-nums text-[#9CBDF0]">
                     0{index + 1}
                   </span>
                   <span>{item}</span>
@@ -94,7 +94,7 @@ export default function DirectHireModelDifference() {
                 >
                   <div className="flex items-start justify-between gap-4">
                     <div>
-                      <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-its-coral-ink">
+                      <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-its-accent-ink">
                         {model.featured ? "This page" : "Related model"}
                       </p>
                       <h3 className="mt-2 text-[22px] font-semibold tracking-[-0.025em] text-its-navy sm:text-[24px]">
@@ -129,7 +129,7 @@ export default function DirectHireModelDifference() {
           Need support beyond recruiting and employment administration?{" "}
           <Link
             href="/services/operations"
-            className="inline-flex items-center gap-1.5 font-semibold text-its-navy underline decoration-its-coral decoration-2 underline-offset-4 hover:text-its-coral-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-its-navy"
+            className="inline-flex items-center gap-1.5 font-semibold text-its-navy underline decoration-its-accent decoration-2 underline-offset-4 hover:text-its-accent-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-its-navy"
           >
             Explore Managed Operations
             <ArrowRight className="h-3.5 w-3.5" aria-hidden />

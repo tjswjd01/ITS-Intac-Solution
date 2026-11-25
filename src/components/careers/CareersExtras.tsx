@@ -14,11 +14,11 @@ export function CareersResumeBanner() {
     <section aria-labelledby="resume-heading" className="bg-its-offwhite pb-16 md:pb-20">
       <div className="layout-container">
         <div className="flex flex-col gap-6 rounded-[24px] bg-its-navy px-7 py-8 sm:px-10 md:flex-row md:items-center md:gap-8 lg:px-12">
-          <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-white/10 text-[#B9CDC9]">
+          <span className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-white/10 text-[#C2D2E6]">
             <FileText className="h-7 w-7" strokeWidth={1.5} aria-hidden />
           </span>
           <div className="flex-1">
-            <p className="text-[12px] font-semibold uppercase tracking-[0.16em] text-[#B9CDC9]">
+            <p className="text-[12px] font-semibold uppercase tracking-[0.16em] text-[#C2D2E6]">
               {resumeBanner.label}
             </p>
             <h2

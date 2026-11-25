@@ -16,9 +16,9 @@ type Values = {
 
 const initialValues: Values = { name: "", company: "", email: "", message: "" };
 const inputClass =
-  "h-11 w-full rounded-full border border-[#D5DAE1] bg-white px-4 text-[14px] text-its-navy outline-none placeholder:text-its-slate focus:border-its-navy focus:ring-2 focus:ring-its-navy/15 aria-[invalid=true]:border-[#A93B2B]";
+  "h-11 w-full rounded-full border border-[#D5DAE1] bg-white px-4 text-[14px] text-its-navy outline-none placeholder:text-its-slate focus:border-its-navy focus:ring-2 focus:ring-its-navy/15 aria-[invalid=true]:border-[#1E4891]";
 const textareaClass =
-  "min-h-[92px] w-full resize-y rounded-[16px] border border-[#D5DAE1] bg-white px-4 py-3 text-[14px] text-its-navy outline-none placeholder:text-its-slate focus:border-its-navy focus:ring-2 focus:ring-its-navy/15 aria-[invalid=true]:border-[#A93B2B]";
+  "min-h-[92px] w-full resize-y rounded-[16px] border border-[#D5DAE1] bg-white px-4 py-3 text-[14px] text-its-navy outline-none placeholder:text-its-slate focus:border-its-navy focus:ring-2 focus:ring-its-navy/15 aria-[invalid=true]:border-[#1E4891]";
 
 export default function ServicesInquiryForm({ deliveryReady }: { deliveryReady: boolean }) {
   const [values, setValues] = useState<Values>(initialValues);
@@ -101,8 +101,8 @@ export default function ServicesInquiryForm({ deliveryReady }: { deliveryReady: 
 
   if (status === "sent") {
     return (
-      <div role="status" className="rounded-[14px] border border-[#DCE7E2] bg-[#F7FAF8] p-5">
-        <CircleCheck className="h-6 w-6 text-[#4F6F69]" aria-hidden />
+      <div role="status" className="rounded-[14px] border border-[#DCE4EE] bg-[#F7F9FC] p-5">
+        <CircleCheck className="h-6 w-6 text-[#3D5578]" aria-hidden />
         <h3 ref={sentTitle} tabIndex={-1} className="mt-3 font-semibold text-its-navy outline-none">
           Request received
         </h3>
@@ -116,7 +116,7 @@ export default function ServicesInquiryForm({ deliveryReady }: { deliveryReady: 
   return (
     <div>
       {!deliveryReady || status === "unavailable" ? (
-        <div role="status" className="mb-4 flex gap-2 rounded-[12px] border border-[#EAD9B4] bg-[#FAF1DF] p-3 text-[12.5px] leading-[1.5] text-[#5E4310]">
+        <div role="status" className="mb-4 flex gap-2 rounded-[12px] border border-[#C2D2E6] bg-[#EAEDF2] p-3 text-[12.5px] leading-[1.5] text-[#5E4310]">
           <CircleAlert className="mt-0.5 h-4 w-4 shrink-0" aria-hidden />
           <p>
             This form cannot send right now. Please email{" "}
@@ -215,7 +215,7 @@ export default function ServicesInquiryForm({ deliveryReady }: { deliveryReady: 
         </div>
 
         {status === "failed" ? (
-          <p role="alert" className="text-[12.5px] leading-[1.5] text-[#A93B2B]">
+          <p role="alert" className="text-[12.5px] leading-[1.5] text-[#1E4891]">
             Your inquiry was not sent. Please try again or email{" "}
             <Link className="font-semibold underline" href={`mailto:${CONTACT_MAILBOXES.business}`}>{CONTACT_MAILBOXES.business}</Link>.
           </p>
@@ -250,7 +250,7 @@ function Field({
       <label htmlFor={id} className="sr-only">{label}</label>
       {children}
       {error ? (
-        <p id={`${id}-error`} className="mt-1 text-[12px] leading-[1.4] text-[#A93B2B]">
+        <p id={`${id}-error`} className="mt-1 text-[12px] leading-[1.4] text-[#1E4891]">
           {error}
         </p>
       ) : null}

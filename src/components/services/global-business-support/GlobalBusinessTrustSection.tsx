@@ -14,10 +14,10 @@ import {
   GBS_BORDER,
 } from "@/components/services/global-business-support/globalBusinessTheme";
 
-const NAVY = "#14243D";
+const NAVY = "#13243F";
 const ICON_SLATE = "#334155";
-const ICON_BG = "#F0F2F5";
-const TIMELINE_LINE = "#E3E5E8";
+const ICON_BG = "#EAEDF2";
+const TIMELINE_LINE = "#E2E5EA";
 
 const stats = [
   { value: "20+", label: "Years Experience" },

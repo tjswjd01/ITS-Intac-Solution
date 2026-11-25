@@ -89,7 +89,7 @@ export default function WorkforceAdvantage() {
                   <Icon className="h-5 w-5" strokeWidth={1.75} />
                 </div>
 
-                <h3 className="mt-5 text-[17px] font-semibold tracking-[-0.03em] text-[#14243D]">
+                <h3 className="mt-5 text-[17px] font-semibold tracking-[-0.03em] text-[#13243F]">
                   {item.title}
                 </h3>
 

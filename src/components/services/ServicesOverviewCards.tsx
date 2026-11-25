@@ -212,11 +212,11 @@ function CategoryOverviewCard({ card, accent }: { card: CategoryCard; accent: Ac
     <article className="flex min-h-[340px] overflow-hidden rounded-[20px] border border-its-line bg-white shadow-[0_8px_32px_rgba(15,23,42,0.05)]">
       <div className="flex min-w-0 flex-1 flex-col p-5 md:p-6">
         <div className="flex items-start gap-3">
-          <span className="text-[28px] font-semibold leading-none tracking-[-0.04em] text-its-coral-ink md:text-[30px]">
+          <span className="text-[28px] font-semibold leading-none tracking-[-0.04em] text-its-accent-ink md:text-[30px]">
             {card.number}
           </span>
           <div>
-            <h3 className="text-[21px] font-semibold tracking-[-0.03em] text-[#14243D] md:text-[22px]">
+            <h3 className="text-[21px] font-semibold tracking-[-0.03em] text-[#13243F] md:text-[22px]">
               {card.title}
             </h3>
             <p className="mt-1.5 text-[13px] leading-[1.6] text-neutral-500">
@@ -242,7 +242,7 @@ function CategoryOverviewCard({ card, accent }: { card: CategoryCard; accent: Ac
                 </span>
 
                 <p className="min-w-0 text-[13px] leading-[1.45] text-neutral-500">
-                  <span className="font-semibold text-[#14243D]">
+                  <span className="font-semibold text-[#13243F]">
                     {service.title}
                   </span>
                   {" — "}
@@ -255,7 +255,7 @@ function CategoryOverviewCard({ card, accent }: { card: CategoryCard; accent: Ac
 
         <Link
           href={card.href}
-          className="mt-4 inline-flex items-center gap-1 text-[13px] font-medium text-[#14243D] transition hover:text-[#14243D]"
+          className="mt-4 inline-flex items-center gap-1 text-[13px] font-medium text-[#13243F] transition hover:text-[#13243F]"
         >
           {card.exploreLabel}
           <span aria-hidden>→</span>

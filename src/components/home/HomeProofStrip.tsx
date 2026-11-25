@@ -22,7 +22,7 @@ export default function HomeProofStrip() {
                 key={item.key}
                 className="flex min-h-[106px] items-center gap-4 px-5 py-5 sm:px-7 md:min-h-[118px] md:justify-center lg:px-9 [&:not(:first-child)]:border-t md:[&:not(:first-child)]:border-l md:[&:not(:first-child)]:border-t-0"
               >
-                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#F3F5F8] text-[#14243D]">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#F3F5F8] text-[#13243F]">
                   <Icon className="h-5 w-5" strokeWidth={1.7} aria-hidden />
                 </span>
                 <span>

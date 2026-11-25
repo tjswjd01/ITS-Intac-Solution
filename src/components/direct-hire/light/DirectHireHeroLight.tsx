@@ -7,7 +7,7 @@ import { heroV3, strengthsV3 } from "@/content/directHire";
 import ShortlistIllustration from "./ShortlistIllustration";
 
 export const quietLinkClassName =
-  "inline-flex min-h-12 items-center gap-2 px-2 text-[15px] font-semibold text-its-navy underline decoration-its-coral decoration-2 underline-offset-[6px] transition-colors hover:text-its-coral-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-its-navy";
+  "inline-flex min-h-12 items-center gap-2 px-2 text-[15px] font-semibold text-its-navy underline decoration-its-accent decoration-2 underline-offset-[6px] transition-colors hover:text-its-accent-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-its-navy";
 
 const icons: Record<(typeof strengthsV3)[number]["key"], LucideIcon> = {
   engineering: Cog,
@@ -51,7 +51,7 @@ export default function DirectHireHeroLight() {
             const Icon = icons[item.key];
             return (
               <li key={item.key} className="flex items-start gap-4 py-6 md:px-8 md:py-7 md:first:pl-0 md:last:pr-0">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] bg-its-coral-soft text-its-coral-ink">
+                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] bg-its-accent-soft text-its-accent-ink">
                   <Icon className="h-4 w-4" strokeWidth={1.7} aria-hidden />
                 </span>
                 <div>

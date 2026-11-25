@@ -102,7 +102,7 @@ function MobileServiceCard({ item, isActive, onActivate }: AccordionItemProps) {
       onClick={onActivate}
       className={cn(
         "w-full overflow-hidden rounded-2xl border text-left transition-all",
-        isActive ? "border-[#14243D]/25 shadow-[0_12px_32px_rgba(10,58,134,0.12)]" : "border-[#E3E5E8] bg-white",
+        isActive ? "border-[#13243F]/25 shadow-[0_12px_32px_rgba(10,58,134,0.12)]" : "border-[#E2E5EA] bg-white",
       )}
     >
       {isActive ? (
@@ -127,8 +127,8 @@ function MobileServiceCard({ item, isActive, onActivate }: AccordionItemProps) {
         </div>
       ) : (
         <div className="flex items-center justify-between px-4 py-4">
-          <span className="text-[15px] font-semibold text-[#14243D]">{item.title}</span>
-          <span className="text-[#14243D]">+</span>
+          <span className="text-[15px] font-semibold text-[#13243F]">{item.title}</span>
+          <span className="text-[#13243F]">+</span>
         </div>
       )}
     </button>
@@ -145,7 +145,7 @@ export default function ServicesHero2() {
           <div className="flex flex-col items-center gap-10 lg:flex-row lg:items-center lg:justify-between lg:gap-12">
             <div className="w-full text-center lg:w-[42%] lg:text-left">
               <p className="eyebrow justify-center lg:justify-start">
-                <span className="h-2 w-2 rounded-full bg-its-coral" aria-hidden />
+                <span className="h-2 w-2 rounded-full bg-its-accent" aria-hidden />
                 Our Solutions
               </p>
               <h1 className="section-title mx-auto mt-5 max-w-none lg:mx-0 lg:max-w-[16ch]">

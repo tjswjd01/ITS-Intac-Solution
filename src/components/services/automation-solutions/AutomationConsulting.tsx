@@ -42,7 +42,7 @@ export default function AutomationConsulting() {
                   <Reveal delay={index * 0.05} className="h-full">
                     <div className="flex h-full flex-col rounded-[20px] border border-white/10 bg-white/[0.05] p-6">
                       <div className="flex items-center justify-between">
-                        <span className="flex h-10 w-10 items-center justify-center rounded-[11px] bg-white/10 text-[#F2B4A6]">
+                        <span className="flex h-10 w-10 items-center justify-center rounded-[11px] bg-white/10 text-[#9CBDF0]">
                           <Icon className="h-5 w-5" strokeWidth={1.6} aria-hidden />
                         </span>
                         <span className="text-[12px] font-semibold tabular-nums text-white/40">

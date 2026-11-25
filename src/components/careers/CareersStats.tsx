@@ -25,7 +25,7 @@ export default function CareersStats({ stats, available }: { stats: JobStats; av
         ? { value: "—", hint: available ? "Posting dates not available" : "Not available right now" }
         : show(stats.newThisWeek, "Posted in the last 7 days")),
       icon: Sparkles,
-      accent: "coral",
+      accent: "accent",
     },
   ];
 

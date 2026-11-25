@@ -19,7 +19,7 @@ export default function NumberedSectionEyebrow({
         className,
       )}
     >
-      <span className="tabular-nums text-[#C8614F]">{number}</span>
+      <span className="tabular-nums text-[#2555A6]">{number}</span>
       <span>{label}</span>
     </p>
   );

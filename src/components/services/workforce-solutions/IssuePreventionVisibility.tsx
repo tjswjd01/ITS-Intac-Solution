@@ -59,7 +59,7 @@ function NemoFeatureCell({
   return (
     <article className={cn("flex flex-col p-5 md:p-6 lg:p-7", className)}>
       <div>
-        <h3 className="text-[15px] font-semibold tracking-[-0.03em] text-[#14243D] md:text-base">
+        <h3 className="text-[15px] font-semibold tracking-[-0.03em] text-[#13243F] md:text-base">
           {feature.title}
         </h3>
         <p className="mt-2 text-[13px] leading-[1.65] text-[#566173]">
@@ -75,7 +75,7 @@ function NemoFeatureCell({
             className="h-full w-full object-cover object-top"
           />
         ) : (
-          <div className="flex h-full flex-col items-center justify-center gap-2 bg-[linear-gradient(180deg,#F5F6F8_0%,#EEF2F6_100%)] text-[#758194]">
+          <div className="flex h-full flex-col items-center justify-center gap-2 bg-[linear-gradient(180deg,#F5F6F8_0%,#EEF2F6_100%)] text-[#8A94A3]">
             <ImageIcon className="h-5 w-5" strokeWidth={1.5} aria-hidden />
             <span className="text-[11px] font-medium tracking-[0.04em] uppercase">
               Screenshot placeholder
@@ -102,8 +102,8 @@ export default function IssuePreventionVisibility() {
             transition={{ duration: 0.45 }}
             className="w-full min-w-0 lg:sticky lg:top-28"
           >
-            <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-its-coral-ink">
-              <span className="h-2 w-2 rounded-full bg-its-coral" aria-hidden />
+            <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-its-accent-ink">
+              <span className="h-2 w-2 rounded-full bg-its-accent" aria-hidden />
               Issue Prevention & Workforce Visibility
             </p>
 
@@ -118,8 +118,8 @@ export default function IssuePreventionVisibility() {
               visible, and coordinated workforce operation.
             </p>
 
-            <div className="mt-8 rounded-2xl border border-[#14243D]/12 bg-[#F6F9FF] px-5 py-5 md:mt-10">
-              <p className="text-[15px] font-semibold tracking-[-0.02em] text-[#14243D] md:text-base">
+            <div className="mt-8 rounded-2xl border border-[#13243F]/12 bg-[#F5F6F8] px-5 py-5 md:mt-10">
+              <p className="text-[15px] font-semibold tracking-[-0.02em] text-[#13243F] md:text-base">
                 More than staffing.
                 <br />
                 Fully managed workforce operations.
@@ -133,7 +133,7 @@ export default function IssuePreventionVisibility() {
             </div>
 
             <div className="mt-6 flex items-center gap-2">
-              <span className="rounded-full border border-[#14243D]/15 bg-[#EEF4FF] px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-its-coral-ink">
+              <span className="rounded-full border border-[#13243F]/15 bg-[#EEF4FF] px-3 py-1 text-[11px] font-semibold uppercase tracking-[0.16em] text-its-accent-ink">
                 NEMO Platform
               </span>
               <span className="text-[13px] text-[#566173]">
@@ -158,7 +158,7 @@ export default function IssuePreventionVisibility() {
                   viewport={{ once: true, margin: "-40px" }}
                   transition={{ duration: 0.4, delay: 0.06 + index * 0.05 }}
                   className={cn(
-                    "border-[#E3E5E8]",
+                    "border-[#E2E5EA]",
                     index < nemoShowcaseFeatures.length - 1 && "max-sm:border-b",
                     index % 2 === 0 && "sm:border-r",
                     index < 2 && "sm:border-b",

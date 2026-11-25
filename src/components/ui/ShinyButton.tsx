@@ -52,7 +52,7 @@ export function ShinyButton({
           --shiny-cta-bg: #0f172a;
           --shiny-cta-bg-subtle: #1e293b;
           --shiny-cta-fg: #ffffff;
-          --shiny-cta-highlight: #2563eb;
+          --shiny-cta-highlight: #2B5FB4;
           --shiny-cta-highlight-subtle: #A5B5C5;
           --animation: gradient-angle linear infinite;
           --duration: 5s;

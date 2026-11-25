@@ -2,7 +2,7 @@
 
 export default function LandingWhoWeAre() {
   return (
-    <section className="relative overflow-hidden bg-[#FAF9F6] py-28">
+    <section className="relative overflow-hidden bg-[#F5F6F8] py-28">
       <div className="layout-container">
         <div className="grid items-center gap-16 lg:grid-cols-[0.78fr_1.22fr] lg:gap-20">
           {/* LEFT CONTENT */}
@@ -12,7 +12,7 @@ export default function LandingWhoWeAre() {
               <span>Who We Are</span>
             </div>
 
-            <h2 className="mt-7 text-[clamp(28px,2.25vw,38px)] font-[500] leading-[1.1] tracking-[-0.04em] text-[#14243D]">
+            <h2 className="mt-7 text-[clamp(28px,2.25vw,38px)] font-[500] leading-[1.1] tracking-[-0.04em] text-[#13243F]">
               More Than a Vendor.
               <span className="block">Your Device &amp; Workforce</span>
               <span className="block text-[#8B93A1]">
@@ -73,7 +73,7 @@ export default function LandingWhoWeAre() {
 
               <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(5,10,18,0.34),rgba(5,10,18,0.04)_58%)]" />
 
-              <div className="absolute left-6 top-6 rounded-full bg-white/90 px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-its-coral-ink backdrop-blur">
+              <div className="absolute left-6 top-6 rounded-full bg-white/90 px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-its-accent-ink backdrop-blur">
                 Automated Operations
               </div>
             </div>
@@ -86,7 +86,7 @@ export default function LandingWhoWeAre() {
                 className="h-full w-full object-cover"
               />
               <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(5,10,18,0.28),transparent_62%)]" />
-              <div className="absolute bottom-5 left-5 rounded-full bg-white/90 px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-its-coral-ink backdrop-blur">
+              <div className="absolute bottom-5 left-5 rounded-full bg-white/90 px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-its-accent-ink backdrop-blur">
                 Quality Assurance
               </div>
             </div>
@@ -94,12 +94,12 @@ export default function LandingWhoWeAre() {
             {/* BOTTOM TWO CARDS */}
             <div className="grid gap-5 md:grid-cols-[0.72fr_1fr]">
               {/* KPI CARD */}
-              <div className="flex min-h-[210px] flex-col justify-between rounded-[28px] border border-[#E5E8ED] bg-[#FCFCFB] p-7 shadow-[0_20px_44px_rgba(15,23,42,0.07)]">
+              <div className="flex min-h-[210px] flex-col justify-between rounded-[28px] border border-[#E5E8ED] bg-[#FCFCFD] p-7 shadow-[0_20px_44px_rgba(15,23,42,0.07)]">
                 <div className="flex h-11 w-11 items-center justify-center rounded-full border border-[#DDE3EA] text-[#073A73]">
                   ✓
                 </div>
 
-                <p className="text-[1.45rem] font-[500] leading-[1.05] tracking-[-0.04em] text-[#14243D]">
+                <p className="text-[1.45rem] font-[500] leading-[1.05] tracking-[-0.04em] text-[#13243F]">
                   10M+ devices
                   <span className="block">processed with</span>
                   <span className="block">precision and care.</span>
@@ -114,7 +114,7 @@ export default function LandingWhoWeAre() {
                   className="h-full w-full object-cover"
                 />
                 <div className="absolute inset-0 bg-[linear-gradient(to_top,rgba(5,10,18,0.28),transparent_62%)]" />
-                <div className="absolute bottom-5 left-5 rounded-full bg-white/90 px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-its-coral-ink backdrop-blur">
+                <div className="absolute bottom-5 left-5 rounded-full bg-white/90 px-4 py-2 text-[10px] font-semibold uppercase tracking-[0.18em] text-its-accent-ink backdrop-blur">
                   Device Refurbishment
                 </div>
               </div>

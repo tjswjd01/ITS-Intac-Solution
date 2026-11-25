@@ -42,11 +42,11 @@ export default function LandingWhatWeDo() {
           {/* LEFT */}
           <div>
             <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-[#5F6B7A]">
-              <span className="h-2 w-2 rounded-full bg-its-coral" />
+              <span className="h-2 w-2 rounded-full bg-its-accent" />
               What We Do
             </p>
 
-            <h2 className="mt-6 max-w-[520px] text-[clamp(30px,2.5vw,42px)] font-[500] leading-[1.08] tracking-[-0.04em] text-[#14243D]">
+            <h2 className="mt-6 max-w-[520px] text-[clamp(30px,2.5vw,42px)] font-[500] leading-[1.08] tracking-[-0.04em] text-[#13243F]">
               Device &amp; Workforce Services
               <br />
               <span className="text-[#8B929D]">Built to Scale.</span>
@@ -85,7 +85,7 @@ export default function LandingWhatWeDo() {
 
               {/* RIGHT SIDE */}
               <div>
-                <h3 className="text-[18px] font-[520] leading-[1.2] tracking-[-0.03em] text-[#14243D]">
+                <h3 className="text-[18px] font-[520] leading-[1.2] tracking-[-0.03em] text-[#13243F]">
                   {service.title}
                 </h3>
 

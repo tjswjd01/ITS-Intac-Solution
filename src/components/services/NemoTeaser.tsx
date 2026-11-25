@@ -56,7 +56,7 @@ function MockStat({
       <p
         className={cn(
           "mt-1 text-lg font-semibold tracking-[-0.03em]",
-          accent ? "text-[#14243D]" : "text-[#14243D]"
+          accent ? "text-[#13243F]" : "text-[#13243F]"
         )}
       >
         {value}
@@ -71,7 +71,7 @@ function BarChartMock({ heights }: { heights: string[] }) {
       {heights.map((height, index) => (
         <div key={`${height}-${index}`} className="flex flex-1 flex-col justify-end">
           <div
-            className="rounded-t-md bg-[#14243D]/80"
+            className="rounded-t-md bg-[#13243F]/80"
             style={{ height }}
             aria-hidden
           />
@@ -95,10 +95,10 @@ function DashboardPreview({ activeTab }: { activeTab: TabId }) {
       <div className="flex min-h-[420px] flex-col md:min-h-[480px] md:flex-row">
         <aside className="hidden w-[168px] shrink-0 border-r border-black/[0.06] bg-white p-4 md:block">
           <div className="flex items-center gap-2">
-            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#14243D] text-[11px] font-bold text-white">
+            <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#13243F] text-[11px] font-bold text-white">
               N
             </div>
-            <span className="text-sm font-semibold tracking-[-0.02em] text-[#14243D]">
+            <span className="text-sm font-semibold tracking-[-0.02em] text-[#13243F]">
               NEMO
             </span>
           </div>
@@ -112,7 +112,7 @@ function DashboardPreview({ activeTab }: { activeTab: TabId }) {
                   className={cn(
                     "flex items-center gap-2 rounded-lg px-2.5 py-2 text-[12px] font-medium",
                     item.active
-                      ? "bg-[#EDF1F5] text-[#14243D]"
+                      ? "bg-[#EDF1F5] text-[#13243F]"
                       : "text-neutral-500"
                   )}
                 >
@@ -130,7 +130,7 @@ function DashboardPreview({ activeTab }: { activeTab: TabId }) {
               <p className="text-[11px] font-medium uppercase tracking-[0.16em] text-neutral-400">
                 NEMO Dashboard
               </p>
-              <h3 className="text-sm font-semibold text-[#14243D] md:text-[15px]">
+              <h3 className="text-sm font-semibold text-[#13243F] md:text-[15px]">
                 {tabTitles[activeTab]}
               </h3>
             </div>
@@ -152,7 +152,7 @@ function DashboardPreview({ activeTab }: { activeTab: TabId }) {
                 <MockStat label="On Shift" value="118" />
                 <MockStat label="Open Roles" value="6" />
                 <div className="rounded-xl border border-black/[0.06] bg-white p-4 md:col-span-2">
-                  <p className="text-xs font-semibold text-[#14243D]">
+                  <p className="text-xs font-semibold text-[#13243F]">
                     Attendance Trend
                   </p>
                   <div className="mt-3">
@@ -162,7 +162,7 @@ function DashboardPreview({ activeTab }: { activeTab: TabId }) {
                   </div>
                 </div>
                 <div className="rounded-xl border border-black/[0.06] bg-white p-4">
-                  <p className="text-xs font-semibold text-[#14243D]">
+                  <p className="text-xs font-semibold text-[#13243F]">
                     Workforce Status
                   </p>
                   <div className="mt-3 space-y-2">
@@ -175,8 +175,8 @@ function DashboardPreview({ activeTab }: { activeTab: TabId }) {
                         key={name}
                         className="flex items-center justify-between rounded-lg bg-[#F5F6F8] px-2.5 py-2 text-[11px]"
                       >
-                        <span className="font-medium text-[#14243D]">{name}</span>
-                        <span className="text-[#14243D]">{status}</span>
+                        <span className="font-medium text-[#13243F]">{name}</span>
+                        <span className="text-[#13243F]">{status}</span>
                       </div>
                     ))}
                   </div>
@@ -187,7 +187,7 @@ function DashboardPreview({ activeTab }: { activeTab: TabId }) {
             {activeTab === "team-chat" && (
               <div className="grid gap-3 md:grid-cols-[1.1fr_0.9fr]">
                 <div className="rounded-xl border border-black/[0.06] bg-white p-4">
-                  <p className="text-xs font-semibold text-[#14243D]">
+                  <p className="text-xs font-semibold text-[#13243F]">
                     Team Activity
                   </p>
                   <div className="mt-3 space-y-2.5">
@@ -206,7 +206,7 @@ function DashboardPreview({ activeTab }: { activeTab: TabId }) {
                   </div>
                 </div>
                 <div className="rounded-xl border border-black/[0.06] bg-white p-4">
-                  <p className="text-xs font-semibold text-[#14243D]">
+                  <p className="text-xs font-semibold text-[#13243F]">
                     Live Channels
                   </p>
                   <div className="mt-3 space-y-2">
@@ -219,7 +219,7 @@ function DashboardPreview({ activeTab }: { activeTab: TabId }) {
                         key={channel}
                         className="flex items-center justify-between rounded-lg bg-[#EDF1F5] px-2.5 py-2 text-[11px]"
                       >
-                        <span className="font-medium text-[#14243D]">
+                        <span className="font-medium text-[#13243F]">
                           {channel}
                         </span>
                         <span className="text-neutral-500">{count}</span>
@@ -236,7 +236,7 @@ function DashboardPreview({ activeTab }: { activeTab: TabId }) {
                 <MockStat label="Operating Cost" value="$516K" />
                 <MockStat label="Net Margin" value="18.4%" />
                 <div className="rounded-xl border border-black/[0.06] bg-white p-4 md:col-span-2">
-                  <p className="text-xs font-semibold text-[#14243D]">
+                  <p className="text-xs font-semibold text-[#13243F]">
                     Financial Summary
                   </p>
                   <div className="mt-3">
@@ -246,7 +246,7 @@ function DashboardPreview({ activeTab }: { activeTab: TabId }) {
                   </div>
                 </div>
                 <div className="rounded-xl border border-black/[0.06] bg-white p-4">
-                  <p className="text-xs font-semibold text-[#14243D]">
+                  <p className="text-xs font-semibold text-[#13243F]">
                     Pending Approvals
                   </p>
                   <div className="mt-3 space-y-2 text-[11px] text-neutral-600">
@@ -261,18 +261,18 @@ function DashboardPreview({ activeTab }: { activeTab: TabId }) {
             {activeTab === "analytics" && (
               <div className="grid gap-3 md:grid-cols-[1.2fr_0.8fr]">
                 <div className="rounded-xl border border-black/[0.06] bg-white p-4">
-                  <p className="text-xs font-semibold text-[#14243D]">
+                  <p className="text-xs font-semibold text-[#13243F]">
                     Operational Analytics
                   </p>
                   <div className="mt-4 h-36 rounded-xl bg-gradient-to-b from-[#EDF1F5] to-white p-3">
                     <div className="relative h-full">
-                      <div className="absolute bottom-0 left-[8%] h-[42%] w-[10%] rounded-t bg-[#14243D]/25" />
-                      <div className="absolute bottom-0 left-[24%] h-[58%] w-[10%] rounded-t bg-[#14243D]/35" />
-                      <div className="absolute bottom-0 left-[40%] h-[52%] w-[10%] rounded-t bg-[#14243D]/30" />
-                      <div className="absolute bottom-0 left-[56%] h-[68%] w-[10%] rounded-t bg-[#14243D]/45" />
-                      <div className="absolute bottom-0 left-[72%] h-[62%] w-[10%] rounded-t bg-[#14243D]/40" />
-                      <div className="absolute bottom-[52%] left-[8%] right-[8%] h-px bg-[#758194]/40" />
-                      <div className="absolute bottom-[72%] left-[8%] right-[8%] h-px bg-[#758194]/25" />
+                      <div className="absolute bottom-0 left-[8%] h-[42%] w-[10%] rounded-t bg-[#13243F]/25" />
+                      <div className="absolute bottom-0 left-[24%] h-[58%] w-[10%] rounded-t bg-[#13243F]/35" />
+                      <div className="absolute bottom-0 left-[40%] h-[52%] w-[10%] rounded-t bg-[#13243F]/30" />
+                      <div className="absolute bottom-0 left-[56%] h-[68%] w-[10%] rounded-t bg-[#13243F]/45" />
+                      <div className="absolute bottom-0 left-[72%] h-[62%] w-[10%] rounded-t bg-[#13243F]/40" />
+                      <div className="absolute bottom-[52%] left-[8%] right-[8%] h-px bg-[#8A94A3]/40" />
+                      <div className="absolute bottom-[72%] left-[8%] right-[8%] h-px bg-[#8A94A3]/25" />
                     </div>
                   </div>
                 </div>
@@ -280,7 +280,7 @@ function DashboardPreview({ activeTab }: { activeTab: TabId }) {
                   <MockStat label="Throughput" value="98.2%" accent />
                   <MockStat label="SLA Compliance" value="96.7%" />
                   <div className="rounded-xl border border-black/[0.06] bg-white p-4">
-                    <p className="text-xs font-semibold text-[#14243D]">
+                    <p className="text-xs font-semibold text-[#13243F]">
                       Key Insight
                     </p>
                     <p className="mt-2 text-[11px] leading-5 text-neutral-600">
@@ -295,7 +295,7 @@ function DashboardPreview({ activeTab }: { activeTab: TabId }) {
             {activeTab === "reports" && (
               <div className="grid gap-3 md:grid-cols-[1fr_1fr]">
                 <div className="rounded-xl border border-black/[0.06] bg-white p-4">
-                  <p className="text-xs font-semibold text-[#14243D]">
+                  <p className="text-xs font-semibold text-[#13243F]">
                     Reports Overview
                   </p>
                   <div className="mt-3 space-y-2">
@@ -308,8 +308,8 @@ function DashboardPreview({ activeTab }: { activeTab: TabId }) {
                         key={name}
                         className="flex items-center justify-between rounded-lg bg-[#F5F6F8] px-2.5 py-2 text-[11px]"
                       >
-                        <span className="font-medium text-[#14243D]">{name}</span>
-                        <span className="rounded-full bg-[#EDF1F5] px-2 py-0.5 text-[#14243D]">
+                        <span className="font-medium text-[#13243F]">{name}</span>
+                        <span className="rounded-full bg-[#EDF1F5] px-2 py-0.5 text-[#13243F]">
                           {status}
                         </span>
                       </div>
@@ -319,10 +319,10 @@ function DashboardPreview({ activeTab }: { activeTab: TabId }) {
                 <div className="rounded-xl border border-black/[0.06] bg-white p-4">
                   <div className="flex items-center gap-2">
                     <CalendarCheck
-                      className="h-4 w-4 text-[#14243D]"
+                      className="h-4 w-4 text-[#13243F]"
                       aria-hidden
                     />
-                    <p className="text-xs font-semibold text-[#14243D]">
+                    <p className="text-xs font-semibold text-[#13243F]">
                       Upcoming Exports
                     </p>
                   </div>
@@ -348,8 +348,8 @@ export default function NemoTeaser() {
     <section className="section-shell bg-[#F5F6F8]">
       <div className="layout-container">
         <div className="mx-auto max-w-3xl text-center">
-          <p className="flex items-center justify-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-its-coral-ink">
-            <span className="h-2 w-2 rounded-full bg-its-coral" aria-hidden />
+          <p className="flex items-center justify-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-its-accent-ink">
+            <span className="h-2 w-2 rounded-full bg-its-accent" aria-hidden />
             Nemo System
           </p>
 
@@ -378,7 +378,7 @@ export default function NemoTeaser() {
                     className={cn(
                       "inline-flex items-center gap-2 rounded-full px-4 py-2.5 text-sm font-medium transition duration-200",
                       isActive
-                        ? "bg-white text-[#14243D] shadow-[0_4px_14px_rgba(15,23,42,0.08)]"
+                        ? "bg-white text-[#13243F] shadow-[0_4px_14px_rgba(15,23,42,0.08)]"
                         : "text-neutral-500 hover:text-neutral-700"
                     )}
                   >

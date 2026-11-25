@@ -20,7 +20,7 @@ const groups: { owner: Owner; heading: string; tone: string }[] = [
   {
     owner: "shared",
     heading: "Shared, by contract",
-    tone: "border-its-coral bg-its-coral-soft text-its-navy",
+    tone: "border-its-accent bg-its-accent-soft text-its-navy",
   },
   {
     owner: "client",
@@ -83,7 +83,7 @@ export default function ScopeSplit({
               <div key={group.owner} className={`rounded-[22px] border p-7 ${group.tone}`}>
                 <p
                   className={`text-[12px] font-semibold uppercase tracking-[0.14em] ${
-                    onDark ? "text-[#F2B4A6]" : "text-its-coral-ink"
+                    onDark ? "text-[#9CBDF0]" : "text-its-accent-ink"
                   }`}
                 >
                   {group.heading}
@@ -113,7 +113,7 @@ export default function ScopeSplit({
           Want a different split?{" "}
           <Link
             href="/services"
-            className="font-semibold text-its-navy underline decoration-its-coral decoration-2 underline-offset-[5px] hover:text-its-coral-ink"
+            className="font-semibold text-its-navy underline decoration-its-accent decoration-2 underline-offset-[5px] hover:text-its-accent-ink"
           >
             Compare all three models
           </Link>{" "}

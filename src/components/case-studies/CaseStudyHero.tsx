@@ -23,7 +23,7 @@ export default function CaseStudyHero() {
           </Eyebrow>
           <h1 className="mt-5 text-[clamp(2.1rem,4.4vw,3.4rem)] font-semibold leading-[1.05] tracking-[-0.04em] text-white">
             A Mobile-Device Line,{" "}
-            <span className="text-[#F2B4A6]">Run End to End.</span>
+            <span className="text-[#9CBDF0]">Run End to End.</span>
           </h1>
           <p className="mt-6 max-w-[620px] text-[17px] leading-[1.7] text-[#CBD3DD]">
             ITS operates a mobile-device refurbishment line in Texas under the

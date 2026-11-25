@@ -26,7 +26,7 @@ export default function OperationsApplications() {
             <li key={item.key}>
               <Reveal delay={index * 0.05} className="h-full">
                 <article className="flex h-full flex-col rounded-[20px] border border-its-line bg-white p-7">
-                  <span className="text-[12px] font-semibold tabular-nums text-its-coral-ink">
+                  <span className="text-[12px] font-semibold tabular-nums text-its-accent-ink">
                     {String(index + 1).padStart(2, "0")}
                   </span>
                   <h3 className="mt-3 text-[19px] font-semibold tracking-[-0.02em] text-its-navy">
@@ -38,7 +38,7 @@ export default function OperationsApplications() {
                   {"proof" in item && item.proof ? (
                     <Link
                       href={item.proof.href}
-                      className="mt-auto inline-flex items-center gap-1.5 pt-6 text-[14.5px] font-semibold text-its-coral-ink hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-its-navy"
+                      className="mt-auto inline-flex items-center gap-1.5 pt-6 text-[14.5px] font-semibold text-its-accent-ink hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-its-navy"
                     >
                       {item.proof.label}
                       <ArrowRight className="h-4 w-4" aria-hidden />

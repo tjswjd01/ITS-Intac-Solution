@@ -30,7 +30,7 @@ function FooterColumn({
 }) {
   return (
     <div className={className}>
-      <h3 className="text-[13px] font-semibold uppercase tracking-[0.18em] text-its-coral-ink">
+      <h3 className="text-[13px] font-semibold uppercase tracking-[0.18em] text-its-accent-ink">
         {title}
       </h3>
       <ul className="mt-5 space-y-3.5">
@@ -38,7 +38,7 @@ function FooterColumn({
           <li key={link.label}>
             <Link
               href={link.href}
-              className="text-[15px] leading-snug text-[#566173] transition-colors duration-200 hover:text-[#14243D]"
+              className="text-[15px] leading-snug text-[#566173] transition-colors duration-200 hover:text-[#13243F]"
             >
               {link.label}
             </Link>
@@ -53,12 +53,12 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="relative bg-[#FFFFFF] text-[#14243D]">
+    <footer className="relative bg-[#FFFFFF] text-[#13243F]">
       <div
         className="pointer-events-none absolute inset-x-0 top-0 h-px overflow-hidden"
         aria-hidden
       >
-        <div className="absolute inset-0 bg-[#E3E5E8]" />
+        <div className="absolute inset-0 bg-[#E2E5EA]" />
         <div className="absolute inset-y-0 w-1/2 animate-footer-shine bg-[linear-gradient(90deg,transparent_0%,rgba(10,58,134,0.14)_35%,rgba(17,17,17,0.55)_50%,rgba(10,58,134,0.14)_65%,transparent_100%)] shadow-[0_0_20px_rgba(10,58,134,0.22),0_0_8px_rgba(17,17,17,0.12)]" />
       </div>
 
@@ -84,23 +84,23 @@ export default function Footer() {
           <FooterColumn
             title="Company"
             links={companyLinks}
-            className="border-t border-[#E3E5E8] pt-10 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0"
+            className="border-t border-[#E2E5EA] pt-10 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0"
           />
 
           <FooterColumn
             title="Solutions"
             links={serviceLinks}
-            className="border-t border-[#E3E5E8] pt-10 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0"
+            className="border-t border-[#E2E5EA] pt-10 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0"
           />
 
           <FooterColumn
             title="Contact"
             links={contactLinks}
-            className="border-t border-[#E3E5E8] pt-10 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0"
+            className="border-t border-[#E2E5EA] pt-10 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0"
           />
         </div>
 
-        <div className="mt-12 border-t border-[#E3E5E8] pt-8 md:mt-14 md:pt-9">
+        <div className="mt-12 border-t border-[#E2E5EA] pt-8 md:mt-14 md:pt-9">
           <p className="text-sm text-[#566173]">
             © {year} ITS Intac Solution. All rights reserved.
           </p>

@@ -22,7 +22,7 @@ const ICON_TILE = "flex h-12 w-12 shrink-0 items-center justify-center rounded-[
 const tints: Record<StrengthKey, AccentName> = {
   "direct-hire": "dusty",
   workforce: "slate",
-  engineering: "coral",
+  engineering: "accent",
   "managed-operations": "teal",
   automation: "slate",
   "market-entry": "teal",
@@ -106,7 +106,7 @@ export default function AboutCoreStrengths() {
       </motion.div>
 
       <motion.div
-        className="mt-12 bg-[#14243D] py-5 md:mt-14 md:py-6"
+        className="mt-12 bg-[#13243F] py-5 md:mt-14 md:py-6"
         initial="hidden"
         animate={isInView ? "visible" : "hidden"}
         variants={itemVariants}
@@ -114,7 +114,7 @@ export default function AboutCoreStrengths() {
         <div className="layout-container">
           <p className="text-center text-[clamp(1rem,1.8vw,1.35rem)] font-semibold leading-[1.45] tracking-[-0.02em] text-white">
             We understand the technology and the floor, so we judge{" "}
-            <span className="text-[#D97868]">fit, quality, delivery and efficiency together.</span>
+            <span className="text-[#2B5FB4]">fit, quality, delivery and efficiency together.</span>
           </p>
         </div>
       </motion.div>

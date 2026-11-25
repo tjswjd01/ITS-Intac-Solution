@@ -31,7 +31,7 @@
 .title {
   max-width: 560px;
   margin: 0;
-  color: #14243d;
+  color: #13243F;
   font-size: clamp(30px, 3vw, 38px);
   font-weight: 600;
   letter-spacing: -.035em;
@@ -41,7 +41,7 @@
 .copy {
   max-width: 570px;
   margin: 14px 0 0;
-  color: #758194;
+  color: #8A94A3;
   font-size: 15.5px;
   line-height: 1.6;
 }

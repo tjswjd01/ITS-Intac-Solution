@@ -1,6 +1,6 @@
 .section {
   overflow: hidden;
-  background: #f1f3f3;
+  background: #F1F3F6;
   padding: 56px 0 64px;
 }
 
@@ -27,7 +27,7 @@
 
 .viewport:focus-visible {
   border-radius: 18px;
-  outline: 2px solid #14243d;
+  outline: 2px solid #13243F;
   outline-offset: 5px;
 }
 
@@ -55,15 +55,15 @@
   display: block;
   width: 256px;
   overflow: hidden;
-  border: 1px solid #e3e5e8;
+  border: 1px solid #E2E5EA;
   border-radius: 16px;
   background: #fff;
-  color: #14243d;
+  color: #13243F;
   text-decoration: none;
 }
 
 a.card:focus-visible {
-  outline: 3px solid #14243d;
+  outline: 3px solid #13243F;
   outline-offset: 3px;
 }
 

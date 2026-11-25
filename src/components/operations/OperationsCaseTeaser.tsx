@@ -36,7 +36,7 @@ export default function OperationsCaseTeaser() {
                 key={point}
                 className="flex items-center gap-3 rounded-2xl border border-white/10 bg-white/[0.05] px-5 py-4 text-[15px] font-medium text-white"
               >
-                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-its-coral text-white">
+                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-its-accent text-white">
                   <Check className="h-3.5 w-3.5" strokeWidth={2.4} aria-hidden />
                 </span>
                 {point}

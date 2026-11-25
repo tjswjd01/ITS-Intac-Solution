@@ -40,7 +40,7 @@ function Outcome({ outcome }: { outcome: HiringOutcome }) {
     return (
       <div className="rounded-[20px] bg-its-navy px-6 py-6 shadow-[0_18px_40px_rgba(20,36,61,0.24)] sm:px-7">
         <p className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-[12px] font-semibold uppercase tracking-[0.08em] text-white">
-          <span className="h-1.5 w-1.5 rounded-full bg-its-coral" aria-hidden />
+          <span className="h-1.5 w-1.5 rounded-full bg-its-accent" aria-hidden />
           This page
         </p>
         <h3 className="mt-3 text-[21px] font-semibold tracking-[-0.02em] text-white">{outcome.title}</h3>

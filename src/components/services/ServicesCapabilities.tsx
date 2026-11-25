@@ -33,7 +33,7 @@ export default function ServicesCapabilities() {
               className={`flex min-w-0 items-center gap-4 px-3 py-4 md:px-6 lg:px-8 ${index ? "md:border-l md:border-its-line" : ""}`}
             >
               <Icon
-                className="h-9 w-9 shrink-0 text-[#D97868]"
+                className="h-9 w-9 shrink-0 text-[#2B5FB4]"
                 strokeWidth={1.65}
                 aria-hidden
               />

@@ -37,7 +37,7 @@ export default function LandingHero() {
             <span className="h-1.5 w-1.5 rounded-full bg-[#D4D8DE]" />
           </div>
 
-          <h1 className="mt-5 max-w-none text-[clamp(2rem,8vw,3.58rem)] font-[500] leading-[1.05] tracking-[-0.042em] text-[#14243D]">
+          <h1 className="mt-5 max-w-none text-[clamp(2rem,8vw,3.58rem)] font-[500] leading-[1.05] tracking-[-0.042em] text-[#13243F]">
             <span className="block lg:whitespace-nowrap">
               Device Refurbishment,
             </span>

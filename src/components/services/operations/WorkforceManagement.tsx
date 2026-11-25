@@ -50,14 +50,14 @@ function WorkforceTopicCard({
   const number = String(index + 1).padStart(2, "0");
 
   return (
-    <article className="relative flex h-[340px] w-full flex-col overflow-hidden rounded-[28px] border border-black/[0.05] bg-[#F0F2F5] p-8 shadow-[0_18px_50px_rgba(15,23,42,0.07)]">
+    <article className="relative flex h-[340px] w-full flex-col overflow-hidden rounded-[28px] border border-black/[0.05] bg-[#EAEDF2] p-8 shadow-[0_18px_50px_rgba(15,23,42,0.07)]">
       <div
         className="pointer-events-none absolute -right-4 top-0 h-36 w-36 rounded-full bg-[#A5B5C5]/35 blur-3xl"
         aria-hidden
       />
 
       <div className="relative flex items-start justify-between gap-6">
-        <h3 className="max-w-[68%] text-[22px] font-semibold leading-[1.2] tracking-[-0.03em] text-[#14243D]">
+        <h3 className="max-w-[68%] text-[22px] font-semibold leading-[1.2] tracking-[-0.03em] text-[#13243F]">
           {item.title}
         </h3>
         <span

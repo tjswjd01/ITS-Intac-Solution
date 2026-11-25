@@ -13,7 +13,7 @@ import { Eyebrow, SectionTitle, navyButtonClassName } from "./primitives";
 
 const cellTone: Record<Owner, string> = {
   its: "bg-its-navy text-white",
-  shared: "bg-its-coral-soft text-its-coral-ink",
+  shared: "bg-its-accent-soft text-its-accent-ink",
   client: "bg-white text-its-slate-ink ring-1 ring-inset ring-its-line",
   "n/a": "bg-transparent text-its-slate",
 };
@@ -122,7 +122,7 @@ export default function ScopeTable({
             <li
               key={model.key}
               className={`rounded-[20px] border bg-white p-5 ${
-                model.widest ? "border-its-coral" : "border-its-line"
+                model.widest ? "border-its-accent" : "border-its-line"
               }`}
             >
               <p className="text-[17px] font-semibold tracking-[-0.01em] text-its-navy">

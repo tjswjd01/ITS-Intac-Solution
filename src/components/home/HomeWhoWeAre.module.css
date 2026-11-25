@@ -6,7 +6,7 @@
 .statement {
   max-width: 1260px;
   margin: 0 0 38px;
-  color: #14243d;
+  color: #13243F;
   font-size: clamp(32px, 3.2vw, 46px);
   font-weight: 500;
   line-height: 1.25;
@@ -14,7 +14,7 @@
 }
 
 .statement span {
-  color: #c8614f;
+  color: #2555A6;
 }
 
 .metrics {
@@ -40,7 +40,7 @@
 
 .value {
   margin: 0;
-  color: #14243d;
+  color: #13243F;
   font-size: clamp(46px, 3.8vw, 54px);
   font-weight: 500;
   line-height: 1.05;
@@ -54,7 +54,7 @@
 
 .title {
   margin: 0;
-  color: #14243d;
+  color: #13243F;
   font-size: 15.5px;
   font-weight: 600;
   line-height: 1.35;
@@ -62,7 +62,7 @@
 
 .description {
   margin: 6px 0 0;
-  color: #758194;
+  color: #8A94A3;
   font-size: 12.5px;
   line-height: 1.55;
 }

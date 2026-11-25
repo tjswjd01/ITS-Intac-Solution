@@ -86,9 +86,9 @@ function ApplicationSceneFallback({ scene }: { scene: ApplicationArea["scene"] }
       <>
         <div className="absolute bottom-[18%] left-[10%] right-[10%] h-14 rounded-lg bg-white/20 backdrop-blur-sm" />
         <div className="absolute bottom-[32%] left-[18%] h-24 w-16 rounded-md bg-white/30 shadow-lg" />
-        <div className="absolute bottom-[32%] left-[32%] h-24 w-16 rounded-md bg-[#14243D]/40 ring-2 ring-emerald-400/60 shadow-lg" />
+        <div className="absolute bottom-[32%] left-[32%] h-24 w-16 rounded-md bg-[#13243F]/40 ring-2 ring-emerald-400/60 shadow-lg" />
         <div className="absolute bottom-[32%] left-[46%] h-24 w-16 rounded-md bg-white/25 shadow-lg" />
-        <div className="absolute top-[20%] right-[12%] rounded-full bg-[#14243D]/80 px-4 py-2 text-[11px] font-semibold uppercase tracking-wider text-white">
+        <div className="absolute top-[20%] right-[12%] rounded-full bg-[#13243F]/80 px-4 py-2 text-[11px] font-semibold uppercase tracking-wider text-white">
           Inspection active
         </div>
       </>
@@ -98,7 +98,7 @@ function ApplicationSceneFallback({ scene }: { scene: ApplicationArea["scene"] }
         <div className="absolute bottom-[22%] left-[8%] right-[8%] h-3 rounded-full bg-white/25" />
         <div className="absolute bottom-[30%] left-[20%] h-20 w-28 rounded-md border-2 border-dashed border-white/40 bg-white/15" />
         <div className="absolute bottom-[30%] right-[18%] h-20 w-28 rounded-md bg-white/25 shadow-xl" />
-        <div className="absolute top-[18%] left-[14%] rounded-md bg-white/90 px-3 py-1.5 text-[11px] font-semibold text-[#14243D]">
+        <div className="absolute top-[18%] left-[14%] rounded-md bg-white/90 px-3 py-1.5 text-[11px] font-semibold text-[#13243F]">
           Label verified
         </div>
       </>
@@ -106,7 +106,7 @@ function ApplicationSceneFallback({ scene }: { scene: ApplicationArea["scene"] }
     quality: (
       <>
         <div className="absolute inset-x-[12%] top-[22%] bottom-[28%] rounded-2xl border border-white/20 bg-white/10 backdrop-blur-sm" />
-        <div className="absolute left-[22%] top-[34%] h-28 w-40 rounded-lg bg-[#14243D]/35" />
+        <div className="absolute left-[22%] top-[34%] h-28 w-40 rounded-lg bg-[#13243F]/35" />
         <div className="absolute right-[20%] top-[38%] flex flex-col gap-2">
           {["PASS", "HOLD", "FAIL"].map((s) => (
             <span
@@ -147,7 +147,7 @@ function ApplicationSceneFallback({ scene }: { scene: ApplicationArea["scene"] }
             </div>
           ))}
         </div>
-        <div className="absolute bottom-[20%] left-[12%] right-[12%] h-12 rounded-lg bg-[#14243D]/50" />
+        <div className="absolute bottom-[20%] left-[12%] right-[12%] h-12 rounded-lg bg-[#13243F]/50" />
       </>
     ),
   };
@@ -227,16 +227,16 @@ export default function WhereAutomationCanBeApplied() {
                   onClick={() => setActiveId(item.id)}
                   aria-pressed={isActive}
                   className={cn(
-                    "flex w-full items-center gap-4 rounded-xl border px-4 py-3.5 text-left transition-all duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#14243D] motion-reduce:transition-none",
+                    "flex w-full items-center gap-4 rounded-xl border px-4 py-3.5 text-left transition-all duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#13243F] motion-reduce:transition-none",
                     isActive
-                      ? "border-[#14243D]/25 bg-[#14243D]/[0.06] shadow-[0_8px_28px_rgba(10,58,134,0.1)]"
-                      : "border-transparent bg-[#F5F6F8] hover:border-black/[0.08] hover:bg-[#F0F2F5]",
+                      ? "border-[#13243F]/25 bg-[#13243F]/[0.06] shadow-[0_8px_28px_rgba(10,58,134,0.1)]"
+                      : "border-transparent bg-[#F5F6F8] hover:border-black/[0.08] hover:bg-[#EAEDF2]",
                   )}
                 >
                   <span
                     className={cn(
                       "w-8 shrink-0 font-mono text-[12px] font-semibold tracking-[0.12em]",
-                      isActive ? "text-[#14243D]" : "text-[#758194]",
+                      isActive ? "text-[#13243F]" : "text-[#8A94A3]",
                     )}
                   >
                     {item.id}
@@ -244,7 +244,7 @@ export default function WhereAutomationCanBeApplied() {
                   <span
                     className={cn(
                       "text-[15px] font-medium tracking-[-0.02em]",
-                      isActive ? "text-[#14243D]" : "text-[#566173]",
+                      isActive ? "text-[#13243F]" : "text-[#566173]",
                     )}
                   >
                     {item.title}
@@ -262,10 +262,10 @@ export default function WhereAutomationCanBeApplied() {
 
               {/* Content ~41% — wider for KPI cards */}
               <div className="flex min-w-0 flex-col justify-center border-t border-black/[0.06] p-6 md:p-8 lg:min-w-[300px] lg:border-l lg:border-t-0 lg:px-7">
-                <p className="font-mono text-[11px] font-semibold tracking-[0.14em] text-[#14243D]">
+                <p className="font-mono text-[11px] font-semibold tracking-[0.14em] text-[#13243F]">
                   {active.id}
                 </p>
-                <h3 className="mt-3 text-[clamp(22px,2.2vw,28px)] font-semibold leading-[1.12] tracking-[-0.03em] text-[#14243D]">
+                <h3 className="mt-3 text-[clamp(22px,2.2vw,28px)] font-semibold leading-[1.12] tracking-[-0.03em] text-[#13243F]">
                   {active.title}
                 </h3>
                 <p className="mt-4 text-[15px] leading-[1.75] text-[#566173]">
@@ -283,7 +283,7 @@ export default function WhereAutomationCanBeApplied() {
                         className="flex items-start gap-2.5 text-[14px] leading-snug text-[#566173]"
                       >
                         <span
-                          className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#14243D]"
+                          className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-[#13243F]"
                           aria-hidden
                         />
                         {fn}

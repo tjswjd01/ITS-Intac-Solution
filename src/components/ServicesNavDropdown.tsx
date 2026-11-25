@@ -78,14 +78,14 @@ export default function ServicesNavDropdown({
     "text-[15px] font-medium transition",
     isDark
       ? "text-white/85 hover:text-white"
-      : "text-[#14243D] hover:text-[#14243D]",
+      : "text-[#13243F] hover:text-[#13243F]",
   );
 
   const chevronButtonClassName = cn(
     "inline-flex items-center justify-center rounded-md p-0.5 transition",
     isDark
       ? "text-white/85 hover:text-white"
-      : "text-[#14243D] hover:text-[#14243D]",
+      : "text-[#13243F] hover:text-[#13243F]",
   );
 
   return (
@@ -124,7 +124,7 @@ export default function ServicesNavDropdown({
                   setOpen(false);
                 }}
               >
-                <span className="block text-[14px] font-medium leading-snug text-[#14243D] transition group-hover:text-[#14243D]">
+                <span className="block text-[14px] font-medium leading-snug text-[#13243F] transition group-hover:text-[#13243F]">
                   {link.label}
                 </span>
                 <span className="mt-1 block text-[12px] leading-[1.5] text-[#566173]">

@@ -7,7 +7,7 @@ import { hero } from "./homeContent";
 
 export default function HomeHero() {
   return (
-    <section className="relative isolate flex min-h-[600px] items-end overflow-hidden bg-[#14243D] text-white sm:min-h-[580px] md:min-h-[640px]">
+    <section className="relative isolate flex min-h-[600px] items-end overflow-hidden bg-[#13243F] text-white sm:min-h-[580px] md:min-h-[640px]">
       <Image
         src="/images/its-hhp.png"
         alt="Technicians working across an ITS operations floor"
@@ -33,7 +33,7 @@ export default function HomeHero() {
           <div className="max-w-[440px] md:justify-self-end">
             <p className="text-[15px] leading-[1.7] text-white/95 sm:text-[16px]">{hero.copy}</p>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
-              <Link href={hero.primary.href} className={`${navyButtonClassName} w-fit !text-[#14243D] bg-white hover:bg-[#F3F5F8]`}>
+              <Link href={hero.primary.href} className={`${navyButtonClassName} w-fit !text-[#13243F] bg-white hover:bg-[#F3F5F8]`}>
                 {hero.primary.label}<ArrowRight className="h-4 w-4" aria-hidden />
               </Link>
               <Link href={hero.secondary.href} className={`${outlineButtonClassName} w-fit border-white/55 bg-white/10 text-white hover:bg-white/20`}>

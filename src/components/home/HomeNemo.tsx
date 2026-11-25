@@ -32,7 +32,7 @@ function SampleDashboard() {
               <div className="h-1.5 w-2/3 rounded-full bg-[#C9D2DC]" />
               <div className="mt-2.5 h-1.5 rounded-full bg-its-dusty-soft">
                 <div
-                  className={index === 2 ? "h-1.5 rounded-full bg-its-coral" : "h-1.5 rounded-full bg-its-mint"}
+                  className={index === 2 ? "h-1.5 rounded-full bg-its-accent" : "h-1.5 rounded-full bg-its-mint"}
                   style={{ width: `${width}%` }}
                 />
               </div>
@@ -82,7 +82,7 @@ export default function HomeNemo() {
           <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-1">
             {nemo.points.map((point) => (
               <li key={point} className="flex items-center gap-2.5 text-[15px] text-white">
-                <Check className="h-4 w-4 shrink-0 text-[#B9CDC9]" aria-hidden />
+                <Check className="h-4 w-4 shrink-0 text-[#C2D2E6]" aria-hidden />
                 {point}
               </li>
             ))}

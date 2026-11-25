@@ -7,7 +7,7 @@ import { aboutHero } from "@/content/about";
 
 export default function AboutHero() {
   return (
-    <section className="relative isolate flex min-h-[430px] items-center overflow-hidden bg-[#14243D] pb-10 pt-28 text-white md:min-h-[480px] md:pb-12 md:pt-32">
+    <section className="relative isolate flex min-h-[430px] items-center overflow-hidden bg-[#13243F] pb-10 pt-28 text-white md:min-h-[480px] md:pb-12 md:pt-32">
       <Image
         src={aboutHero.image}
         alt={aboutHero.imageAlt}
@@ -16,8 +16,8 @@ export default function AboutHero() {
         sizes="100vw"
         className="-z-20 object-cover object-center"
       />
-      <div className="absolute inset-0 -z-10 bg-[#14243D]/65" aria-hidden />
-      <div className="absolute inset-0 -z-10 bg-gradient-to-b from-[#14243D]/35 via-[#14243D]/35 to-[#14243D]/75" aria-hidden />
+      <div className="absolute inset-0 -z-10 bg-[#13243F]/65" aria-hidden />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-b from-[#13243F]/35 via-[#13243F]/35 to-[#13243F]/75" aria-hidden />
 
       <div className="layout-container relative z-10 w-full">
         <div className="mx-auto max-w-[850px] text-center">

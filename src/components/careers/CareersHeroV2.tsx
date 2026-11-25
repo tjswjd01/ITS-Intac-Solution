@@ -28,9 +28,9 @@ export default function CareersHeroV2() {
 
       <div className="layout-container relative z-10 pb-16 pt-32 md:pb-20 md:pt-40 lg:pb-24">
         <div className="max-w-[600px]">
-          <p className="flex items-center gap-3 text-[12px] font-semibold uppercase tracking-[0.16em] text-[#B9CDC9]">
+          <p className="flex items-center gap-3 text-[12px] font-semibold uppercase tracking-[0.16em] text-[#C2D2E6]">
             <span>{careersHero.label}</span>
-            <span aria-hidden className="h-px w-14 bg-[#B9CDC9]/60" />
+            <span aria-hidden className="h-px w-14 bg-[#C2D2E6]/60" />
           </p>
 
           <h1 className="mt-6 text-[clamp(2.1rem,4.2vw,3.5rem)] font-semibold leading-[1.07] tracking-[-0.035em] text-white">
@@ -52,7 +52,7 @@ export default function CareersHeroV2() {
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <a
               href={careersHero.primary.href}
-              className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-[15px] font-medium text-[#14243D] transition-colors duration-200 hover:bg-its-offwhite ${focusOnDark}`}
+              className={`inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-white px-6 py-3 text-[15px] font-medium text-[#13243F] transition-colors duration-200 hover:bg-its-offwhite ${focusOnDark}`}
             >
               {careersHero.primary.label}
               <ArrowRight className="h-4 w-4" aria-hidden />

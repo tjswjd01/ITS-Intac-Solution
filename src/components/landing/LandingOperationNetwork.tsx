@@ -8,8 +8,8 @@ export default function LandingOperationNetwork() {
       <div className="layout-container">
         <div className="grid items-center gap-8 lg:grid-cols-[0.78fr_1.22fr] lg:gap-12">
           <div>
-            <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-its-coral-ink">
-              <span className="h-2 w-2 rounded-full bg-its-coral" />
+            <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-its-accent-ink">
+              <span className="h-2 w-2 rounded-full bg-its-accent" />
               Nationwide Service Coverage
             </p>
 

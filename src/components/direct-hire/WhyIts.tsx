@@ -36,7 +36,7 @@ export default function WhyIts() {
                   {String(index + 1).padStart(2, "0")}
                 </span>
                 <h3 className="text-[clamp(2.3rem,4.4vw,3.5rem)] font-semibold leading-none tracking-[-0.045em] text-its-navy">
-                  <span className="text-[#C8614F]">{item.word.slice(0, 1)}</span>
+                  <span className="text-[#2555A6]">{item.word.slice(0, 1)}</span>
                   {item.word.slice(1)}
                 </h3>
                 <p className="max-w-[440px] text-[16.5px] leading-[1.65] text-its-slate-ink">{item.text}</p>

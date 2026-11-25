@@ -44,7 +44,7 @@ const categoryAccents: Record<JobCategoryCode, AccentName> = {
   engineering: "dusty",
   "it-software": "slate",
   "finance-accounting": "teal",
-  "hr-administration": "coral",
+  "hr-administration": "accent",
   "logistics-warehouse": "slate",
   "manufacturing-operations": "teal",
 };
