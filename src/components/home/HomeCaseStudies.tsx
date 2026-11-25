@@ -1,56 +1,84 @@
 import Image from "next/image";
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 
-import { Eyebrow, SectionTitle } from "@/components/site/primitives";
-import Reveal from "@/components/site/Reveal";
+import { SectionTitle } from "@/components/site/primitives";
 
 import { caseStudies } from "./homeContent";
+import HomeReveal from "./HomeReveal";
+import NumberedSectionEyebrow from "./NumberedSectionEyebrow";
+import { CardSticky, ContainerScroll } from "./CaseStudiesStickyStack";
+import styles from "./HomeCaseStudies.module.css";
 
 export default function HomeCaseStudies() {
   return (
-    <section aria-labelledby="track-record-heading" className="bg-its-offwhite py-16 md:py-24">
+    <section aria-labelledby="track-record-heading" className={styles.section}>
       <div className="layout-container">
-        <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between md:gap-12">
+        <HomeReveal className={styles.heading}>
           <div>
-            <Eyebrow>{caseStudies.eyebrow}</Eyebrow>
-            <SectionTitle className="mt-4">
+            <NumberedSectionEyebrow number="04" label="Case Studies" />
+            <SectionTitle className="mt-3 text-[clamp(1.65rem,2.7vw,2.3rem)]">
               <span id="track-record-heading">{caseStudies.title}</span>
             </SectionTitle>
           </div>
-          <p className="max-w-[420px] text-[16px] leading-[1.7] text-its-slate-ink">
-            {caseStudies.copy}
-          </p>
-        </div>
+          <p>{caseStudies.copy}</p>
+        </HomeReveal>
 
-        <ul className="mt-10 grid gap-5 md:grid-cols-3">
+        <ContainerScroll
+          className={styles.stack}
+          role="list"
+          aria-label="ITS case studies"
+        >
           {caseStudies.items.map((item, index) => (
-            <li key={item.title}>
-              <Reveal delay={index * 0.05} className="h-full">
-                <article className="flex h-full flex-col overflow-hidden rounded-[24px] border border-its-line bg-white">
-                  <div className="relative aspect-[16/10] bg-its-dusty-soft">
-                    <Image
-                      src={item.image}
-                      alt={item.alt}
-                      fill
-                      sizes="(min-width: 768px) 33vw, 100vw"
-                      className="object-cover"
-                    />
-                  </div>
-                  <div className="flex flex-1 flex-col p-6">
-                    <p className="text-[12px] font-semibold uppercase tracking-[0.14em] text-its-slate">
-                      {item.tag}
-                    </p>
-                    <h3 className="mt-3 text-[18px] font-semibold leading-[1.25] tracking-[-0.02em] text-its-navy">
-                      {item.title}
-                    </h3>
-                    <p className="mt-2 text-[14.5px] leading-[1.65] text-its-slate-ink">
-                      {item.description}
-                    </p>
-                  </div>
-                </article>
-              </Reveal>
-            </li>
+            <CardSticky
+              key={item.title}
+              index={index}
+              incrementY={12}
+              incrementZ={10}
+              stickyTop={112}
+              className={styles.stackCard}
+              role="listitem"
+              aria-label={item.title}
+            >
+              <article className={styles.card}>
+                <div className={styles.imageFrame}>
+                  <Image
+                    src={item.image}
+                    alt={item.alt}
+                    fill
+                    sizes="(min-width: 1200px) 1100px, (min-width: 768px) 90vw, 100vw"
+                    className={styles.image}
+                    priority={index === 0}
+                  />
+                  <div className={styles.scrim} aria-hidden="true" />
+                </div>
+                <div className={styles.tags}>
+                  {item.tags.map((tag, tagIndex) => (
+                    <span
+                      key={tag}
+                      className={tagIndex === 0 ? styles.primaryTag : styles.secondaryTag}
+                    >
+                      {tag}
+                    </span>
+                  ))}
+                </div>
+                <div className={styles.copyPanel}>
+                  <h3>{item.title}</h3>
+                  <p className={styles.summary}>{item.summary}</p>
+                  <p className={styles.description}>{item.description}</p>
+                  <ul className={styles.metrics} aria-label={`${item.title} operational scope`}>
+                    {item.metrics.map((metric) => <li key={metric}>{metric}</li>)}
+                  </ul>
+                  {item.note ? <p className={styles.note}>{item.note}</p> : null}
+                </div>
+                <Link href="#contact" className={styles.cta}>
+                  View Case Study <ArrowUpRight aria-hidden="true" size={17} />
+                </Link>
+              </article>
+            </CardSticky>
           ))}
-        </ul>
+          <div className={styles.stackSpacer} aria-hidden="true" />
+        </ContainerScroll>
       </div>
     </section>
   );

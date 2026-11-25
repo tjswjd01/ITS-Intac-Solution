@@ -5,34 +5,9 @@ import { ChevronDown } from "lucide-react";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 import { cn } from "@/lib/utils";
+import { coreServices } from "@/content/services";
 
-const serviceLinks = [
-  {
-    label: "Direct Hire",
-    subtext: "Executive, professional, technical and bilingual talent.",
-    href: "/services/direct-hire",
-  },
-  {
-    label: "Staffing & Workforce",
-    subtext: "Staffing for logistics, warehouse, manufacturing and professional roles.",
-    href: "/services/workforce-solutions",
-  },
-  {
-    label: "Managed Operations",
-    subtext: "Engineering-led management of people, processes, quality and KPIs.",
-    href: "/services/operations",
-  },
-  {
-    label: "Automation & Robotics",
-    subtext: "Refurbishment-process automation and logistics robot solutions.",
-    href: "/services/automation-solutions",
-  },
-  {
-    label: "U.S. Market Entry",
-    subtext: "Workforce planning, facility support and U.S. operational setup.",
-    href: "/services/global-business-support",
-  },
-];
+const serviceLinks = coreServices.map(({ label, subtext, href }) => ({ label, subtext, href }));
 
 const CLOSE_DELAY_MS = 200;
 

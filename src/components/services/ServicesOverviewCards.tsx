@@ -75,11 +75,11 @@ const categoryCards: CategoryCard[] = [
   },
   {
     number: "02",
-    title: "Staffing & Workforce",
+    title: "Staffing & Workforce Solutions",
     description:
       "Flexible staffing for logistics, warehouse, manufacturing and professional roles, with HR, payroll and attendance management.",
     href: "/services/workforce-solutions",
-    exploreLabel: "Explore Staffing & Workforce",
+    exploreLabel: "Explore Staffing & Workforce Solutions",
     image: "/images/who-warehouse.jpeg",
     subServices: [
       {
@@ -139,38 +139,6 @@ const categoryCards: CategoryCard[] = [
   },
   {
     number: "04",
-    title: "Automation & Robotics",
-    description:
-      "Customized automation for mobile-device refurbishment processes, and AMR robots used in our facility.",
-    href: "/services/automation-solutions",
-    exploreLabel: "Explore Automation & Robotics",
-    image: "/images/its-2025.png",
-    subServices: [
-      {
-        title: "Custom Equipment",
-        description:
-          "Purpose-built and customized equipment for specific refurbishment tasks.",
-        icon: Cog,
-        href: "/services/automation-solutions",
-      },
-      {
-        title: "Inspection & QA",
-        description:
-          "Systems and devices supporting repeatable checks and quality verification.",
-        icon: ShieldCheck,
-        href: "/services/automation-solutions",
-      },
-      {
-        title: "AMR Robots",
-        description:
-          "Material movement within our refurbishment facility, with rental, sales and repair inquiries.",
-        icon: Package,
-        href: "/services/automation-solutions",
-      },
-    ],
-  },
-  {
-    number: "05",
     title: "U.S. Market Entry",
     description:
       "Workforce planning, facility and production-line support and U.S. operational setup for Korean and global companies.",
@@ -199,6 +167,20 @@ const categoryCards: CategoryCard[] = [
         icon: Languages,
         href: "/services/global-business-support",
       },
+    ],
+  },
+  {
+    number: "05",
+    title: "Automation & Robotics",
+    description:
+      "Customized automation for mobile-device refurbishment processes, and AMR robots used in our facility.",
+    href: "/services/automation-solutions",
+    exploreLabel: "Explore Automation & Robotics",
+    image: "/images/its-2025.png",
+    subServices: [
+      { title: "Custom Equipment", description: "Purpose-built and customized equipment for specific refurbishment tasks.", icon: Cog, href: "/services/automation-solutions" },
+      { title: "Inspection & QA", description: "Systems and devices supporting repeatable checks and quality verification.", icon: ShieldCheck, href: "/services/automation-solutions" },
+      { title: "AMR Robots", description: "Material movement within our refurbishment facility, with rental, sales and repair inquiries.", icon: Package, href: "/services/automation-solutions" },
     ],
   },
 ];
@@ -305,9 +287,9 @@ export default function ServicesOverviewCards() {
           </h2>
 
           <p className="section-copy mx-auto mt-6 max-w-2xl">
-            Direct hire, staffing and workforce management, managed
-            operations, automation and U.S. market entry support, delivered by
-            one partner.
+            Managed Operations, Staffing &amp; Workforce Solutions, Direct
+            Hire, U.S. Market Entry, and Automation &amp; Robotics, delivered
+            by one partner.
           </p>
         </div>
 

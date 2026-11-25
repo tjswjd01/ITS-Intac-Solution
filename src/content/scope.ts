@@ -55,7 +55,7 @@ export const scopeModels: ScopeModel[] = [
   },
   {
     key: "staffing",
-    title: "Staffing & Workforce",
+    title: "Staffing & Workforce Solutions",
     summary: "ITS employs the workforce.",
     href: "/services/workforce-solutions",
     owners: {

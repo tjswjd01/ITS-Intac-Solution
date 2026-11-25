@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 
 import DirectHireCtaLight from "@/components/direct-hire/light/DirectHireCtaLight";
 import DirectHireHeroLight from "@/components/direct-hire/light/DirectHireHeroLight";
+import DirectHireModelDifference from "@/components/direct-hire/light/DirectHireModelDifference";
+import DirectHireSearchSupport from "@/components/direct-hire/light/DirectHireSearchSupport";
 import ProcessTimeline from "@/components/direct-hire/light/ProcessTimeline";
 import WhoWePlace from "@/components/direct-hire/light/WhoWePlace";
 import WhyItsLight from "@/components/direct-hire/light/WhyItsLight";
 import Header from "@/components/Header";
-import ScopeSplit from "@/components/site/ScopeSplit";
-import ScopeTable from "@/components/site/ScopeTable";
 
 export const metadata: Metadata = {
   title: "Direct Hire | We Run the Search, You Employ the Hire",
@@ -26,17 +26,11 @@ export default function DirectHirePage() {
       <Header />
       <DirectHireHeroLight />
 
-      <ScopeSplit
-        modelKey="direct-hire"
-        index={1}
-        eyebrow="What We Take On"
-        title="We Run the Search. You Employ the Hire."
-        copy="Direct Hire is the narrowest of the three engagements: ITS carries the search and stops at the offer. Everything after the start date stays with your team."
-      />
+      <DirectHireSearchSupport />
 
       <WhoWePlace />
       <ProcessTimeline />
-      <ScopeTable className="bg-its-offwhite py-16 md:py-24" index={4} />
+      <DirectHireModelDifference />
       <WhyItsLight />
       <DirectHireCtaLight />
     </main>

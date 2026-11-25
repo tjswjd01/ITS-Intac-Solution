@@ -1,42 +1,51 @@
 import Image from "next/image";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 
-import { Eyebrow } from "@/components/site/primitives";
+import { Eyebrow, lightButtonClassName, outlineButtonClassName } from "@/components/site/primitives";
 import { aboutHero } from "@/content/about";
 
 export default function AboutHero() {
   return (
-    <section className="relative overflow-hidden bg-its-navy">
-      {/* Real ITS photo on the right; it sits faintly behind the copy on phones. */}
-      <div className="absolute inset-y-0 right-0 w-full lg:w-[60%]">
-        <Image
-          src={aboutHero.image}
-          alt={aboutHero.imageAlt}
-          fill
-          priority
-          sizes="(min-width: 1024px) 60vw, 100vw"
-          className="object-cover opacity-25 lg:opacity-100"
-        />
-        <div
-          aria-hidden
-          className="absolute inset-0 bg-[linear-gradient(90deg,#14243D_0%,rgba(20,36,61,0.9)_26%,rgba(20,36,61,0.5)_62%,rgba(20,36,61,0.32)_100%)]"
-        />
-      </div>
+    <section className="relative isolate flex min-h-[430px] items-center overflow-hidden bg-[#14243D] pb-10 pt-28 text-white md:min-h-[480px] md:pb-12 md:pt-32">
+      <Image
+        src={aboutHero.image}
+        alt={aboutHero.imageAlt}
+        fill
+        priority
+        sizes="100vw"
+        className="-z-20 object-cover object-center"
+      />
+      <div className="absolute inset-0 -z-10 bg-[#14243D]/65" aria-hidden />
+      <div className="absolute inset-0 -z-10 bg-gradient-to-b from-[#14243D]/35 via-[#14243D]/35 to-[#14243D]/75" aria-hidden />
 
-      <div className="layout-container relative z-10 pb-14 pt-32 md:pb-20 md:pt-40">
-        <div className="max-w-[620px]">
-          <Eyebrow rule onDark>
+      <div className="layout-container relative z-10 w-full">
+        <div className="mx-auto max-w-[850px] text-center">
+          <Eyebrow rule onDark className="justify-center text-white/85">
             {aboutHero.label}
           </Eyebrow>
-          <h1 className="mt-5 text-[clamp(2.1rem,4.2vw,3.4rem)] font-semibold leading-[1.08] tracking-[-0.035em] text-white">
+          <h1 className="mt-5 text-[clamp(2.1rem,4.6vw,4rem)] font-semibold leading-[1.06] tracking-[-0.04em] text-white">
             {aboutHero.headline.map((line) => (
               <span key={line} className="block">
                 {line}
               </span>
             ))}
           </h1>
-          <p className="mt-6 max-w-[520px] text-[17px] leading-[1.7] text-[#D3DAE3]">
+          <p className="mx-auto mt-5 max-w-[700px] text-[15px] leading-[1.65] text-white/85 sm:text-[17px]">
             {aboutHero.copy}
           </p>
+          <div className="mt-7 flex flex-col justify-center gap-3 sm:flex-row">
+            <Link href={aboutHero.primary.href} className={lightButtonClassName}>
+              {aboutHero.primary.label}
+              <ArrowRight className="h-4 w-4" aria-hidden />
+            </Link>
+            <Link
+              href={aboutHero.secondary.href}
+              className={`${outlineButtonClassName} border-white/50 bg-white/10 text-white hover:bg-white/20`}
+            >
+              {aboutHero.secondary.label}
+            </Link>
+          </div>
         </div>
       </div>
     </section>

@@ -2,76 +2,43 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
-import {
-  Eyebrow,
-  navyButtonClassName,
-  outlineButtonClassName,
-} from "@/components/site/primitives";
-
+import { Eyebrow, navyButtonClassName, outlineButtonClassName } from "@/components/site/primitives";
 import { hero } from "./homeContent";
 
 export default function HomeHero() {
   return (
-    <section className="relative overflow-hidden bg-white pb-14 pt-28 md:pb-16 md:pt-36 lg:pb-20 lg:pt-40">
-      <div className="layout-container">
-        <div className="grid items-center gap-10 lg:grid-cols-[minmax(0,1.04fr)_minmax(0,0.96fr)] lg:gap-12">
-          <div className="max-w-[660px]">
-            <Eyebrow rule>{hero.eyebrow}</Eyebrow>
+    <section className="relative isolate flex min-h-[600px] items-end overflow-hidden bg-[#14243D] text-white sm:min-h-[580px] md:min-h-[640px]">
+      <Image
+        src="/images/its-hhp.png"
+        alt="Technicians working across an ITS operations floor"
+        fill
+        priority
+        sizes="100vw"
+        className="-z-20 object-cover object-center"
+      />
+      <div aria-hidden className="absolute inset-0 -z-10 bg-[#101B2A]/50" />
+      <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(7,20,37,0.66)_0%,rgba(9,23,42,0.4)_48%,rgba(9,23,42,0.38)_100%)]" />
+      <div aria-hidden className="absolute inset-0 -z-10 bg-[linear-gradient(0deg,rgba(7,20,37,0.5)_0%,transparent_48%)]" />
 
-            <h1 className="mt-6 text-[clamp(2.1rem,3.9vw,3.5rem)] font-semibold leading-[1.06] tracking-[-0.035em] text-its-navy">
-              {hero.headline.map((line) => (
-                <span key={line} className="sm:block">
-                  {line}{" "}
-                </span>
-              ))}
-              <span className="text-[#55688A] sm:block">{hero.headlineAccent}</span>
+      <div className="layout-container relative z-10 w-full pb-[82px] pt-[138px] md:pb-[90px] md:pt-[158px]">
+        <div className="mx-auto grid w-full max-w-[1240px] items-end gap-7 md:grid-cols-[1.1fr_0.9fr] md:gap-12">
+          <div>
+            <Eyebrow rule onDark>{hero.eyebrow}</Eyebrow>
+            <h1 className="mt-4 max-w-[620px] font-semibold text-[clamp(2.25rem,4.3vw,3.8rem)] leading-[1.04] tracking-[-0.04em] text-white">
+              <span className="block">{hero.headline[0]}</span>
+              <span className="mt-1 block">{hero.headline[1]} {hero.headlineAccent}</span>
             </h1>
-
-            <p className="mt-6 max-w-[540px] text-[17px] leading-[1.7] text-its-slate-ink">
-              {hero.copy}
-            </p>
-
-            <div className="mt-9 flex flex-col gap-3 sm:flex-row">
-              <Link href={hero.primary.href} className={navyButtonClassName}>
-                {hero.primary.label}
-                <ArrowRight className="h-4 w-4" aria-hidden />
-              </Link>
-              <Link href={hero.secondary.href} className={outlineButtonClassName}>
-                {hero.secondary.label}
-              </Link>
-            </div>
           </div>
 
-          <div className="relative">
-            {/* quiet tinted panel set behind the media */}
-            <div
-              aria-hidden
-              className="absolute -bottom-5 -left-5 right-10 top-10 rounded-[36px] bg-its-cool sm:-left-7"
-            />
-            <div className="relative aspect-video overflow-hidden rounded-[28px] bg-its-dusty-soft sm:rounded-[32px]">
-              <Image
-                src={hero.poster}
-                alt={hero.posterAlt}
-                fill
-                priority
-                sizes="(min-width: 1024px) 52vw, 100vw"
-                className="object-cover"
-              />
-              {/* Existing brand footage (16:9, with a caption baked into the
-                  clip, so the frame keeps the same ratio and nothing is cropped). Hidden for visitors who prefer reduced
-                  motion, who see the still above instead. */}
-              <video
-                autoPlay
-                muted
-                loop
-                playsInline
-                preload="metadata"
-                aria-hidden
-                tabIndex={-1}
-                className="absolute inset-0 h-full w-full object-cover motion-reduce:hidden"
-              >
-                <source src={hero.video} type="video/mp4" />
-              </video>
+          <div className="max-w-[440px] md:justify-self-end">
+            <p className="text-[15px] leading-[1.7] text-white/95 sm:text-[16px]">{hero.copy}</p>
+            <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+              <Link href={hero.primary.href} className={`${navyButtonClassName} w-fit !text-[#14243D] bg-white hover:bg-[#F3F5F8]`}>
+                {hero.primary.label}<ArrowRight className="h-4 w-4" aria-hidden />
+              </Link>
+              <Link href={hero.secondary.href} className={`${outlineButtonClassName} w-fit border-white/55 bg-white/10 text-white hover:bg-white/20`}>
+                {hero.secondary.label}
+              </Link>
             </div>
           </div>
         </div>

@@ -66,7 +66,7 @@ export const industries: {
       "Supply chain and analyst recruiting",
     ],
     solutions: [
-      { label: "Staffing & Workforce", href: "/services/workforce-solutions" },
+      { label: "Staffing & Workforce Solutions", href: "/services/workforce-solutions" },
       { label: "Direct Hire", href: "/services/direct-hire" },
     ],
     image: "/images/who-warehouse.jpeg",
@@ -85,7 +85,7 @@ export const industries: {
     ],
     solutions: [
       { label: "Managed Operations", href: "/services/operations" },
-      { label: "Staffing & Workforce", href: "/services/workforce-solutions" },
+      { label: "Staffing & Workforce Solutions", href: "/services/workforce-solutions" },
       { label: "U.S. Market Entry", href: "/services/global-business-support" },
     ],
     image: "/images/its-hhp.png",
@@ -103,8 +103,8 @@ export const industries: {
       "Engineering and field service recruiting",
     ],
     solutions: [
-      { label: "Automation & Robotics", href: "/services/automation-solutions" },
       { label: "Direct Hire", href: "/services/direct-hire" },
+      { label: "Automation & Robotics", href: "/services/automation-solutions" },
     ],
     image: "/images/automation/equipment/grader.jpg",
     imageAlt: "An ITS-built grading machine on the refurbishment line",
@@ -132,7 +132,7 @@ export const industriesBand = {
   // Qualitative on purpose: no operating figures are published until the
   // owner approves them. TODO(owner): approve figures to use here instead.
   items: [
-    { key: "models", title: "Three engagement models", label: "Direct Hire, Staffing, Managed Operations" },
+    { key: "models", title: "Three engagement models", label: "Direct Hire, Staffing & Workforce Solutions, Managed Operations" },
     { key: "scope", title: "One owner per scope", label: "Whatever we carry, we carry end to end" },
     { key: "texas", title: "Texas base", label: "Headquartered in Plano, operating locally" },
     { key: "bilingual", title: "Korean–English bilingual", label: "Across management and the floor" },

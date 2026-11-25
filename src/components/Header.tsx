@@ -8,6 +8,7 @@ import NavDropdown, { type NavDropdownItem } from "./NavDropdown";
 import { ShinyButton } from "./ui/ShinyButton";
 import { premiumPrimaryCtaClassName } from "./ui/premiumCtaStyles";
 import { cn } from "@/lib/utils";
+import { coreServices } from "@/content/services";
 
 // Mobile menu order. On desktop, Careers and Insights sit under Resources.
 const navItems = [
@@ -18,33 +19,7 @@ const navItems = [
   { href: "/contact", label: "Contact Us" },
 ];
 
-const solutionItems: NavDropdownItem[] = [
-  {
-    label: "Managed Operations",
-    subtext: "Engineering-led management of people, processes, quality and KPIs.",
-    href: "/services/operations",
-  },
-  {
-    label: "Staffing & Workforce",
-    subtext: "Staffing for logistics, warehouse, manufacturing and professional roles.",
-    href: "/services/workforce-solutions",
-  },
-  {
-    label: "Direct Hire",
-    subtext: "Executive, professional, technical and bilingual talent.",
-    href: "/services/direct-hire",
-  },
-  {
-    label: "Automation & Robotics",
-    subtext: "Refurbishment-process automation and AMR robots in our facility.",
-    href: "/services/automation-solutions",
-  },
-  {
-    label: "U.S. Market Entry",
-    subtext: "Workforce planning, facility support and U.S. operational setup.",
-    href: "/services/global-business-support",
-  },
-];
+const solutionItems: NavDropdownItem[] = coreServices.map(({ label, subtext, href }) => ({ label, subtext, href }));
 
 const resourceItems: NavDropdownItem[] = [
   {

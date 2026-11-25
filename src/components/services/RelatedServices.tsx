@@ -9,27 +9,27 @@ const FALLBACK_IMAGE = "/images/placeholder-photo.svg";
 const relatedServices = [
   {
     id: "workforce-management",
-    title: "Workforce Management",
+    title: "Staffing & Workforce Solutions",
     description:
       "Flexible workforce solutions supported by NEMO workforce visibility and operational coordination.",
     url: "/services/workforce-solutions",
     image: "/images/services/staffing.jpg",
   },
   {
-    id: "automation-solutions",
-    title: "Automation Solutions",
+    id: "us-market-entry",
+    title: "U.S. Market Entry",
     description:
       "Automation programs designed to improve efficiency, consistency, and operational scalability.",
-    url: "/services/automation-solutions",
-    image: "/images/services/automation.jpg",
-  },
-  {
-    id: "global-business-support",
-    title: "Global Business Support",
-    description:
-      "Supporting international partners with sourcing, operations, and business expansion initiatives.",
     url: "/services/global-business-support",
     image: "/images/services/packaging-logistics.jpg",
+  },
+  {
+    id: "automation-robotics",
+    title: "Automation & Robotics",
+    description:
+      "Supporting international partners with sourcing, operations, and business expansion initiatives.",
+    url: "/services/automation-solutions",
+    image: "/images/services/automation.jpg",
   },
 ] as const;
 

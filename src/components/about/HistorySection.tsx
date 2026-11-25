@@ -68,19 +68,15 @@ export default function HistorySection() {
           </motion.p>
         </motion.div>
 
-        {/* Desktop: two rows, each with its milestones sitting on a line. */}
+        {/* Desktop: one continuous timeline, preserving every verified milestone. */}
         <motion.div
           className="hidden lg:block"
           initial="hidden"
           animate={isInView ? "visible" : "hidden"}
           variants={containerVariants}
         >
-          <div className="mt-14">
-            <TimelineRow items={journeyTop} />
-          </div>
-
           <div className="mt-12">
-            <TimelineRow items={journeyBottom} />
+            <TimelineRow items={allItems} />
           </div>
         </motion.div>
 

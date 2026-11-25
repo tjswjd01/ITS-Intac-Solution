@@ -268,8 +268,8 @@ const categories: ServiceCategory[] = [
     ],
   },
   {
-    number: "03",
-    title: "Automation Solutions",
+    number: "04",
+    title: "Automation & Robotics",
     services: [
       {
         id: "customized-automation-systems",
@@ -371,8 +371,8 @@ const categories: ServiceCategory[] = [
     ],
   },
   {
-    number: "04",
-    title: "Global Business Support",
+    number: "03",
+    title: "U.S. Market Entry",
     services: [
       {
         id: "us-business-setup",
@@ -472,7 +472,7 @@ const categories: ServiceCategory[] = [
       },
     ],
   },
-];
+].sort((a, b) => a.number.localeCompare(b.number));
 
 const FALLBACK_IMAGE = "/images/placeholder-photo.svg";
 const DEFAULT_SERVICE_ID = "mobile-refurbishment";

@@ -8,7 +8,7 @@ import { closing } from "./homeContent";
 /** Slim closing strip. Kept short on purpose. */
 export default function HomeCta() {
   return (
-    <section className="bg-its-cool pb-14 md:pb-16">
+    <section id="contact" className="bg-its-cool pb-14 md:pb-16">
       <div className="layout-container">
         <div className="flex flex-col gap-5 rounded-[20px] bg-its-navy px-7 py-6 sm:px-10 md:flex-row md:items-center md:justify-between">
           <div className="flex flex-col gap-2 md:flex-row md:items-center md:gap-8">

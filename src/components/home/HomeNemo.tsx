@@ -1,7 +1,9 @@
 import Link from "next/link";
 import { ArrowRight, Check } from "lucide-react";
 
-import { Eyebrow, lightButtonClassName } from "@/components/site/primitives";
+import { lightButtonClassName } from "@/components/site/primitives";
+import HomeReveal from "./HomeReveal";
+import NumberedSectionEyebrow from "./NumberedSectionEyebrow";
 
 import { nemo } from "./homeContent";
 
@@ -54,9 +56,9 @@ export default function HomeNemo() {
   return (
     <section aria-labelledby="nemo-heading" className="bg-white pb-14 md:pb-20">
       <div className="layout-container">
-        <div className="grid items-center gap-8 rounded-[24px] bg-its-navy px-6 py-8 sm:px-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)_auto] lg:gap-10 lg:px-12 lg:py-9">
+        <HomeReveal className="grid items-center gap-8 rounded-[24px] bg-its-navy px-6 py-8 sm:px-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)_auto] lg:gap-10 lg:px-12 lg:py-9">
           <div>
-            <Eyebrow onDark index={4}>{nemo.eyebrow}</Eyebrow>
+            <NumberedSectionEyebrow number="09" label="Technology & NEMO" onDark />
             <h2
               id="nemo-heading"
               className="mt-3 max-w-[420px] text-[clamp(1.5rem,2.4vw,2rem)] font-semibold leading-[1.15] tracking-[-0.03em] text-white"
@@ -85,7 +87,7 @@ export default function HomeNemo() {
               </li>
             ))}
           </ul>
-        </div>
+        </HomeReveal>
       </div>
     </section>
   );

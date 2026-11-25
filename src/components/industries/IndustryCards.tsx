@@ -2,88 +2,51 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 
+import { Eyebrow } from "@/components/site/primitives";
 import Reveal from "@/components/site/Reveal";
 import { industries } from "@/content/industries";
 
-/** Numbered cards, one of them set in coral, each with a corner arrow — the
- *  layout the owner's reference uses for a set of equal-weight offers. */
 export default function IndustryCards() {
   return (
-    <section aria-label="Industries" className="bg-white py-16 md:py-24">
+    <section aria-labelledby="industry-cards-heading" className="bg-white py-16 md:py-24">
       <div className="layout-container">
-        <ul className="grid gap-4 md:grid-cols-2">
-          {industries.map((industry, index) => {
-            const featured = industry.featured === true;
-            return (
+        <div className="mx-auto max-w-[1280px]">
+          <div className="mb-9 flex flex-col justify-between gap-4 md:mb-12 md:flex-row md:items-end">
+            <div>
+              <Eyebrow rule>Industry environments</Eyebrow>
+              <h2 id="industry-cards-heading" className="mt-4 max-w-[680px] text-[clamp(1.9rem,3.4vw,2.8rem)] font-semibold leading-[1.08] tracking-[-0.035em] text-its-navy">Different Work. Distinct Operating Needs.</h2>
+            </div>
+            <p className="max-w-[420px] text-[15.5px] leading-[1.7] text-its-slate-ink">Explore the environments ITS supports and the related services for each one.</p>
+          </div>
+
+          <ul className="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
+            {industries.map((industry, index) => (
               <li key={industry.id} id={industry.id} className="scroll-mt-28">
-                <Reveal delay={index * 0.05} className="h-full">
-                  <article
-                    className={`group relative flex h-full flex-col overflow-hidden rounded-[28px] p-7 lg:p-9 ${
-                      featured
-                        ? "bg-its-coral-soft ring-1 ring-its-coral"
-                        : "border border-its-line bg-its-offwhite"
-                    }`}
-                  >
-                    <div className="flex items-start justify-between gap-4">
-                      <span className="text-[13px] font-semibold tabular-nums text-its-coral-ink">
-                        {String(index + 1).padStart(2, "0")}
-                      </span>
-                      <span className="h-px flex-1 bg-its-line" aria-hidden />
+                <Reveal delay={index * 0.04} className="h-full">
+                  <article className="group flex h-full flex-col overflow-hidden rounded-[20px] border border-its-line bg-white transition duration-300 hover:-translate-y-1 hover:border-[#C7D0DA] hover:shadow-[0_14px_34px_rgba(20,36,61,0.08)]">
+                    <div className="relative aspect-[1.42/1] overflow-hidden bg-its-dusty-soft">
+                      <Image src={industry.image} alt={industry.imageAlt} fill sizes="(min-width: 1280px) 23vw, (min-width: 640px) 46vw, 100vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.035]" />
                     </div>
-
-                    <div className="relative mt-6 h-[118px] overflow-hidden rounded-[16px] bg-white sm:h-[140px]">
-                      <Image
-                        src={industry.image}
-                        alt={industry.imageAlt}
-                        fill
-                        sizes="(min-width: 768px) 44vw, 100vw"
-                        className="object-cover"
-                      />
+                    <div className="flex flex-1 flex-col p-5 sm:p-6">
+                      <p className="text-[11px] font-semibold uppercase tracking-[0.15em] text-its-coral-ink">0{index + 1} / Industry</p>
+                      <h3 className="mt-2 text-[19px] font-semibold leading-[1.25] tracking-[-0.025em] text-its-navy">{industry.name}</h3>
+                      <p className="mt-3 text-[14px] leading-[1.6] text-its-slate-ink">{industry.description}</p>
+                      <ul className="mt-4 space-y-2 border-t border-its-line pt-4">
+                        {industry.support.map((item) => <li key={item} className="flex gap-2 text-[13px] leading-[1.5] text-its-slate-ink"><span aria-hidden className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-[#D97868]" />{item}</li>)}
+                      </ul>
+                      <div className="mt-auto pt-5">
+                        <ul className="flex flex-wrap gap-2">
+                          {industry.solutions.map((solution) => <li key={solution.href}><Link href={solution.href} className="inline-flex min-h-8 items-center rounded-full border border-its-line bg-its-offwhite px-3 text-[11px] font-medium text-its-navy transition-colors hover:border-its-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-its-navy">{solution.label}</Link></li>)}
+                        </ul>
+                        <Link href={industry.solutions[0].href} aria-label={`Explore services for ${industry.name}`} className="mt-4 inline-flex items-center gap-2 text-[13px] font-semibold text-its-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-its-navy">Explore related services<ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden /></Link>
+                      </div>
                     </div>
-
-                    <h2 className="mt-7 text-[clamp(1.35rem,2.2vw,1.7rem)] font-semibold leading-[1.15] tracking-[-0.03em] text-its-navy">
-                      {industry.name}
-                    </h2>
-                    <p className="mt-3 max-w-[460px] text-[15.5px] leading-[1.7] text-its-slate-ink">
-                      {industry.description}
-                    </p>
-
-                    <ul className="mt-5 space-y-2">
-                      {industry.support.map((item) => (
-                        <li
-                          key={item}
-                          className="flex gap-2.5 text-[14.5px] leading-[1.55] text-its-slate-ink"
-                        >
-                          <span className="mt-[9px] h-1.5 w-1.5 shrink-0 rounded-full bg-its-coral" />
-                          {item}
-                        </li>
-                      ))}
-                    </ul>
-
-                    <div className="mt-auto flex flex-wrap items-center gap-2 pt-8">
-                      {industry.solutions.map((solution) => (
-                        <Link
-                          key={solution.href}
-                          href={solution.href}
-                          className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-[#C9CFD8] bg-white px-4 text-[13.5px] font-medium text-its-navy transition-colors hover:border-its-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-its-navy"
-                        >
-                          {solution.label}
-                        </Link>
-                      ))}
-                    </div>
-
-                    <span
-                      aria-hidden
-                      className="pointer-events-none absolute bottom-7 right-7 flex h-11 w-11 items-center justify-center rounded-full bg-its-navy text-white transition-transform duration-200 group-hover:-translate-y-0.5 lg:bottom-9 lg:right-9"
-                    >
-                      <ArrowUpRight className="h-4 w-4" />
-                    </span>
                   </article>
                 </Reveal>
               </li>
-            );
-          })}
-        </ul>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
   );

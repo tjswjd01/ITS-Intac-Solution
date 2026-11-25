@@ -5,6 +5,8 @@
  * owner's sign-off before the site goes live.
  */
 
+import type { CoreServiceKey } from "@/content/services";
+
 export const hero = {
   eyebrow: "Total Workforce & Operations Management",
   headline: ["From One Hire to a", "Fully Managed"],
@@ -12,31 +14,53 @@ export const hero = {
   copy: "You decide how much to hand over. ITS recruits, employs, supervises and runs the operation \u2014 as far as your business needs, in the United States.",
   primary: { label: "Explore Our Solutions", href: "/services" },
   secondary: { label: "About ITS", href: "/about" },
-  // TODO(owner): the clip has a caption baked in. Replace when a clean clip exists.
-  video: "/videos/its-smart.mp4",
-  poster: "/images/who-team.jpeg",
-  posterAlt: "ITS technicians working at stations on an operations floor",
 };
 
-export type SolutionKey =
-  | "direct-hire"
-  | "staffing"
-  | "managed-operations"
-  | "automation"
-  | "market-entry";
+export const whoWeAre = {
+  statementStart: "ITS is an integrated workforce and operations partner,",
+  highlight: "connecting people, processes, and technology",
+  statementEnd: "to help businesses operate with confidence.",
+  metrics: [
+    {
+      value: 10,
+      suffix: "+",
+      title: "Years of Experience",
+      description: "Supporting workforce and operational needs across the U.S.",
+    },
+    {
+      value: 500,
+      suffix: "+",
+      title: "Employees",
+      description: "A growing workforce supporting day-to-day business operations.",
+    },
+    {
+      value: 5,
+      suffix: "",
+      title: "Integrated Solutions",
+      description: "Connected services spanning people, operations, and technology.",
+    },
+    {
+      value: 4,
+      suffix: "",
+      title: "Industry Environments",
+      description: "Serving diverse industries with distinct operational needs.",
+    },
+  ],
+  note: "Development placeholders — confirm these figures with ITS before publication.",
+} as const;
+
+export type SolutionKey = CoreServiceKey;
 
 export const solutionsIntro = {
   eyebrow: "Our Solutions",
-  title: "One Partner, However Much You Hand Over",
-  copy: "From talent acquisition to full operations, we deliver the people, technology, and execution to keep your business moving.",
+  title: "Five Integrated Services. One Operations Partner.",
+  copy: "ITS connects workforce management, recruiting, operational execution, U.S. business expansion, and technology solutions.",
   link: { label: "View All Solutions", href: "/services" },
 };
 
-// Scope rules: staffing covers warehouse and forklift labor and is not
-// automation; automation means refurbishment-process equipment and the AMR
-// robots in that facility, never general warehouse automation.
-// TODO(owner): card photos are placeholders from existing ITS media. Replace
-// each with a photo that fits the solution.
+// Staffing covers warehouse and forklift roles. Automation covers repair and
+// refurbishment process equipment, not general warehouse automation.
+// Photos below use existing ITS media and follow confirmed solution scope.
 export const solutions: {
   key: SolutionKey;
   title: string;
@@ -49,16 +73,16 @@ export const solutions: {
     key: "managed-operations",
     title: "Managed Operations",
     description:
-      "Engineering-led management of workforce, processes, technical operations, quality, and KPIs.",
+      "End-to-end workforce, process, repair, quality, and daily operational management.",
     href: "/services/operations",
     image: "/images/its-hhp.png",
     alt: "Technicians at repair stations on an ITS-run line",
   },
   {
     key: "staffing",
-    title: "Staffing & Workforce",
+    title: "Staffing & Workforce Solutions",
     description:
-      "Flexible staffing and employee management for logistics, warehouse, manufacturing, technical, and professional roles, including forklift operators and warehouse associates.",
+      "Flexible talent, employment administration, and on-site workforce coordination.",
     href: "/services/workforce-solutions",
     image: "/images/who-warehouse.jpeg",
     alt: "Warehouse floor with pallets staged for handling",
@@ -73,15 +97,6 @@ export const solutions: {
     alt: "Team members at work on an ITS operations floor",
   },
   {
-    key: "automation",
-    title: "Automation & Robotics",
-    description:
-      "Customized automation for mobile refurbishment processes and AMR robots used within the refurbishment facility, with robot rental, sales, and repair support.",
-    href: "/services/automation-solutions",
-    image: "/images/its-2025.png",
-    alt: "ITS-built refurbishment process equipment",
-  },
-  {
     key: "market-entry",
     title: "U.S. Market Entry",
     description:
@@ -89,6 +104,15 @@ export const solutions: {
     href: "/services/global-business-support",
     image: "/images/its-2022.png",
     alt: "Open production floor prepared for a new operation",
+  },
+  {
+    key: "automation",
+    title: "Automation & Robotics",
+    description:
+      "Repair-process equipment, device testing, and technical workflow improvement.",
+    href: "/services/automation-solutions",
+    image: "/images/its-2025.png",
+    alt: "ITS-built refurbishment process equipment",
   },
 ];
 
@@ -100,48 +124,79 @@ export const statements = {
     text: "From core hires to flexible staffing and integrated site operations,",
     highlight: "one partner for every workforce need.",
   },
-  whyIts: {
-    text: "We understand the technology and the floor, so we judge",
-    highlight: "fit, quality, delivery and efficiency together.",
-  },
 };
 
 export const proof = {
-  lead: "Proven Operational Execution",
   items: [
-    { key: "engineering", title: "Engineering-Led", label: "Operations Management" },
-    { key: "workforce", title: "Workforce", label: "Management at Scale" },
-    { key: "enterprise", title: "Enterprise", label: "Operations Experience" },
+    { key: "workforce", title: "Workforce Management", label: "Recruiting, workforce coordination, and onsite team support." },
+    { key: "repair", title: "Engineering-Led Operations", label: "Technical execution, quality management, and operational improvement." },
+    { key: "enterprise", title: "End-to-End Execution", label: "Connected workforce, operations, and technology solutions." },
+  ],
+} as const;
+
+export const serviceGallery = {
+  title: "Our Capabilities in Action",
+  copy: "Connected workforce, operational, and technical capabilities supporting businesses across different environments.",
+  items: [
+    {
+      title: "Managed Operations",
+      href: "/services/operations",
+      image: "/images/its-hhp.png",
+      alt: "Operations floor with technicians working at repair stations",
+    },
+    {
+      title: "Workforce Solutions",
+      href: "/services/workforce-solutions",
+      image: "/images/who-warehouse.jpeg",
+      alt: "Warehouse environment supported by workforce services",
+    },
+    {
+      title: "Direct Hire",
+      href: "/services/direct-hire",
+      image: "/images/who-team.jpeg",
+      alt: "ITS team collaborating in an operations environment",
+    },
+    {
+      title: "U.S. Market Entry",
+      href: "/services/global-business-support",
+      image: "/images/its-2022.png",
+      alt: "Production floor prepared for U.S. operations",
+    },
+    {
+      title: "Automation",
+      href: "/services/automation-solutions",
+      image: "/images/automation/amr-facility.jpg",
+      alt: "Mobile robot moving through an ITS operations facility",
+    },
   ],
 } as const;
 
 export const whyIts = {
-  eyebrow: "Why ITS",
-  title: "A Stronger Operations Partner",
-  copy: "We combine engineering expertise, workforce management, and large-scale operational experience to deliver reliable, scalable results for our clients.",
-  // TODO(owner): placeholder photo from existing ITS media.
-  image: "/images/its-automation.jpeg",
-  imageAlt: "ITS equipment in use on the operations floor",
+  title: "Why ITS",
+  image: "/images/its-hhp.png",
+  imageAlt: "Technicians working at repair stations in an ITS operations facility",
+  imageHeading: "One Partner. End-to-End Execution.",
+  cta: { label: "Explore Our Solutions", href: "/services" },
   points: [
     {
       key: "engineering",
       title: "Engineering-Led Expertise",
-      description: "Process, quality, and operational know-how.",
+      description: "Technical knowledge supporting day-to-day operations.",
     },
     {
       key: "workforce",
       title: "Workforce Management",
-      description: "Recruiting, placement, and on-site support.",
+      description: "Coordinated staffing, supervision, and onsite support.",
     },
     {
-      key: "enterprise",
-      title: "Enterprise-Level Execution",
-      description: "Experience with complex, large-scale operations.",
+      key: "quality",
+      title: "Quality & Process Control",
+      description: "Structured quality and workflow practices.",
     },
     {
-      key: "technology",
-      title: "Technology-Enabled Operations",
-      description: "NEMO and process automation for greater efficiency and visibility.",
+      key: "integrated",
+      title: "Integrated Execution",
+      description: "Connected people, processes, and technology.",
     },
   ],
 } as const;
@@ -155,28 +210,28 @@ export const industries = {
   items: [
     {
       key: "electronics",
-      label: "Electronics / IT",
+      label: "Mobile & Consumer Devices",
       href: "/industries#electronics",
       image: "/images/IMG_E8933.JPG",
       alt: "Mobile device seated in a test fixture",
     },
     {
-      key: "logistics",
-      label: "Logistics / Supply Chain",
-      href: "/industries#logistics",
-      image: "/images/who-warehouse.jpeg",
-      alt: "Warehouse floor with staged pallets",
-    },
-    {
       key: "manufacturing",
-      label: "Manufacturing / Refurbishment",
+      label: "Manufacturing & Industrial",
       href: "/industries#manufacturing",
       image: "/images/its-hhp.png",
       alt: "Production and repair line with technicians",
     },
     {
+      key: "logistics",
+      label: "Logistics & Distribution",
+      href: "/industries#logistics",
+      image: "/images/who-warehouse.jpeg",
+      alt: "Warehouse floor with staged pallets",
+    },
+    {
       key: "automation",
-      label: "Automation / Engineering",
+      label: "Technology & Electronics",
       href: "/industries#automation",
       image: "/images/IMG_E8916.JPG",
       alt: "ITS-built process equipment units",
@@ -206,35 +261,48 @@ export const insightsPreview = {
   link: { label: "Read Insights", href: "/insights" },
 };
 
-// Neutral headings until the owner approves named case studies and metrics.
 export const caseStudies = {
-  eyebrow: "Track Record",
-  title: "Proven in Real Operations.",
-  copy: "Operational excellence and workforce stability, built through long-term partnerships.",
+  eyebrow: "04 Case Studies",
+  title: "Operational Results Across the Floor",
+  copy: "A closer look at how ITS supports workforce management, operations, and talent execution across real client environments.",
   items: [
     {
-      tag: "Managed Operations",
-      title: "Engineering-Led Operations",
-      description:
-        "High-volume device repair and refurbishment lines run to the client’s quality standards.",
+      tags: ["Managed Operations", "Refurbishment"],
+      title: "Samsung Refurbishment Operation",
+      summary: "Workforce supervision, device-processing support, and floor coordination for a refurbishment operation.",
+      description: "ITS supports day-to-day workforce coordination, floor execution, and operational visibility for refurbishment environments with production-sensitive workflows.",
       image: "/images/its-hhp.png",
       alt: "Technicians at repair stations on an ITS-run operations floor",
+      metrics: ["730K cumulative repairs", "0.003% incoming defect rate", "99.997% good-unit rate", "34 months meeting quality KPI"],
+      note: "Figures from the Samsung refurbishment operation proposal.",
     },
     {
-      tag: "Staffing & Workforce",
-      title: "Scalable Workforce Programs",
-      description:
-        "Warehouse, logistics and production workforce programs with on-site management.",
+      tags: ["Workforce Management", "Logistics / Warehouse"],
+      title: "Pantos Warehouse Operation",
+      summary: "Warehouse staffing, shift coordination, and operational support across logistics functions.",
+      description: "ITS helps support warehouse operations with workforce deployment, onsite coordination, and operational responsiveness across daily logistics activity.",
       image: "/images/who-warehouse.jpeg",
       alt: "Warehouse floor with pallets staged for outbound handling",
+      metrics: ["Shift coverage support", "Onsite workforce coordination", "Attendance and floor visibility", "Logistics support execution"],
     },
     {
-      tag: "U.S. Market Entry",
-      title: "U.S. Launch Support",
-      description:
-        "Workforce and operational setup for companies starting operations in the United States.",
+      tags: ["Direct Hire", "Bilingual Recruiting"],
+      title: "Direct Hire Performance",
+      summary: "Specialized recruiting support for professional, technical, and Korean-English bilingual roles.",
+      description: "ITS supports direct hire recruiting for technical, professional, and bilingual talent needs, helping clients secure long-term team members for business-critical roles.",
+      image: "/images/who-team.jpeg",
+      alt: "ITS operations team collaborating on workforce planning",
+      metrics: ["Critical-role sourcing", "Bilingual talent pipeline", "Interview-to-offer coordination", "Long-term hiring support"],
+    },
+    {
+      tags: ["Workforce Solutions", "Site Support"],
+      title: "Integrated Workforce & Site Support",
+      summary: "Onsite workforce coordination and operational support for launch, ramp-up, and daily execution.",
+      description: "ITS provides workforce coordination and site-level operational support to help clients stabilize execution, manage daily floor activity, and scale with confidence.",
       image: "/images/its-2022.png",
-      alt: "Open production floor prepared for a new operation",
+      alt: "Team members working on an active production floor",
+      metrics: ["Approx. 500-person managed workforce scale", "Onsite coordination", "Bilingual communication", "NEMO-supported operational reporting"],
+      note: "Workforce scale stated in the integrated operations proposal.",
     },
   ],
 };

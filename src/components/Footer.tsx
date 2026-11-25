@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { coreServices } from "@/content/services";
 
 const companyLinks = [
   { label: "About Us", href: "/about" },
@@ -9,11 +10,7 @@ const companyLinks = [
 ];
 
 const serviceLinks = [
-  { label: "Managed Operations", href: "/services/operations" },
-  { label: "Staffing & Workforce", href: "/services/workforce-solutions" },
-  { label: "Direct Hire", href: "/services/direct-hire" },
-  { label: "Automation & Robotics", href: "/services/automation-solutions" },
-  { label: "U.S. Market Entry", href: "/services/global-business-support" },
+  ...coreServices.map(({ label, href }) => ({ label, href })),
   { label: "All Solutions", href: "/services" },
 ];
 
@@ -78,8 +75,9 @@ export default function Footer() {
               />
             </Link>
             <p className="mt-6 text-[15px] leading-[1.75] text-[#566173] md:text-base md:leading-8">
-              ITS provides direct hire, staffing, managed operations,
-              automation and U.S. market entry support.
+              ITS is an integrated workforce and operations partner, providing
+              Managed Operations, Staffing &amp; Workforce Solutions, Direct
+              Hire, U.S. Market Entry, and Automation &amp; Robotics.
             </p>
           </div>
 
@@ -106,6 +104,31 @@ export default function Footer() {
           <p className="text-sm text-[#566173]">
             © {year} ITS Intac Solution. All rights reserved.
           </p>
+        </div>
+
+        <div
+          aria-hidden="true"
+          className="home-footer-wordmark relative mt-12 mb-[-3rem] hidden h-[125px] overflow-hidden sm:mb-[-3.5rem] md:mb-[-4rem] md:h-[170px] lg:mb-[-5rem]"
+        >
+          <div className="pointer-events-none absolute inset-x-0 bottom-[-10px] flex select-none justify-center md:bottom-[-42px]">
+            <span
+              className="block whitespace-nowrap bg-clip-text font-semibold leading-[0.85] tracking-[-0.055em] text-transparent"
+              style={{
+                fontSize: "clamp(40px, 13vw, 210px)",
+                backgroundImage:
+                  "linear-gradient(to bottom, rgba(102,121,145,0.20) 0%, rgba(102,121,145,0.14) 35%, rgba(102,121,145,0.07) 68%, rgba(102,121,145,0.02) 88%, rgba(102,121,145,0) 100%)",
+                WebkitBackgroundClip: "text",
+                backgroundClip: "text",
+                filter: "blur(1.5px)",
+                WebkitMaskImage:
+                  "linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0.88) 35%, rgba(0,0,0,0.55) 70%, rgba(0,0,0,0.18) 90%, transparent 100%)",
+                maskImage:
+                  "linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0.88) 35%, rgba(0,0,0,0.55) 70%, rgba(0,0,0,0.18) 90%, transparent 100%)",
+              }}
+            >
+              INTAC SOLUTION
+            </span>
+          </div>
         </div>
       </div>
     </footer>

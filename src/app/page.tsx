@@ -1,19 +1,20 @@
 import type { Metadata } from "next";
 
 import Header from "../components/Header";
-import HomeCta from "../components/home/HomeCta";
 import HomeHero from "../components/home/HomeHero";
-import HomeIndustries from "../components/home/HomeIndustries";
-import HomeInsights from "../components/home/HomeInsights";
-import HomeNemo from "../components/home/HomeNemo";
 import HomeProofStrip from "../components/home/HomeProofStrip";
-import ScopeTable from "../components/site/ScopeTable";
-import HomeSolutions from "../components/home/HomeSolutions";
+import HomeServiceGallery from "../components/home/HomeServiceGallery";
+import HomeItsDifference from "../components/home/HomeItsDifference";
+import HomeCompaniesSupport from "../components/home/HomeCompaniesSupport";
+import HowToGetStarted from "@/components/home/HowToGetStarted";
+import HomeCaseStudies from "../components/home/HomeCaseStudies";
+import HomeOurGoal from "../components/home/HomeOurGoal";
 import HomeWhyIts from "../components/home/HomeWhyIts";
+import HomeWhoWeAre from "../components/home/HomeWhoWeAre";
 
 const title = "Total Workforce & Operations Management | INTAC Solution";
 const description =
-  "You decide how much to hand over. ITS recruits, employs, supervises and runs the operation \u2014 from a single hire to a fully managed site in the United States.";
+  "ITS integrates workforce management, repair technology, and total operations execution to support businesses across the United States.";
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -31,17 +32,18 @@ export const metadata: Metadata = {
 
 export default function Home() {
   return (
-    <main className="page-shell bg-white">
+    <main className="page-shell home-page bg-white">
       <Header />
       <HomeHero />
-      <HomeSolutions />
-      <ScopeTable className="bg-its-cool py-16 md:py-24" index={2} />
       <HomeProofStrip />
+      <HomeWhoWeAre />
       <HomeWhyIts />
-      <HomeIndustries />
-      <HomeNemo />
-      <HomeInsights />
-      <HomeCta />
+      <HomeServiceGallery />
+      <HomeCaseStudies />
+      <HomeOurGoal />
+      <HomeItsDifference />
+      <HomeCompaniesSupport />
+      <HowToGetStarted />
     </main>
   );
 }

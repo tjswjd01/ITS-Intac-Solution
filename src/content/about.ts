@@ -8,9 +8,11 @@
  */
 
 export const aboutHero = {
-  label: "About ITS",
-  headline: ["Built on Engineering.", "Driven by People.", "Proven in Operations."],
-  copy: "Since 2015, ITS has combined workforce solutions, engineering expertise, and operational management to help businesses build, manage, and scale their U.S. operations.",
+  label: "Integrated Workforce & Operations",
+  headline: ["From One Hire to a", "Fully Managed Operation."],
+  copy: "From talent acquisition and workforce management to onsite operations and technical execution, ITS helps businesses build and manage the teams and processes that keep operations moving.",
+  primary: { label: "Explore Our Solutions", href: "/services" },
+  secondary: { label: "Get in Touch", href: "/contact" },
   // Real ITS photo. Do not replace with a generated building or facility image.
   image: "/images/its-hhp.png",
   imageAlt: "Technicians working at stations on an ITS-run operations floor",
@@ -36,49 +38,47 @@ export const coreStrengths: {
   video: "/videos/about-its.mp4",
   left: [
     {
-      key: "direct-hire",
-      title: "Direct Hire & Talent Acquisition",
-      description: "Recruiting specialized, technical, and leadership talent for long-term roles.",
+      key: "engineering",
+      title: "Engineering-Led Expertise",
+      description: "Technical knowledge and process design built into daily operations.",
     },
     {
       key: "workforce",
       title: "Workforce Management",
-      description: "From hiring and onboarding to day-to-day workforce operations.",
+      description: "Experience coordinating people, supervisors, and workforce requirements.",
     },
     {
-      key: "engineering",
-      title: "Engineering-Led Operations",
-      description: "Process design, quality control, and performance optimization.",
+      key: "managed-operations",
+      title: "Quality & Process Control",
+      description: "Structured workflows, consistent standards, and operational oversight.",
     },
   ],
   right: [
     {
-      key: "managed-operations",
-      title: "Managed Operations",
-      description: "End-to-end site operations, including people, process, and quality management.",
+      key: "direct-hire",
+      title: "Integrated Execution",
+      description: "Connecting workforce, technology, and operational processes.",
     },
     {
-      // Scope: refurbishment-process equipment and the AMR robots in the ITS
-      // facility. Not general warehouse automation.
       key: "automation",
-      title: "Automation & Robotics",
-      description: "Custom automation for refurbishment processes and AMR robots in our facility.",
+      title: "Performance-Driven Management",
+      description: "Using measured results to identify opportunities for improvement.",
     },
     {
       key: "market-entry",
-      title: "U.S. Market Entry",
-      description: "Workforce planning and operational setup for companies entering the U.S.",
+      title: "U.S. Operational Experience",
+      description: "Practical knowledge of workforce and business operations in the U.S.",
     },
   ],
 };
 
-// No figures here. The Home page follows the same rule: numbers such as
-// headcount, volumes or quality rates stay off the site until the owner
-// approves the exact values and labels.
-// TODO(owner): replace with approved figures when they are confirmed.
+// The founding year is verified; operating metrics such as headcount, volumes,
+// facility counts or quality rates stay off the site until the owner approves
+// their exact values and labels.
+// TODO(owner): add approved operating metrics only after confirmation.
 export const aboutProof = [
-  { key: "since", title: "Since 2015", label: "Supporting U.S. Operations" },
-  { key: "engineering", title: "Engineering-Led", label: "Operations Management" },
+  { key: "since", value: 2015, prefix: "Since ", label: "Supporting U.S. Operations" },
+  { key: "engineering", title: "Engineering-Led", label: "Managed Operations" },
   { key: "workforce", title: "Workforce", label: "Management at Scale" },
   { key: "enterprise", title: "Enterprise", label: "Operations Experience" },
 ] as const;

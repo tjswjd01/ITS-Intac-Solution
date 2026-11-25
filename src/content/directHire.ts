@@ -93,11 +93,11 @@ export const hiringModel: {
       question: "Do you need flexible workforce capacity, with the workers employed by ITS?",
       outcome: {
         key: "staffing",
-        title: "Staffing",
+        title: "Staffing & Workforce Solutions",
         description:
           "ITS is the employer of record and handles applicable employment administration. Day-to-day work direction depends on the assignment and contract.",
         href: "/services/workforce-solutions",
-        linkLabel: "Staffing & Workforce",
+        linkLabel: "Staffing & Workforce Solutions",
       },
     },
     {
@@ -124,15 +124,15 @@ export type ComparisonCell = { who: string; note: string };
 // Title and intro are the approved copy. The rows are a DRAFT.
 // TODO(owner): approve each row, especially onboarding and benefits.
 export const comparison = {
-  label: "Direct Hire vs. Staffing",
-  title: "Direct Hire or Staffing?",
+  label: "Direct Hire vs. Staffing & Workforce Solutions",
+  title: "Direct Hire or Staffing & Workforce Solutions?",
   copy: "Two hiring solutions with different employment structures. Here’s the difference.",
   directHire: { title: "Direct Hire", summary: "Your company employs the hire." },
   staffing: {
-    title: "Staffing",
+    title: "Staffing & Workforce Solutions",
     summary: "ITS is the employer of record.",
     href: "/services/workforce-solutions",
-    linkLabel: "Staffing & Workforce",
+    linkLabel: "Staffing & Workforce Solutions",
   },
   rows: [
     {
@@ -319,7 +319,7 @@ export const cta = {
 export const heroV3 = {
   label: "Direct Hire",
   headline: ["The Right Talent.", "Lasting Business Impact."],
-  copy: "Executive, professional, technical and Korean–English bilingual recruiting. ITS runs the search and verifies fit before you meet anyone. Your company employs the hire.",
+  copy: "ITS manages recruiting, sourcing, screening and executive search so your team can focus on meeting and choosing the right person. Your company employs the candidate you select.",
   primary: { label: "Request Talent", href: "/contact" },
   secondary: { label: "How We Recruit", href: "#process" },
 };
@@ -397,7 +397,7 @@ export const processV3 = {
 // From the deck's hiring-model comparison. Rows are the deck's rows, reworded for the web.
 export const modelsV3 = {
   label: "Hiring Models",
-  title: "Direct Hire, Staffing, or Managed Operations?",
+  title: "Direct Hire, Staffing & Workforce Solutions, or Managed Operations?",
   copy: "The models differ in who employs the worker and how much ITS manages. Start from the question in the first row.",
   rowLabels: ["Best when", "How it works", "Typical roles", "ITS covers"],
   columns: [
@@ -415,7 +415,7 @@ export const modelsV3 = {
     },
     {
       key: "staffing",
-      title: "Staffing",
+      title: "Staffing & Workforce Solutions",
       subtitle: "ITS employs and places",
       href: "/services/workforce-solutions",
       cells: [

@@ -18,7 +18,7 @@ export default function AboutIndustries() {
     <section aria-labelledby="about-industries-heading" className="bg-its-cool py-16 md:py-20">
       <div className="layout-container">
         <div className="mx-auto max-w-[640px] text-center">
-          <Eyebrow index={3} className="justify-center">
+          <Eyebrow index={4} className="justify-center">
             Industries
           </Eyebrow>
           <h2

@@ -1,8 +1,10 @@
 import ArticleCard from "@/components/insights/ArticleCard";
-import { ArrowLink, Eyebrow, SectionTitle } from "@/components/site/primitives";
+import { ArrowLink, SectionTitle } from "@/components/site/primitives";
 import { articles } from "@/content/insights";
 
 import { insightsPreview } from "./homeContent";
+import HomeReveal from "./HomeReveal";
+import NumberedSectionEyebrow from "./NumberedSectionEyebrow";
 
 /** Latest three Insights articles. Reads the same data as /insights, so
  *  sample articles carry their "Sample" label here too. Renders nothing when
@@ -14,9 +16,9 @@ export default function HomeInsights() {
   return (
     <section aria-labelledby="insights-heading" className="bg-its-cool py-14 md:py-20">
       <div className="layout-container">
-        <div className="grid gap-8 lg:grid-cols-[minmax(0,0.42fr)_minmax(0,1fr)] lg:gap-12">
+        <HomeReveal className="grid gap-8 lg:grid-cols-[minmax(0,0.42fr)_minmax(0,1fr)] lg:gap-12">
           <div>
-            <Eyebrow index={5}>{insightsPreview.eyebrow}</Eyebrow>
+            <NumberedSectionEyebrow number="10" label="Insights" />
             <SectionTitle className="mt-3 text-[clamp(1.6rem,2.6vw,2.2rem)]">
               <span id="insights-heading">{insightsPreview.title}</span>
             </SectionTitle>
@@ -34,7 +36,7 @@ export default function HomeInsights() {
               </li>
             ))}
           </ul>
-        </div>
+        </HomeReveal>
       </div>
     </section>
   );

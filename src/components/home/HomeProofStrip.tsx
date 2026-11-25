@@ -1,46 +1,40 @@
-import { Building2, Users, Wrench } from "lucide-react";
+import { Layers, Users, Wrench } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-
-import { accentAt } from "@/components/site/accents";
-import { IconTile } from "@/components/site/primitives";
 
 import { proof } from "./homeContent";
 
 const icons: Record<(typeof proof.items)[number]["key"], LucideIcon> = {
-  engineering: Wrench,
   workforce: Users,
-  enterprise: Building2,
+  repair: Wrench,
+  enterprise: Layers,
 };
 
-/** Separate light cards, not a dark KPI banner. */
+/** Three light capability cards establish the total-operations proposition. */
 export default function HomeProofStrip() {
   return (
-    <section aria-label="ITS at a glance" className="bg-white pb-14 md:pb-20">
+    <section aria-label="ITS capabilities" className="relative z-10 -mt-14 bg-transparent pb-0 md:-mt-[59px]">
       <div className="layout-container">
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-[1.15fr_1fr_1fr_1fr]">
-          <div className="flex items-center rounded-2xl bg-its-navy px-6 py-5">
-            <p className="border-l-2 border-its-coral pl-4 text-[1.3rem] font-semibold leading-[1.2] tracking-[-0.025em] text-white">
-              {proof.lead}
-            </p>
-          </div>
-          {proof.items.map((item, index) => {
+        <ul className="grid overflow-hidden rounded-[20px] border border-[#E5E8ED] bg-white shadow-[0_16px_44px_rgba(20,36,61,0.14)] md:grid-cols-3">
+          {proof.items.map((item) => {
             const Icon = icons[item.key];
             return (
-              <div
+              <li
                 key={item.key}
-                className="flex items-center gap-4 rounded-2xl border border-its-line bg-white px-6 py-5"
+                className="flex min-h-[106px] items-center gap-4 px-5 py-5 sm:px-7 md:min-h-[118px] md:justify-center lg:px-9 [&:not(:first-child)]:border-t md:[&:not(:first-child)]:border-l md:[&:not(:first-child)]:border-t-0"
               >
-                <IconTile icon={Icon} accent={accentAt(index)} size="lg" />
-                <p>
-                  <span className="block text-[1.25rem] font-semibold leading-[1.2] tracking-[-0.025em] text-its-navy">
+                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#F3F5F8] text-[#14243D]">
+                  <Icon className="h-5 w-5" strokeWidth={1.7} aria-hidden />
+                </span>
+                <span>
+                  <span className="block text-[17px] font-semibold leading-[1.25] tracking-[-0.02em] text-its-navy">
                     {item.title}
                   </span>
-                  <span className="mt-0.5 block text-[14px] text-its-slate-ink">{item.label}</span>
-                </p>
-              </div>
+                  <span className="mt-1 block text-[14px] leading-[1.5] text-its-slate-ink">{item.label}</span>
+                </span>
+              </li>
             );
           })}
-        </div>
+        </ul>
       </div>
     </section>
   );

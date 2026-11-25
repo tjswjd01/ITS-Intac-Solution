@@ -10,7 +10,7 @@
 
 /** The only two mailboxes the form can deliver to. */
 export const CONTACT_MAILBOXES = {
-  business: "contact@intacsolution.com",
+  business: "talent@intacsolution.com",
   recruiting: "recruiting@intacsolution.com",
 } as const;
 
@@ -27,11 +27,11 @@ export const TEAM_LABELS: Record<ContactTeam, string> = {
  * what people read.
  */
 export const INQUIRY_TYPES = [
-  { code: "direct-hire", label: "Direct Hire", team: "business" },
-  { code: "staffing-workforce", label: "Staffing & Workforce", team: "business" },
   { code: "managed-operations", label: "Managed Operations", team: "business" },
-  { code: "automation", label: "Automation & Robotics", team: "business" },
+  { code: "staffing-workforce", label: "Staffing & Workforce Solutions", team: "business" },
+  { code: "direct-hire", label: "Direct Hire", team: "business" },
   { code: "us-market-entry", label: "U.S. Market Entry", team: "business" },
+  { code: "automation", label: "Automation & Robotics", team: "business" },
   { code: "partnership", label: "Partnership", team: "business" },
   { code: "general-business", label: "General business or service question", team: "business" },
   { code: "careers", label: "Careers and job opportunities", team: "recruiting" },

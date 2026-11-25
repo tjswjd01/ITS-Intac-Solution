@@ -6,6 +6,7 @@ import AboutHero from "@/components/about/AboutHero";
 import AboutIndustries from "@/components/about/AboutIndustries";
 import AboutProof from "@/components/about/AboutProof";
 import HistorySection from "@/components/about/HistorySection";
+import OurCommitment from "@/components/about/OurCommitment";
 import Header from "@/components/Header";
 
 export const metadata: Metadata = {
@@ -15,16 +16,18 @@ export const metadata: Metadata = {
   alternates: { canonical: "/about" },
 };
 
-// Section surfaces alternate: navy hero, white, light gray strip, white,
-// cool gray, navy closing. The footer comes from the root layout.
+// The About composition uses a photographic hero, factual KPI strip, core
+// strengths, company journey, commitment principles, and industries. The footer
+// comes from the root layout.
 export default function AboutPage() {
   return (
     <main className="page-shell">
-      <Header variant="dark" />
+      <Header />
       <AboutHero />
-      <AboutCoreStrengths />
       <AboutProof />
+      <AboutCoreStrengths />
       <HistorySection />
+      <OurCommitment />
       <AboutIndustries />
       <AboutCta />
     </main>

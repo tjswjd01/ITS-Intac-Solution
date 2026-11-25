@@ -1,32 +1,41 @@
 "use client";
 
 import { useEffect, useRef } from "react";
-import { Bot, Globe, Layers, Settings2, UserSearch, UsersRound, type LucideIcon } from "lucide-react";
+import {
+  ChartNoAxesColumnIncreasing,
+  Globe,
+  Layers,
+  Settings2,
+  SlidersHorizontal,
+  UsersRound,
+  Wrench,
+  type LucideIcon,
+} from "lucide-react";
 import { motion, type Variants, useInView, useReducedMotion } from "framer-motion";
 
 import { accents, type AccentName } from "@/components/site/accents";
-import { Eyebrow, StatementBand } from "@/components/site/primitives";
+import { Eyebrow } from "@/components/site/primitives";
 import { coreStrengths, type StrengthKey } from "@/content/about";
 
 /** Same tile, size and stroke for all six; the tint follows the site accent roles. */
 const ICON_TILE = "flex h-12 w-12 shrink-0 items-center justify-center rounded-[14px]";
 const tints: Record<StrengthKey, AccentName> = {
-  "direct-hire": "coral",
+  "direct-hire": "dusty",
   workforce: "slate",
-  engineering: "dusty",
-  "managed-operations": "slate",
-  automation: "dusty",
+  engineering: "coral",
+  "managed-operations": "teal",
+  automation: "slate",
   "market-entry": "teal",
 };
 const ICON_SIZE = "h-[22px] w-[22px]";
 const ICON_STROKE = 1.6;
 
 const icons: Record<StrengthKey, LucideIcon> = {
-  "direct-hire": UserSearch,
+  "direct-hire": Layers,
   workforce: UsersRound,
-  engineering: Settings2,
-  "managed-operations": Layers,
-  automation: Bot,
+  engineering: Wrench,
+  "managed-operations": SlidersHorizontal,
+  automation: ChartNoAxesColumnIncreasing,
   "market-entry": Globe,
 };
 
@@ -81,7 +90,7 @@ export default function AboutCoreStrengths() {
           <p className="mt-4 text-[16.5px] leading-[1.7] text-its-slate-ink">{coreStrengths.copy}</p>
         </motion.div>
 
-        <div className="mt-12 grid w-full min-w-0 grid-cols-1 items-stretch gap-x-8 gap-y-9 md:grid-cols-2 lg:mt-14 lg:grid-cols-[minmax(0,1fr)_360px_minmax(0,1fr)] xl:gap-x-14">
+        <div className="mt-10 grid w-full min-w-0 grid-cols-1 items-stretch gap-x-8 gap-y-9 md:grid-cols-2 lg:mt-12 lg:grid-cols-[minmax(0,1fr)_320px_minmax(0,1fr)] xl:gap-x-12">
           <StrengthColumn items={coreStrengths.left} />
 
           <motion.div
@@ -94,11 +103,20 @@ export default function AboutCoreStrengths() {
           <StrengthColumn items={coreStrengths.right} />
         </div>
 
-        <motion.div variants={itemVariants}>
-          <StatementBand className="mt-14" highlight="fit, quality, delivery and efficiency together.">
-            We understand the technology and the floor, so we judge
-          </StatementBand>
-        </motion.div>
+      </motion.div>
+
+      <motion.div
+        className="mt-12 bg-[#14243D] py-5 md:mt-14 md:py-6"
+        initial="hidden"
+        animate={isInView ? "visible" : "hidden"}
+        variants={itemVariants}
+      >
+        <div className="layout-container">
+          <p className="text-center text-[clamp(1rem,1.8vw,1.35rem)] font-semibold leading-[1.45] tracking-[-0.02em] text-white">
+            We understand the technology and the floor, so we judge{" "}
+            <span className="text-[#D97868]">fit, quality, delivery and efficiency together.</span>
+          </p>
+        </div>
       </motion.div>
     </section>
   );
@@ -132,7 +150,7 @@ function VideoMediaCard({ isInView }: { isInView: boolean }) {
 
   return (
     <motion.div
-      className="relative aspect-[3/4] w-full max-w-[360px] overflow-hidden rounded-[28px] border border-its-line bg-its-dusty-soft lg:aspect-auto lg:h-[480px]"
+      className="relative aspect-[4/3] w-full max-w-[360px] overflow-hidden rounded-[24px] border border-its-line bg-its-dusty-soft"
       initial={{ opacity: 0, y: 12 }}
       animate={isInView ? { opacity: 1, y: 0 } : { opacity: 0, y: 12 }}
       transition={{ duration: 0.55, ease: "easeOut" }}
