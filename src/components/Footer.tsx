@@ -139,15 +139,19 @@ export default function Footer() {
             starts visible and is gone before the baseline. No blur. */}
         <div
           aria-hidden="true"
-          className="home-footer-wordmark pointer-events-none relative mt-10 h-[78px] select-none overflow-hidden sm:h-[104px] md:mt-12 md:h-[150px]"
+          className="home-footer-wordmark pointer-events-none relative mt-10 h-[86px] select-none overflow-hidden sm:h-[116px] md:mt-12 md:h-[168px]"
         >
           <span
-            className="absolute inset-x-0 bottom-[-0.14em] block whitespace-nowrap bg-clip-text text-center font-bold leading-[0.9] tracking-[-0.045em] text-transparent"
+            className="absolute inset-x-0 bottom-[-0.06em] block whitespace-nowrap bg-clip-text text-center font-bold leading-[0.9] tracking-[-0.045em] text-transparent"
             style={{
               fontSize: "clamp(38px, 11.6vw, 184px)",
               backgroundImage:
                 "linear-gradient(104deg, transparent 14%, rgba(244,249,255,0.30) 34%, rgba(255,255,255,0.40) 44%, rgba(214,228,245,0.16) 55%, transparent 72%), " +
-                "linear-gradient(to bottom, rgba(226,234,244,0.42) 0%, rgba(190,203,220,0.26) 32%, rgba(158,174,196,0.13) 60%, rgba(140,156,177,0.04) 82%, rgba(140,156,177,0) 96%)",
+                "linear-gradient(to bottom, rgba(226,234,244,0.42) 0%, rgba(196,209,226,0.24) 26%, rgba(163,179,201,0.10) 48%, rgba(140,156,177,0.03) 62%, rgba(140,156,177,0) 74%)",
+              WebkitMaskImage:
+                "linear-gradient(to bottom, #000 0%, #000 30%, rgba(0,0,0,0.45) 55%, rgba(0,0,0,0.12) 70%, transparent 82%)",
+              maskImage:
+                "linear-gradient(to bottom, #000 0%, #000 30%, rgba(0,0,0,0.45) 55%, rgba(0,0,0,0.12) 70%, transparent 82%)",
               WebkitBackgroundClip: "text",
               backgroundClip: "text",
             }}
