@@ -9,7 +9,6 @@ type AccordionItemData = {
   id: number;
   title: string;
   description: string;
-  imageUrl: string;
 };
 
 const accordionItems: AccordionItemData[] = [
@@ -17,35 +16,29 @@ const accordionItems: AccordionItemData[] = [
     id: 1,
     title: "Managed Operations",
     description: "Engineering-led management of people, processes, quality and KPIs.",
-    imageUrl: "/images/its-hhp.png",
   },
   {
     id: 2,
     title: "Staffing & Workforce Management",
     description: "Flexible staffing for logistics, warehouse, manufacturing and professional roles.",
-    imageUrl: "/images/who-warehouse.jpeg",
   },
   {
     id: 3,
     title: "Direct Placement",
     description: "Executive, professional, technical and bilingual talent acquisition.",
-    imageUrl: "/images/who-team.jpeg",
   },
   {
     id: 4,
     title: "U.S. Market Entry",
     description: "Workforce planning, facility/production-line support and U.S. operational setup.",
-    imageUrl: "/images/its-2022.png",
   },
   {
     id: 5,
     title: "Automation Solutions",
     description: "Customized refurbishment-process automation and AMR robots in our facility.",
-    imageUrl: "/images/its-2025.png",
   },
 ];
 
-const FALLBACK_IMAGE = "/images/placeholder-photo.svg";
 const DEFAULT_ACTIVE_INDEX = 0;
 
 type AccordionItemProps = {
@@ -60,35 +53,58 @@ function AccordionItem({ item, isActive, onActivate }: AccordionItemProps) {
       type="button"
       aria-expanded={isActive}
       className={cn(
-        "relative h-[320px] shrink-0 cursor-pointer overflow-hidden rounded-2xl bg-black text-left transition-all duration-700 ease-in-out sm:h-[400px] md:h-[460px]",
+        "group relative h-[320px] shrink-0 cursor-pointer overflow-hidden rounded-2xl text-left transition-all duration-700 ease-in-out sm:h-[400px] md:h-[460px]",
+        "bg-[linear-gradient(180deg,#2A3F5F_0%,#1E3150_46%,#17273E_100%)]",
+        "shadow-[inset_0_1px_0_rgba(205,226,255,0.30),inset_0_0_0_1px_rgba(160,190,235,0.11),inset_0_-24px_40px_-28px_rgba(0,0,0,0.55)]",
         isActive ? "w-[280px] md:w-[380px]" : "w-16 max-md:hidden",
       )}
       onMouseEnter={onActivate}
       onFocus={onActivate}
       onClick={onActivate}
     >
-      <img
-        src={item.imageUrl}
-        alt={item.title}
-        className="absolute inset-0 h-full w-full object-cover brightness-75 saturate-50"
-        onError={(event) => {
-          const target = event.currentTarget;
-          if (target.src.endsWith(FALLBACK_IMAGE)) return;
-          target.onerror = null;
-          target.src = FALLBACK_IMAGE;
+      {/* Frosted glass: an even translucent sheet, brighter at the top, with a
+          lit inner edge. No directional streak. */}
+      <span
+        aria-hidden
+        className="pointer-events-none absolute inset-0"
+        style={{
+          background:
+            "linear-gradient(180deg, rgba(255,255,255,0.11) 0%, rgba(255,255,255,0.055) 38%, rgba(255,255,255,0.018) 72%, rgba(255,255,255,0) 100%)",
         }}
       />
-      <div className="absolute inset-0 bg-black/70" aria-hidden />
+      <span
+        aria-hidden
+        className={cn(
+          "pointer-events-none absolute inset-0 transition-opacity duration-700",
+          isActive ? "opacity-100" : "opacity-80",
+        )}
+        style={{
+          background:
+            "radial-gradient(100% 58% at 50% -6%, rgba(173,201,243,0.20), transparent 72%)",
+        }}
+      />
+
       {isActive ? (
         <div className="absolute inset-x-0 bottom-0 p-5 md:p-6">
-          <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-white/70">Featured Service</p>
+          <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#9CBDF0]">Featured Service</p>
           <h3 className="mt-2 text-xl font-semibold tracking-[-0.03em] text-white md:text-2xl">{item.title}</h3>
-          <p className="mt-2 max-w-[300px] text-[13px] leading-[1.55] text-white/75 md:text-sm md:leading-6">{item.description}</p>
+          <p className="mt-2 max-w-[300px] text-[13px] leading-[1.55] text-[#B9C6D8] md:text-sm md:leading-6">{item.description}</p>
         </div>
       ) : (
-        <span className="absolute bottom-24 left-1/2 hidden w-auto -translate-x-1/2 rotate-90 whitespace-nowrap text-left text-base font-semibold text-white transition-all duration-300 ease-in-out md:block md:text-lg">
-          {item.title}
-        </span>
+        <>
+          <span className="absolute left-1/2 top-5 hidden -translate-x-1/2 font-mono text-[10.5px] tracking-[0.14em] text-[#8FA8C9] md:block">
+            {String(item.id).padStart(2, "0")}
+          </span>
+          {/* Vertical writing rather than a rotated box: a rotated line keeps
+              its horizontal width, so the longest label was being clipped at
+              the foot of the strip. This one grows upward inside it. */}
+          <span
+            className="absolute bottom-6 left-1/2 hidden -translate-x-1/2 whitespace-nowrap text-base font-semibold text-[#E4EAF3] transition-colors duration-300 ease-in-out group-hover:text-white md:block md:text-[17px]"
+            style={{ writingMode: "vertical-rl", transform: "translateX(-50%) rotate(180deg)" }}
+          >
+            {item.title}
+          </span>
+        </>
       )}
     </button>
   );
@@ -106,23 +122,20 @@ function MobileServiceCard({ item, isActive, onActivate }: AccordionItemProps) {
       )}
     >
       {isActive ? (
-        <div className="relative min-h-[220px]">
-          <img
-            src={item.imageUrl}
-            alt={item.title}
-            className="absolute inset-0 h-full w-full object-cover brightness-75"
-            onError={(event) => {
-              const target = event.currentTarget;
-              if (target.src.endsWith(FALLBACK_IMAGE)) return;
-              target.onerror = null;
-              target.src = FALLBACK_IMAGE;
+        <div className="relative min-h-[196px] bg-[linear-gradient(180deg,#2A3F5F_0%,#1E3150_46%,#17273E_100%)] shadow-[inset_0_1px_0_rgba(205,226,255,0.30),inset_0_0_0_1px_rgba(160,190,235,0.11)]">
+          <span
+            aria-hidden
+            className="pointer-events-none absolute inset-0"
+            style={{
+              background:
+                "linear-gradient(180deg, rgba(255,255,255,0.11) 0%, rgba(255,255,255,0.055) 38%, rgba(255,255,255,0.018) 72%, rgba(255,255,255,0) 100%), " +
+                "radial-gradient(100% 58% at 50% -6%, rgba(173,201,243,0.20), transparent 72%)",
             }}
           />
-          <div className="absolute inset-0 bg-black/65" />
           <div className="relative p-5">
-            <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-white/70">Featured Service</p>
+            <p className="text-[10px] font-semibold uppercase tracking-[0.22em] text-[#9CBDF0]">Featured Service</p>
             <h3 className="mt-2 text-lg font-semibold tracking-[-0.03em] text-white">{item.title}</h3>
-            <p className="mt-2 text-[13px] leading-[1.6] text-white/78">{item.description}</p>
+            <p className="mt-2 text-[13px] leading-[1.6] text-[#B9C6D8]">{item.description}</p>
           </div>
         </div>
       ) : (
