@@ -9,7 +9,7 @@ import { modelsV3 } from "@/content/directHire";
  *  another, instead of a wide table. */
 export default function HiringModels() {
   return (
-    <section aria-labelledby="models-heading" className="bg-white py-16 md:py-24">
+    <section aria-labelledby="models-heading" className="bg-white py-12 md:py-16">
       <div className="layout-container">
         <div className="max-w-[680px]">
           <Eyebrow rule index={3}>{modelsV3.label}</Eyebrow>

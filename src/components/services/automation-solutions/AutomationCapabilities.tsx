@@ -17,7 +17,7 @@ const icons: Record<(typeof automationCapabilities.cards)[number]["key"], Lucide
 
 export default function AutomationCapabilities() {
   return (
-    <section aria-labelledby="capabilities-heading" className="bg-white py-16 md:py-20">
+    <section aria-labelledby="capabilities-heading" className="bg-white py-12 md:py-16">
       <div className="layout-container">
         <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.9fr)] lg:items-end lg:gap-16">
           <div>

@@ -63,7 +63,7 @@ export default function HiringComparison() {
   const lastRow = comparison.rows.length + 1;
 
   return (
-    <section aria-labelledby="compare-heading" className="bg-white py-20 md:py-28">
+    <section aria-labelledby="compare-heading" className="bg-white py-14 md:py-20">
       <div className="layout-container">
         <div className="max-w-[620px]">
           <Eyebrow rule>{comparison.label}</Eyebrow>

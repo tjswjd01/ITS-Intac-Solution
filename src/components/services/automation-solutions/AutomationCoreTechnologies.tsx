@@ -100,7 +100,7 @@ export default function AutomationCoreTechnologies() {
       id="core-technologies"
       className="relative scroll-mt-24 border-t border-white/[0.06] bg-[#05080f]"
     >
-      <div className="layout-container py-16 md:py-20 lg:py-24">
+      <div className="layout-container py-12 md:py-16 lg:py-24">
         <div className="flex w-full min-w-0 flex-col gap-12 lg:grid lg:grid-cols-[minmax(0,0.45fr)_minmax(0,0.55fr)] lg:items-center lg:gap-x-12 xl:gap-x-16 min-[1440px]:grid-cols-[minmax(0,0.4fr)_minmax(0,0.6fr)] min-[1440px]:gap-x-20">
           {/* Left — copy + technology list */}
           <div className="flex w-full min-w-0 flex-col lg:max-w-[520px]">

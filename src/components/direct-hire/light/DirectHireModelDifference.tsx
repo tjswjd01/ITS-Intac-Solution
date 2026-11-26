@@ -43,7 +43,7 @@ export default function DirectHireModelDifference() {
     <section
       id="hiring-models"
       aria-labelledby="model-difference-heading"
-      className="scroll-mt-24 bg-its-offwhite py-16 md:py-24"
+      className="scroll-mt-24 bg-its-offwhite py-12 md:py-16"
     >
       <div className="layout-container">
         <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.9fr)] lg:items-end lg:gap-16">

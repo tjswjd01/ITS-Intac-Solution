@@ -9,7 +9,7 @@ import { automationEquipment } from "./automationContent";
  *  refurbishment line. Photos and names come from automationContent.ts. */
 export default function AutomationEquipment() {
   return (
-    <section id="equipment" aria-labelledby="equipment-heading" className="scroll-mt-24 bg-its-offwhite py-16 md:py-20">
+    <section id="equipment" aria-labelledby="equipment-heading" className="scroll-mt-24 bg-its-offwhite py-12 md:py-16">
       <div className="layout-container">
         <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.9fr)] lg:items-end lg:gap-16">
           <div>

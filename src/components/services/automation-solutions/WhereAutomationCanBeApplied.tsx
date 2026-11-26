@@ -197,7 +197,7 @@ export default function WhereAutomationCanBeApplied() {
   return (
     <section
       id="application-areas"
-      className="bg-white py-16 md:py-24 lg:py-28"
+      className="bg-white py-12 md:py-16 lg:py-28"
     >
       <div className="layout-container">
         <div className="max-w-4xl">

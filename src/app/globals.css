@@ -79,8 +79,14 @@ a {
     @apply max-w-[1240px];
   }
 
+  /* Card-stack rhythm: sections ride as rounded cards on a cool ground. */
+  .page-ground { background: #EAEDF2; padding: 14px; }
+  .section-card { @apply rounded-[26px]; background: #FFFFFF; }
+  .section-card + .section-card { margin-top: 14px; }
+  .section-card-dark { @apply rounded-[26px]; background: #13243F; color: #FFFFFF; }
+
   .section-shell {
-    @apply py-16 md:py-24 lg:py-28;
+    @apply py-12 md:py-16 lg:py-20;
   }
 
   /* Prevent flex/grid children from forcing horizontal overflow on mobile */
@@ -95,8 +101,8 @@ a {
   }
 
   .section-title {
-    font-size: clamp(26px, 5.5vw, 42px);
-    font-weight: 500;
+    font-size: clamp(28px, 5.5vw, 44px);
+    font-weight: 600;
     line-height: 1.08;
     letter-spacing: -0.04em;
     color: #0b0f14;

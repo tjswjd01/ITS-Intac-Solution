@@ -7,7 +7,7 @@ export default function HomeTestimonials() {
   if (testimonials.length === 0) return null;
 
   return (
-    <section aria-labelledby="testimonials-heading" className="bg-white py-16 md:py-20">
+    <section aria-labelledby="testimonials-heading" className="bg-white py-12 md:py-16">
       <div className="layout-container">
         <Eyebrow>Client &amp; Candidate Voices</Eyebrow>
         <SectionTitle className="mt-4">

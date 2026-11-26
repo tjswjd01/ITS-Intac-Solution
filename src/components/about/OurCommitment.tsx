@@ -78,7 +78,7 @@ export default function OurCommitment() {
       ref={sectionRef}
       id="our-commitment"
       aria-labelledby="commitment-heading"
-      className="bg-[#F5F6F8] px-5 py-16 sm:py-20 md:py-24"
+      className="bg-[#F5F6F8] px-5 py-16 sm:py-14 md:py-18"
     >
       <motion.div
         className="mx-auto max-w-[1160px]"

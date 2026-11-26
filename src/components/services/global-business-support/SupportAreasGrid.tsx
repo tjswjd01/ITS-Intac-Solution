@@ -48,7 +48,7 @@ export default function SupportAreasGrid() {
   return (
     <section
       id="support-areas"
-      className="border-t border-[#E2E5EA] bg-[#F5F6F8] py-16 md:py-20 lg:py-24"
+      className="border-t border-[#E2E5EA] bg-[#F5F6F8] py-12 md:py-16 lg:py-24"
     >
       <div className="mx-auto w-full min-w-0 max-w-[1280px] px-5 sm:px-6 lg:px-8">
         <GlobalSectionHeader

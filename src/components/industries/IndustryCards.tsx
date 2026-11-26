@@ -8,7 +8,7 @@ import { industries } from "@/content/industries";
 
 export default function IndustryCards() {
   return (
-    <section aria-labelledby="industry-cards-heading" className="bg-white py-16 md:py-24">
+    <section aria-labelledby="industry-cards-heading" className="bg-white py-12 md:py-16">
       <div className="layout-container">
         <div className="mx-auto max-w-[1280px]">
           <div className="mb-9 flex flex-col justify-between gap-4 md:mb-12 md:flex-row md:items-end">

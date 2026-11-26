@@ -54,7 +54,7 @@ export default function InsightsBoard() {
   return (
     <>
       {/* Topics */}
-      <section aria-labelledby="topics-heading" className="bg-its-offwhite py-16 md:py-24">
+      <section aria-labelledby="topics-heading" className="bg-its-offwhite py-12 md:py-16">
         <div className="layout-container">
           <div className="grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-16">
             <div>
@@ -110,7 +110,7 @@ export default function InsightsBoard() {
       </section>
 
       {/* Articles */}
-      <section ref={gridRef} id="articles" aria-label="Articles" className="scroll-mt-24 bg-white py-16 md:py-24">
+      <section ref={gridRef} id="articles" aria-label="Articles" className="scroll-mt-24 bg-white py-12 md:py-16">
         <div className="layout-container">
           <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
             <h2 className="text-[clamp(1.6rem,2.6vw,2.2rem)] font-semibold leading-[1.15] tracking-[-0.03em] text-its-navy">

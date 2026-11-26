@@ -22,7 +22,7 @@ const icons: Record<ServiceKey, LucideIcon> = {
 /** Mixed-size tiles: one dark statement tile, four small tiles, two wide ones. */
 export default function SupportServices() {
   return (
-    <section aria-labelledby="support-services-heading" className="bg-its-offwhite py-20 md:py-28">
+    <section aria-labelledby="support-services-heading" className="bg-its-offwhite py-14 md:py-20">
       <div className="layout-container">
         <div className="max-w-[620px]">
           <Eyebrow rule>{supportServices.label}</Eyebrow>

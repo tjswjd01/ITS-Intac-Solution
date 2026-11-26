@@ -10,7 +10,7 @@ const icons: Record<(typeof industriesBand.items)[number]["key"], LucideIcon> = 
 
 export default function IndustriesBand() {
   return (
-    <section aria-labelledby="industries-band-heading" className="bg-[#EEF1F5] py-16 md:py-24">
+    <section aria-labelledby="industries-band-heading" className="bg-[#EEF1F5] py-12 md:py-16">
       <div className="layout-container">
         <div className="mx-auto max-w-[1280px]">
           <div className="grid gap-6 lg:grid-cols-[1fr_0.8fr] lg:items-end">

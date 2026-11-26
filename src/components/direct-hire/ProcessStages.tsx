@@ -7,7 +7,7 @@ import { process } from "@/content/directHire";
  */
 export default function ProcessStages() {
   return (
-    <section aria-labelledby="process-heading" className="bg-its-charcoal py-20 md:py-28">
+    <section aria-labelledby="process-heading" className="bg-its-charcoal py-14 md:py-20">
       <div className="layout-container">
         <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.7fr)] lg:items-end lg:gap-16">
           <div>

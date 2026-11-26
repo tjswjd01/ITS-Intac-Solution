@@ -53,7 +53,7 @@ const useCases = [
 
 export default function AutomationIndustryUseCases() {
   return (
-    <section className="bg-white py-20 md:py-28">
+    <section className="bg-white py-14 md:py-20">
       <div className="layout-container">
         <OperationsSectionHeader
           eyebrow="Industry Use Cases"

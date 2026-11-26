@@ -12,7 +12,7 @@ const supportingIcons: Record<(typeof whyIts.supporting)[number]["key"], LucideI
 /** The four R words set as large statement type, not as a grid of boxes. */
 export default function WhyIts() {
   return (
-    <section aria-labelledby="why-heading" className="bg-white py-20 md:py-28">
+    <section aria-labelledby="why-heading" className="bg-white py-14 md:py-20">
       <div className="layout-container">
         <div className="grid gap-10 lg:grid-cols-[minmax(0,0.7fr)_minmax(0,1.3fr)] lg:gap-20">
           <div className="lg:sticky lg:top-32 lg:self-start">

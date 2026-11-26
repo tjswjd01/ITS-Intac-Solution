@@ -138,7 +138,7 @@ export default function CareersCultureValues() {
   return (
     <section
       id="culture-values"
-      className="border-t border-[#E2E5EA]/80 bg-white py-16 md:py-20 lg:py-24"
+      className="border-t border-[#E2E5EA]/80 bg-white py-12 md:py-16 lg:py-24"
     >
       <div className="layout-container">
         <div className="mx-auto max-w-3xl text-center">

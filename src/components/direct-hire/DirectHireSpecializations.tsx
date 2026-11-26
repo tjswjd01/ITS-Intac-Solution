@@ -18,7 +18,7 @@ export default function DirectHireSpecializations() {
     <section
       id="specializations"
       aria-labelledby="specializations-heading"
-      className="scroll-mt-24 bg-its-offwhite py-20 md:py-28"
+      className="scroll-mt-24 bg-its-offwhite py-14 md:py-20"
     >
       <div className="layout-container grid gap-10 lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1.2fr)] lg:gap-20">
         <div className="lg:sticky lg:top-32 lg:self-start">

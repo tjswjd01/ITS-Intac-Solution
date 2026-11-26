@@ -134,7 +134,7 @@ export default function LandingWhyChoose() {
   const active = benefits[activeIndex];
 
   return (
-    <section className="bg-white py-16 md:py-24">
+    <section className="bg-white py-12 md:py-16">
       <div className="layout-container w-full min-w-0">
         <div className="grid w-full min-w-0 gap-10 lg:grid-cols-[0.9fr_1.1fr] lg:items-start">
           <div>

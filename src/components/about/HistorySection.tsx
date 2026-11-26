@@ -37,7 +37,7 @@ export default function HistorySection() {
   return (
     <section
       ref={sectionRef}
-      className="overflow-hidden bg-white py-16 md:py-24"
+      className="overflow-hidden bg-white py-12 md:py-16"
       aria-labelledby="history-heading"
     >
       <div className="layout-container">

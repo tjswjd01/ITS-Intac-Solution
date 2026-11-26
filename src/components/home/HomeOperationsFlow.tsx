@@ -13,7 +13,7 @@ const steps = [
 
 export default function HomeOperationsFlow() {
   return (
-    <section aria-labelledby="operations-flow-heading" className="bg-white py-16 md:py-20">
+    <section aria-labelledby="operations-flow-heading" className="bg-white py-12 md:py-16">
       <div className="layout-container">
         <HomeReveal className="mx-auto max-w-[720px] text-center">
           <NumberedSectionEyebrow number="06" label="How We Work" />

@@ -8,7 +8,7 @@ import { caseTeaser } from "@/content/managedOperations";
  *  page stays about the model rather than one client's line. */
 export default function OperationsCaseTeaser() {
   return (
-    <section aria-labelledby="case-teaser-heading" className="bg-white py-16 md:py-24">
+    <section aria-labelledby="case-teaser-heading" className="bg-white py-12 md:py-16">
       <div className="layout-container">
         <div className="grid gap-10 rounded-[28px] bg-its-navy px-7 py-10 sm:px-10 lg:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] lg:items-center lg:px-14 lg:py-14">
           <div>

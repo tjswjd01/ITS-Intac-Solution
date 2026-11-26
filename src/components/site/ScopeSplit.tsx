@@ -41,7 +41,7 @@ export default function ScopeSplit({
   title,
   copy,
   index,
-  className = "bg-white py-16 md:py-24",
+  className = "bg-white py-12 md:py-16",
 }: {
   modelKey: string;
   eyebrow: string;

@@ -65,7 +65,7 @@ function Outcome({ outcome }: { outcome: HiringOutcome }) {
 /** Decision flowchart: each question leads to a model on "yes", or on to the next question. */
 export default function HiringModelFlow() {
   return (
-    <section aria-labelledby="hiring-model-heading" className="bg-its-warm py-20 md:py-28">
+    <section aria-labelledby="hiring-model-heading" className="bg-its-warm py-14 md:py-20">
       <div className="layout-container">
         <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.7fr)] lg:items-end lg:gap-16">
           <div>

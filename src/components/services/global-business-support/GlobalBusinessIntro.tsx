@@ -187,7 +187,7 @@ export default function GlobalBusinessIntro() {
   return (
     <section
       id="global-business-intro"
-      className="border-t border-black/[0.06] bg-[#F5F6F8] py-16 md:py-20 lg:py-[120px]"
+      className="border-t border-black/[0.06] bg-[#F5F6F8] py-12 md:py-16 lg:py-[120px]"
     >
       <div className="mx-auto w-full min-w-0 max-w-[1280px] px-5 sm:px-6 lg:px-8">
         <div className="grid w-full min-w-0 grid-cols-1 gap-10 lg:grid-cols-[0.95fr_0.8fr_1fr] lg:items-center lg:gap-12">

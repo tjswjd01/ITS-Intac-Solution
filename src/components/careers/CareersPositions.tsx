@@ -48,7 +48,7 @@ export default function CareersPositions() {
     <section
       id="open-positions"
       aria-labelledby="positions-heading"
-      className="scroll-mt-24 bg-its-offwhite py-16 md:py-24"
+      className="scroll-mt-24 bg-its-offwhite py-12 md:py-16"
     >
       <div className="layout-container">
         <div className="grid gap-8 lg:grid-cols-[minmax(0,0.5fr)_minmax(0,1fr)] lg:gap-12">

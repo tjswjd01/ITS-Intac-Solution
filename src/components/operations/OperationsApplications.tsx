@@ -9,7 +9,7 @@ import { applications } from "@/content/managedOperations";
  *  refurbishment as one application among several, not the whole identity. */
 export default function OperationsApplications() {
   return (
-    <section aria-labelledby="applications-heading" className="bg-its-offwhite py-16 md:py-24">
+    <section aria-labelledby="applications-heading" className="bg-its-offwhite py-12 md:py-16">
       <div className="layout-container">
         <div className="max-w-[680px]">
           <Eyebrow rule index={2}>

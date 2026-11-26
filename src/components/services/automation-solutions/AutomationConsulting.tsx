@@ -17,7 +17,7 @@ const icons: Record<(typeof automationConsulting.steps)[number]["key"], LucideIc
  *  reads as a distinct service rather than more capability copy. */
 export default function AutomationConsulting() {
   return (
-    <section aria-labelledby="consulting-heading" className="bg-its-offwhite py-16 md:py-24">
+    <section aria-labelledby="consulting-heading" className="bg-its-offwhite py-12 md:py-16">
       <div className="layout-container">
         <div className="rounded-[28px] bg-its-navy px-7 py-10 sm:px-10 lg:px-14 lg:py-14">
           <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.85fr)] lg:items-end lg:gap-16">

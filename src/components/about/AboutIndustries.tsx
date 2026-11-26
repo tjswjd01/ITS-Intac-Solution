@@ -15,7 +15,7 @@ const icons: Record<(typeof aboutIndustries.items)[number]["key"], LucideIcon> =
 /** Markets ITS supports. Kept separate from the five solutions on purpose. */
 export default function AboutIndustries() {
   return (
-    <section aria-labelledby="about-industries-heading" className="bg-its-cool py-16 md:py-20">
+    <section aria-labelledby="about-industries-heading" className="bg-its-cool py-12 md:py-16">
       <div className="layout-container">
         <div className="mx-auto max-w-[640px] text-center">
           <Eyebrow index={4} className="justify-center">

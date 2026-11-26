@@ -151,7 +151,7 @@ export default function ProfessionalManagementInfrastructure() {
   return (
     <section
       id="management-infrastructure"
-      className="relative overflow-hidden border-t border-black/[0.06] bg-white py-16 md:py-24 lg:py-28"
+      className="relative overflow-hidden border-t border-black/[0.06] bg-white py-12 md:py-16 lg:py-28"
     >
       <div className="pointer-events-none absolute inset-0" aria-hidden>
         <GridPattern

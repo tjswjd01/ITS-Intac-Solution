@@ -207,7 +207,7 @@ export default function CareersBoard({ jobs, stats, updatedLabel, paycorCareersU
       <CareersStats stats={stats} available={available} />
 
       {/* Categories */}
-      <section aria-labelledby="categories-heading" className="bg-white py-16 md:py-24">
+      <section aria-labelledby="categories-heading" className="bg-white py-12 md:py-16">
         <div className="layout-container">
           <div className="text-center">
             <h2
@@ -278,7 +278,7 @@ export default function CareersBoard({ jobs, stats, updatedLabel, paycorCareersU
         ref={resultsRef}
         id="open-positions"
         aria-labelledby="positions-heading"
-        className="scroll-mt-24 bg-its-offwhite py-16 md:py-24"
+        className="scroll-mt-24 bg-its-offwhite py-12 md:py-16"
       >
         <div className="layout-container">
           <div className="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
