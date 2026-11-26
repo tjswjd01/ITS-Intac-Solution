@@ -80,10 +80,10 @@ a {
   }
 
   /* Card-stack rhythm: sections ride as rounded cards on a cool ground. */
-  .page-ground { background: #EAEDF2; padding: 14px; }
-  .section-card { @apply rounded-[26px]; background: #FFFFFF; }
-  .section-card + .section-card { margin-top: 14px; }
-  .section-card-dark { @apply rounded-[26px]; background: #13243F; color: #FFFFFF; }
+  .page-ground { background: #D7DFEA; padding: 16px; }
+  .section-card { @apply rounded-[28px]; background: #FFFFFF; }
+  .section-card + .section-card { margin-top: 16px; }
+  .section-card-dark { @apply rounded-[28px]; background: #13243F; color: #FFFFFF; }
 
   .section-shell {
     @apply py-12 md:py-16 lg:py-20;
@@ -101,7 +101,7 @@ a {
   }
 
   .section-title {
-    font-size: clamp(28px, 5.5vw, 44px);
+    font-size: clamp(30px, 5.8vw, 52px);
     font-weight: 600;
     line-height: 1.08;
     letter-spacing: -0.04em;

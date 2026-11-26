@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
 import Header from "../components/Header";
+import { StatementBand } from "@/components/site/primitives";
 import HomeHero from "../components/home/HomeHero";
 import HomeProofStrip from "../components/home/HomeProofStrip";
 import HomeServiceGallery from "../components/home/HomeServiceGallery";
@@ -41,22 +42,25 @@ export default function Home() {
           carry slide, stack and marquee effects stay full bleed between
           them, so the page alternates card group and full-width band. */}
       <div className="page-ground">
-        <div className="overflow-hidden rounded-[26px]">
+        <div className="overflow-hidden rounded-[28px]">
           <HomeWhoWeAre />
         </div>
-        <div className="mt-[14px] overflow-hidden rounded-[26px]">
+        <div className="mt-[16px] overflow-hidden rounded-[28px]">
           <HomeWhyIts />
         </div>
+        <StatementBand className="mt-[16px] rounded-[28px] px-7 py-9 md:py-11" highlight="however much you hand over.">
+          One partner,
+        </StatementBand>
       </div>
 
       <HomeServiceGallery />
       <HomeCaseStudies />
 
       <div className="page-ground">
-        <div className="overflow-hidden rounded-[26px]">
+        <div className="overflow-hidden rounded-[28px]">
           <HomeOurGoal />
         </div>
-        <div className="mt-[14px] overflow-hidden rounded-[26px]">
+        <div className="mt-[16px] overflow-hidden rounded-[28px]">
           <HomeItsDifference />
         </div>
       </div>
@@ -64,7 +68,7 @@ export default function Home() {
       <HomeCompaniesSupport />
 
       <div className="page-ground">
-        <div className="overflow-hidden rounded-[26px]">
+        <div className="overflow-hidden rounded-[28px]">
           <HowToGetStarted />
         </div>
       </div>

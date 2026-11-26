@@ -75,7 +75,7 @@ export function StatementBand({
   className,
 }: {
   children: ReactNode;
-  /** The phrase to set in coral; rendered after `children`. */
+  /** The phrase to set in the accent; rendered after `children`. */
   highlight?: ReactNode;
   className?: string;
 }) {
