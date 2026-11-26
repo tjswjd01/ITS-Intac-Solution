@@ -275,7 +275,7 @@ export const caseStudies = {
       description: "ITS supports day-to-day workforce coordination, floor execution, and operational visibility for refurbishment environments with production-sensitive workflows.",
       image: "/images/its-hhp.png",
       alt: "Technicians at repair stations on an ITS-run operations floor",
-      metrics: ["730K cumulative repairs", "0.0003% incoming defect rate", "99.997% good-unit rate", "34 months meeting quality KPI"],
+      metrics: ["730K cumulative repairs", "0.0003% incoming defect rate", "99.997% good-unit rate", "36+ months meeting quality KPI"],
       note: "Figures from the Samsung refurbishment operation proposal.",
     },
     {
