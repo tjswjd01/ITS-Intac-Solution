@@ -72,11 +72,11 @@ a {
 
   /* ≤1439px: 1380px shell; ≥1440px desktop: 1520px (~10% wider shell, ~18% vs 1280px) */
   .layout-container {
-    @apply mx-auto w-full min-w-0 max-w-[1380px] px-5 sm:px-6 lg:px-8 xl:px-10 min-[1440px]:max-w-[1520px];
+    @apply mx-auto w-full min-w-0 max-w-[1280px] px-5 sm:px-6 lg:px-8 xl:px-10 min-[1440px]:max-w-[1340px];
   }
 
   .home-page .layout-container {
-    @apply max-w-[1240px];
+    @apply max-w-[1120px];
   }
 
   /* Card-stack rhythm: sections ride as rounded cards on a cool ground. */
