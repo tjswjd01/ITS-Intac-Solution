@@ -54,6 +54,27 @@ export default function Footer() {
 
   return (
     <footer className="relative overflow-hidden bg-[#1A2838] text-white">
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-0"
+        style={{
+          backgroundImage:
+            "linear-gradient(90deg, rgba(120,150,195,0.085) 1px, transparent 1px), linear-gradient(180deg, rgba(120,150,195,0.055) 1px, transparent 1px)",
+          backgroundSize: "72px 72px",
+          WebkitMaskImage:
+            "linear-gradient(170deg, #000 0%, rgba(0,0,0,0.35) 58%, transparent 92%)",
+          maskImage:
+            "linear-gradient(170deg, #000 0%, rgba(0,0,0,0.35) 58%, transparent 92%)",
+        }}
+      />
+      <div
+        aria-hidden
+        className="pointer-events-none absolute inset-0"
+        style={{
+          background:
+            "radial-gradient(130% 80% at 12% 0%, rgba(43,95,180,0.16), transparent 58%)",
+        }}
+      />
 
       <div className="layout-container py-12 sm:py-14 md:py-16">
         <div className="flex flex-col items-start gap-7 border-b border-white/[0.12] pb-10 md:flex-row md:items-center md:justify-between md:gap-14 md:pb-12">
@@ -125,7 +146,8 @@ export default function Footer() {
             style={{
               fontSize: "clamp(38px, 11.6vw, 184px)",
               backgroundImage:
-                "linear-gradient(to bottom, rgba(233,239,246,0.62) 0%, rgba(203,214,228,0.40) 30%, rgba(165,180,199,0.20) 58%, rgba(140,156,177,0.07) 80%, rgba(140,156,177,0) 96%)",
+                "linear-gradient(104deg, transparent 14%, rgba(244,249,255,0.30) 34%, rgba(255,255,255,0.40) 44%, rgba(214,228,245,0.16) 55%, transparent 72%), " +
+                "linear-gradient(to bottom, rgba(226,234,244,0.42) 0%, rgba(190,203,220,0.26) 32%, rgba(158,174,196,0.13) 60%, rgba(140,156,177,0.04) 82%, rgba(140,156,177,0) 96%)",
               WebkitBackgroundClip: "text",
               backgroundClip: "text",
             }}
