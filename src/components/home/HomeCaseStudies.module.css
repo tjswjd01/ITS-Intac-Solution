@@ -56,16 +56,13 @@
 .image {
   object-fit: cover;
   object-position: center 48%;
-  /* A light blur so the photograph reads as a backdrop and the glass panel
-     sits clearly in front of it. Scaled up slightly, because blur softens
-     the edges and would otherwise show a pale rim inside the card. */
-  filter: blur(3px);
-  transform: scale(1.03);
 }
 
 .scrim {
   z-index: 1;
-  background: linear-gradient(0deg, rgb(12 23 40 / 52%) 0%, rgb(12 23 40 / 18%) 34%, transparent 62%), linear-gradient(90deg, rgb(12 23 40 / 26%) 0%, transparent 46%);
+  background: linear-gradient(0deg, rgb(12 23 40 / 52%) 0%, rgb(12 23 40 / 18%) 34%, transparent 62%), linear-gradient(90deg, rgb(12 23 40 / 26%) 0%, transparent 46%),
+    /* A flat pale veil over the photograph: softens it without blurring. */
+    linear-gradient(0deg, rgb(226 232 240 / 20%), rgb(226 232 240 / 20%));
 }
 
 .tags {
