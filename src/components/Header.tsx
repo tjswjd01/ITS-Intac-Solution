@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Briefcase, ChevronDown, Menu, Newspaper, X } from "lucide-react";
+import { Briefcase, ChevronDown, Factory, Menu, Newspaper, X } from "lucide-react";
 import { useEffect, useState } from "react";
 
 import NavDropdown, { type NavDropdownItem } from "./NavDropdown";
@@ -39,6 +39,15 @@ const resourceItems: NavDropdownItem[] = [
     subtext: "HR, job market, operations and career perspectives.",
     href: "/insights",
     icon: Newspaper,
+  },
+];
+
+const industryItems: NavDropdownItem[] = [
+  {
+    label: "Industry Overview",
+    subtext: "The sectors ITS operates in, and the work we support in each.",
+    href: "/industries",
+    icon: Factory,
   },
   {
     label: "Case Studies",
@@ -120,9 +129,7 @@ export default function Header({
               About Us
             </Link>
             <NavDropdown label="Solutions" href="/services" items={solutionItems} variant={variant} />
-            <Link href="/industries" className={navLinkClassName}>
-              Industries
-            </Link>
+            <NavDropdown label="Industries" href="/industries" items={industryItems} variant={variant} />
             <NavDropdown label="Resources" items={resourceItems} variant={variant} align="right" />
             <Link href="/contact" className={navLinkClassName}>
               Contact Us
