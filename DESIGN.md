@@ -9,113 +9,185 @@ Shared building blocks are in `src/components/site/primitives.tsx`.
 
 ## Color
 
+The palette is **Steel Navy**, approved Nov 25 2026. It replaced a navy-and-
+coral scheme: coral, periwinkle and the green-grey mint are gone, and the
+accent is a steel blue. Section backgrounds are cool greys, never warm.
+
 | Token | Value | Role |
 |---|---|---|
-| `its-navy` | `#14243D` | Headings, primary buttons, the single dark block on a page |
-| `its-slate-ink` | `#566173` | Body copy (5.8:1 on off-white) |
-| `its-slate` | `#758194` | Dividers, placeholder text, large supporting type only |
-| `its-offwhite` | `#F7F6F3` | Page background, quiet cards |
+| `its-navy` | `#13243F` | Headings, primary buttons, the dark block on a page |
+| `its-slate-ink` | `#566173` | Body copy (5.3:1 on `its-cool`) |
+| `its-slate` | `#8A94A3` | Dividers, icons, large supporting type only (3.1:1) |
+| `its-offwhite` | `#F5F6F8` | Quiet surface on inner pages |
+| `its-cool` | `#EAEDF2` | Section bands and proof cards |
 | white | `#FFFFFF` | Alternating sections, cards |
-| soft gray | `#E8EBED` / `#F1F3F3` | Light banners and strips |
-| `its-line` | `#E3E5E8` | Card and section borders |
+| `its-line` | `#E2E5EA` | Card and section borders |
 | `its-dusty` | `#A5B5C5` | Icon strokes, illustration lines |
 | `its-dusty-soft` | `#EDF1F5` | Icon tiles, chips |
-| `its-mint-ink` | `#4F6F69` | Eyebrow and category text (5.1:1) |
-| `its-mint` | `#8FAAA5` | Decorative rules and dots only, never text |
-| `its-coral` | `#D97868` | Tiny accents only, under 3% of a page |
+| `its-accent` | `#2B5FB4` | The one highlight per section; white text on it is 6.2:1 |
+| `its-accent-ink` | `#2B5FB4` | Accent text and numbered eyebrows (6.2:1 on white) |
+| `its-accent-soft` | `#E8EFFA` | Highlighted card background |
+| `its-mint` | `#8FA3BE` | Decorative rules and dots only, never text |
+| `its-mint-ink` | `#3D5578` | Secondary eyebrow text (7.0:1 on off-white) |
+| `its-charcoal` | `#1C2430` | One dark section mid-page, dark tiles |
+| `its-warm` | `#E5E8ED` | Mid-tone grey bands and tiles |
+| `its-soft-slate` | `#A3AEBE` | Lines, icons and secondary text on dark |
+
+The accent carries both roles, so `its-accent` and `its-accent-ink` hold the
+same value. They are kept apart because fills and text may diverge later.
 
 Rules:
-- Primary buttons are navy. Coral is never a button or a large surface.
-- No electric blue, no loud gradients, no bright mint.
-- At most one navy block per page besides a closing banner.
-  Direct Hire is the approved exception, described below.
-- Text must reach 4.5:1 contrast. Use the `-ink` shades for text.
+- Primary buttons are navy. The accent is a highlight, not a surface.
+- One accent moment per section: a numbered eyebrow, one emphasised card, or
+  a key phrase. Keep it under about 3% of the page.
+- No bright blue, no coral, no beige, no loud gradients.
+- Text reaches 4.5:1. `its-slate` is below that: dividers, icons and large
+  supporting type only, never small body copy.
+- No two adjacent `<main > section>` elements share a background. Check with
+  `[...document.querySelectorAll('main > section')].map(x => getComputedStyle(x).backgroundColor)`.
+- Status colours are not brand colours and stay as they are: green for
+  success, amber for warning, red for error.
 
-### Direct Hire: editorial contrast
+### Icon tile accents
 
-The owner asked for more contrast on Direct Hire (Nov 2026). That page alone
-balances dark, mid and light surfaces, and no two neighboring sections share a
-background.
+`src/components/site/accents.ts` holds four tints for small icon tiles,
+chips and category marks. All four foregrounds pass 4.5:1 on their own
+background. Tiles only, never buttons or large surfaces.
 
-| Token | Value | Role |
+| Role | Background | Foreground | Used for |
+|---|---|---|---|
+| `dusty` | `#E9EFF5` | `#4F6883` | Technology, engineering, equipment |
+| `teal` | `#E3E9EE` | `#3F5E70` | Quality, verification, process |
+| `slate` | `#E9ECF5` | `#4E5F88` | Operations, management, logistics |
+| `accent` | `#E8EFFA` | `#2555A6` | People, talent, the one highlight |
+
+`accentAt(index)` cycles them for a list.
+
+### Footer
+
+The footer is the one full-width dark surface on every page.
+
+| Element | Value | Contrast |
 |---|---|---|
-| `its-charcoal` | `#252D35` | The one dark section mid-page, dark statement tiles |
-| `its-warm` | `#E7EAED` | Mid-gray bands and tiles |
-| `its-soft-slate` | `#AAB4BF` | Lines, icons and labels on dark surfaces |
+| Surface | `#1A2838` | — |
+| Headline and statement | `#FFFFFF` | 14.9:1 |
+| Links | `#C6CFDB` | 9.6:1 |
+| Column labels, copyright | `#9AA7B8` | 5.6:1 |
+| Paragraph | `#A3AEBE` | 6.7:1 |
+| Dividers | `rgba(255,255,255,0.12)` | — |
 
-- Order: navy hero, off-white, mid-gray, white, off-white, charcoal, white,
-  mid-gray. Full-width dark appears twice only: the hero and one charcoal
-  section. Other navy is contained: one column, one card, the closing card.
-- The hero visual is `PartnershipGraphic`, a code-drawn ring pattern set into
-  the background. Replace it only with an approved ITS photo.
-- Layouts vary by section: ruled index, flowchart, matrix, mixed-size tiles,
-  phase columns, statement list. Avoid rows of identical cards.
-- Coral stays tiny: one point in the hero, one status dot, and the initial of
-  each Why ITS word (`#C8614F`, large type only).
-- Shadows are allowed on raised panels here, up to
-  `0 26px 60px rgba(20,36,61,0.24)` for navy and `0.08` for white.
-- Use these tokens on other pages only with the owner's approval.
+The oversized `INTAC SOLUTION` wordmark is silver, not grey: a vertical
+gradient clipped to the glyphs, from `rgba(233,239,246,0.62)` at the top to
+transparent before the baseline. No blur. It scales with the viewport and
+must never overflow horizontally.
 
 ## Typography
 
 - Family: Pretendard (variable, self-hosted in `src/app/fonts`). The Latin
   subset is preloaded; Korean glyphs load only when a page uses them.
-- Headings: weight 600, tracking -0.03em to -0.035em, navy.
+- Headings: weight 600, tracking -0.03em to -0.04em, navy.
 - Body: 16 to 17px, line height 1.65 to 1.75, `its-slate-ink`.
+- Two-tone headlines are the house device: the key phrase in `its-accent`,
+  the rest in navy. One per section.
 
 | Use | Size | Line height |
 |---|---|---|
 | Page H1 | clamp(2.2rem, 4.6vw, 3.6rem) | 1.06 |
-| Section H2 | clamp(1.75rem, 3vw, 2.5rem) | 1.12 |
+| Section title (`.section-title`) | clamp(30px, 5.8vw, 52px) | 1.08 |
 | Compact H2 | clamp(1.5rem, 2.4vw, 2rem) | 1.15 |
 | Card title | 17 to 19px | 1.25 |
 | Body | 16 to 17px | 1.7 |
 | Small body | 14.5px | 1.6 |
-| Eyebrow | 12px, uppercase, tracking 0.16em | |
+| Eyebrow | 11 to 12px, uppercase, tracking 0.16em to 0.18em | |
 
 ## Spacing and layout
 
-- Container: `.layout-container` (1380px, 1520px from 1440px wide).
-- Section padding: `py-16 md:py-24`; compact strips `py-12 md:py-14`.
+- Container: `.layout-container`, 1280px, 1340px from 1440px wide. Home is
+  narrower at 1120px (`.home-page .layout-container`).
+- Section padding: `py-12 md:py-16`; `.section-shell` is
+  `py-12 md:py-16 lg:py-20`. Compact strips `py-11 md:py-14`.
 - Page heroes start at `pt-28 md:pt-36` to clear the floating header.
 - Card gaps 12 to 20px; text columns stay under about 620px wide.
-- Alternate off-white and white sections instead of adding dividers.
+- Alternate cool and white sections instead of adding dividers.
+- Do not wrap a section in `overflow-hidden`: it disables `position: sticky`
+  for everything inside, which is how the sticky photo on The ITS Difference
+  was broken once already.
 
 ## Shape and depth
 
 - Radius: cards 16 to 24px, large panels 24 to 32px, buttons and chips full.
 - Borders do the work: 1px `its-line`. Shadows are rare and soft
-  (`0 14px 34px rgba(20,36,61,0.07)`), used on floating illustration cards.
+  (`0 14px 34px rgba(19,36,63,0.07)`), used on floating illustration cards.
 
 ## Components
 
 - Buttons: `navyButtonClassName` (primary), `outlineButtonClassName`
   (secondary), `lightButtonClassName` (on navy). Min height 48px. All have a
   visible focus outline.
-- Text link: `ArrowLink`, navy with a mint underline.
-- `Eyebrow`: mint-ink label, optional trailing rule.
-- `SectionTitle`, `PageHero`, `CtaBanner`.
+- Text link: `ArrowLink`.
+- `Eyebrow`: accent label, optional index number and trailing rule.
+- `StatementBand`: navy band, one sentence, key phrase in `#9CBDF0`.
+- `IconTile`, `SectionTitle`, `PageHero`, `CtaBanner`.
+- `ScopeTable` and `ScopeSplit` both read `src/content/scope.ts`, so the
+  engagement models can never drift between pages.
 - Header: floating white pill; `NavDropdown` for Solutions and Resources.
 - Cards: white or off-white, 1px border, no heavy shadow, icon in a small
-  dusty tile (icon 18 to 24px, stroke 1.4 to 1.6).
-- Motion: `Reveal` fade-up once on first view; slow float on illustration
-  cards. Everything stops under `prefers-reduced-motion`.
+  tinted tile (icon 18 to 24px, stroke 1.4 to 1.6).
+- Motion: `Reveal` fade-up once on first view. Everything stops under
+  `prefers-reduced-motion`.
+
+### Sections with their own motion
+
+These carry slide, stack, marquee or sticky behaviour the owner approved.
+Change their colour and copy, but leave their structure and motion alone:
+Home case studies (stacking), Home service gallery, the two logo marquees,
+`HoverServicesSlider`, `ServicesMosaic`, `FieldOperationsGallery`,
+`CapabilityMarquee`, `AboutCoreStrengths` and `HomeItsDifference` (both
+sticky photo columns).
+
+The ITS Difference is a sticky photo on the left and five cards in ordinary
+vertical flow on the right. It is not a stacking section, and the owner's
+content plan says it must not become one.
 
 ## Imagery and icons
 
-- Icons: lucide-react only, dusty blue-gray strokes. No emoji.
+- Icons: lucide-react only, blue-grey strokes. No emoji.
 - Photos: real ITS media only. No stock or AI images shown as ITS people,
   equipment or sites.
-- Direct Hire, Careers and Insights use original shape-based illustrations,
-  not photos of people and not refurbishment imagery.
-- Refurbishment photos belong to Managed Operations and Automation pages.
+- Direct Placement, Careers and Insights use original shape-based
+  illustrations, not photos of people and not refurbishment imagery.
+- Refurbishment photos belong to Managed Operations, Automation and the
+  mobile refurbishment case study.
+- Section photographs are supporting, not the whole section: a hero image
+  tops out around 400px tall, a card's image band around 140px.
 
 ## Content rules
 
+- Service labels, in order: Managed Operations; Staffing & Workforce
+  Management; Direct Placement; U.S. Market Entry; Automation Solutions.
+  "Direct Hire" appears only as a descriptive search term in body copy, and
+  as a Paycor department value in `src/lib/paycor/config.ts`.
 - No unverified numbers, client names, quotes, jobs, articles or dates.
   Placeholders are labelled "Sample" and kept out of search indexing.
 - Service scope: staffing covers warehouse and logistics labor; automation
   means refurbishment-process equipment and AMR robots in the ITS facility,
   never general warehouse automation. NEMO is internal, not a product.
+- Industries lists only sectors ITS actually works in. Five today:
+  electronics and IT, logistics and supply chain, manufacturing and
+  refurbishment, automation and engineering, semiconductor and advanced
+  manufacturing.
 - Page copy sits in content files (`homeContent.ts`, `src/content/*`) so the
   owner can edit wording without touching layout.
+
+## Awaiting owner approval
+
+Not to be published until the owner confirms the figures:
+
+- Home "Who We Are": 10+ years, 500+ employees, 5 solutions, 5 industries.
+  The page still shows a visible placeholder notice.
+- Home case card: 730K cumulative repairs, 0.0003% incoming defect rate,
+  99.997% good-unit rate. Sourced to the Samsung proposal. The 36+ months
+  quality-KPI run is approved.
+- Staffing logo cloud: CLIENT ONE / TWO / THREE placeholders still sit
+  beside the Samsung and Verizon marks.
+- Industries dark band: qualitative lines stand in for figures.
