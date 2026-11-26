@@ -30,7 +30,7 @@ function FooterColumn({
 }) {
   return (
     <div className={className}>
-      <h3 className="text-[13px] font-semibold uppercase tracking-[0.18em] text-its-accent-ink">
+      <h3 className="text-[12px] font-semibold uppercase tracking-[0.18em] text-[#9AA7B8]">
         {title}
       </h3>
       <ul className="mt-5 space-y-3.5">
@@ -38,7 +38,7 @@ function FooterColumn({
           <li key={link.label}>
             <Link
               href={link.href}
-              className="text-[15px] leading-snug text-[#566173] transition-colors duration-200 hover:text-[#13243F]"
+              className="text-[15px] leading-snug text-[#C6CFDB] transition-colors duration-200 hover:text-white"
             >
               {link.label}
             </Link>
@@ -53,17 +53,25 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="relative bg-[#FFFFFF] text-[#13243F]">
-      <div
-        className="pointer-events-none absolute inset-x-0 top-0 h-px overflow-hidden"
-        aria-hidden
-      >
-        <div className="absolute inset-0 bg-[#E2E5EA]" />
-        <div className="absolute inset-y-0 w-1/2 animate-footer-shine bg-[linear-gradient(90deg,transparent_0%,rgba(10,58,134,0.14)_35%,rgba(17,17,17,0.55)_50%,rgba(10,58,134,0.14)_65%,transparent_100%)] shadow-[0_0_20px_rgba(10,58,134,0.22),0_0_8px_rgba(17,17,17,0.12)]" />
-      </div>
+    <footer className="relative overflow-hidden bg-[#1A2838] text-white">
 
-      <div className="layout-container py-12 sm:py-14 md:py-16 lg:py-20">
-        <div className="flex flex-col gap-10 sm:grid sm:grid-cols-2 sm:gap-12 lg:grid lg:grid-cols-[minmax(0,1.35fr)_repeat(3,minmax(0,1fr))] lg:gap-0">
+      <div className="layout-container py-12 sm:py-14 md:py-16">
+        <div className="flex flex-col items-start gap-7 border-b border-white/[0.12] pb-10 md:flex-row md:items-center md:justify-between md:gap-14 md:pb-12">
+          <p className="max-w-[680px] text-[clamp(1.35rem,2.4vw,1.7rem)] font-semibold leading-[1.3] tracking-[-0.025em] text-white">
+            Workforce, operations and the engineering behind them — carried by one partner.
+          </p>
+          <Link
+            href="/contact"
+            className="inline-flex min-h-[52px] shrink-0 items-center gap-2.5 rounded-full bg-white px-7 text-[15px] font-semibold text-[#1A2838] transition-colors duration-200 hover:bg-[#E8EDF1] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+          >
+            Get in Touch
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true">
+              <path d="M7 17 17 7M9 7h8v8" />
+            </svg>
+          </Link>
+        </div>
+
+        <div className="mt-12 flex flex-col gap-10 sm:grid sm:grid-cols-2 sm:gap-12 lg:grid lg:grid-cols-[minmax(0,1.35fr)_repeat(3,minmax(0,1fr))] lg:gap-0">
           <div className="max-w-md lg:pr-12">
             <Link href="/" className="inline-block">
               <Image
@@ -71,64 +79,59 @@ export default function Footer() {
                 alt="ITS Intac Solution"
                 width={140}
                 height={36}
-                className="h-9 w-auto"
+                className="h-9 w-auto brightness-0 invert"
               />
             </Link>
-            <p className="mt-6 text-[15px] leading-[1.75] text-[#566173] md:text-base md:leading-8">
+            <p className="mt-6 text-[15px] leading-[1.75] text-[#A3AEBE] md:text-base md:leading-8">
               ITS is an integrated workforce and operations partner, providing
-              Managed Operations, Staffing &amp; Workforce Solutions, Direct
-              Hire, U.S. Market Entry, and Automation &amp; Robotics.
+              Managed Operations, Staffing &amp; Workforce Management, Direct
+              Placement, U.S. Market Entry, and Automation Solutions.
             </p>
           </div>
 
           <FooterColumn
             title="Company"
             links={companyLinks}
-            className="border-t border-[#E2E5EA] pt-10 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0"
+            className="border-t border-white/[0.12] pt-10 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0"
           />
 
           <FooterColumn
             title="Solutions"
             links={serviceLinks}
-            className="border-t border-[#E2E5EA] pt-10 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0"
+            className="border-t border-white/[0.12] pt-10 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0"
           />
 
           <FooterColumn
             title="Contact"
             links={contactLinks}
-            className="border-t border-[#E2E5EA] pt-10 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0"
+            className="border-t border-white/[0.12] pt-10 lg:border-l lg:border-t-0 lg:pl-10 lg:pt-0"
           />
         </div>
 
-        <div className="mt-12 border-t border-[#E2E5EA] pt-8 md:mt-14 md:pt-9">
-          <p className="text-sm text-[#566173]">
+        <div className="mt-12 border-t border-white/[0.10] pt-7 md:mt-14 md:pt-8">
+          <p className="text-sm text-[#9AA7B8]">
             © {year} ITS Intac Solution. All rights reserved.
           </p>
         </div>
 
+        {/* Silver, very light, and clipped to the glyphs: a vertical fade that
+            starts visible and is gone before the baseline. No blur. */}
         <div
           aria-hidden="true"
-          className="home-footer-wordmark relative mt-12 mb-[-3rem] hidden h-[125px] overflow-hidden sm:mb-[-3.5rem] md:mb-[-4rem] md:h-[170px] lg:mb-[-5rem]"
+          className="home-footer-wordmark pointer-events-none relative mt-10 h-[78px] select-none overflow-hidden sm:h-[104px] md:mt-12 md:h-[150px]"
         >
-          <div className="pointer-events-none absolute inset-x-0 bottom-[-10px] flex select-none justify-center md:bottom-[-42px]">
-            <span
-              className="block whitespace-nowrap bg-clip-text font-semibold leading-[0.85] tracking-[-0.055em] text-transparent"
-              style={{
-                fontSize: "clamp(40px, 13vw, 210px)",
-                backgroundImage:
-                  "linear-gradient(to bottom, rgba(102,121,145,0.20) 0%, rgba(102,121,145,0.14) 35%, rgba(102,121,145,0.07) 68%, rgba(102,121,145,0.02) 88%, rgba(102,121,145,0) 100%)",
-                WebkitBackgroundClip: "text",
-                backgroundClip: "text",
-                filter: "blur(1.5px)",
-                WebkitMaskImage:
-                  "linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0.88) 35%, rgba(0,0,0,0.55) 70%, rgba(0,0,0,0.18) 90%, transparent 100%)",
-                maskImage:
-                  "linear-gradient(to bottom, rgba(0,0,0,1) 0%, rgba(0,0,0,0.88) 35%, rgba(0,0,0,0.55) 70%, rgba(0,0,0,0.18) 90%, transparent 100%)",
-              }}
-            >
-              INTAC SOLUTION
-            </span>
-          </div>
+          <span
+            className="absolute inset-x-0 bottom-[-0.14em] block whitespace-nowrap bg-clip-text text-center font-bold leading-[0.9] tracking-[-0.045em] text-transparent"
+            style={{
+              fontSize: "clamp(38px, 11.6vw, 184px)",
+              backgroundImage:
+                "linear-gradient(to bottom, rgba(233,239,246,0.62) 0%, rgba(203,214,228,0.40) 30%, rgba(165,180,199,0.20) 58%, rgba(140,156,177,0.07) 80%, rgba(140,156,177,0) 96%)",
+              WebkitBackgroundClip: "text",
+              backgroundClip: "text",
+            }}
+          >
+            INTAC SOLUTION
+          </span>
         </div>
       </div>
     </footer>
