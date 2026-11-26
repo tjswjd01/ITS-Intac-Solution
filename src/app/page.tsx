@@ -35,31 +35,16 @@ export default function Home() {
       <HomeHero />
       <HomeProofStrip />
 
-      {/* Sections ride as rounded cards on a cool ground. The sections that
-          carry slide, stack and marquee effects stay full bleed between
-          them, so the page alternates card group and full-width band. */}
-      <div className="page-ground">
-        <div className="overflow-hidden rounded-[28px]">
-          <HomeWhoWeAre />
-        </div>
-      </div>
+      <HomeWhoWeAre />
 
       <HomeServiceGallery />
       <HomeCaseStudies />
 
-      <div className="page-ground">
-        <div className="overflow-hidden rounded-[28px]">
-          <HomeItsDifference />
-        </div>
-      </div>
+      <HomeItsDifference />
 
       <HomeCompaniesSupport />
 
-      <div className="page-ground">
-        <div className="overflow-hidden rounded-[28px]">
-          <HowToGetStarted />
-        </div>
-      </div>
+      <HowToGetStarted />
     </main>
   );
 }

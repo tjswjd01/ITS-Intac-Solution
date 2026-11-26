@@ -166,7 +166,7 @@ const categories: ServiceCategory[] = [
   },
   {
     number: "02",
-    title: "Workforce Solutions",
+    title: "Staffing & Workforce Management",
     services: [
       {
         id: "warehouse-workforce",

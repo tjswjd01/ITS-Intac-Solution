@@ -57,7 +57,7 @@ export default function HowToGetStarted() {
       ref={sectionRef}
       id="how-to-get-started"
       aria-labelledby="how-to-get-started-title"
-      className="bg-white px-5 py-12 sm:py-12 md:py-14"
+      className="bg-white px-5 py-14 sm:py-14 md:py-16"
     >
       <div className="mx-auto max-w-[1160px]">
         <div

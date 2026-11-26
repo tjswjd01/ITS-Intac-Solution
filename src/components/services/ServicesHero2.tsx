@@ -152,7 +152,7 @@ export default function ServicesHero2() {
                 Workforce, operations and automation solutions.
               </h1>
               <p className="section-copy mx-auto mt-6 max-w-lg lg:mx-0">
-                ITS provides Managed Operations, Staffing &amp; Workforce Solutions, Direct Placement, U.S. Market Entry, and Automation &amp; Robotics.
+                ITS provides Managed Operations, Staffing &amp; Workforce Management, Direct Placement, U.S. Market Entry, and Automation Solutions.
               </p>
               <div className="mt-8">
                 <Link href="/contact" className="btn-primary w-full sm:w-auto">Get In Touch</Link>

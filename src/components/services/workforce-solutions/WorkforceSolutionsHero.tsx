@@ -46,7 +46,7 @@ export default function WorkforceSolutionsHero() {
         <div className="mx-auto flex w-full min-w-0 max-w-5xl flex-col items-center justify-center text-center lg:max-w-6xl">
           <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-its-accent-ink">
             <span className="h-2 w-2 rounded-full bg-its-accent" aria-hidden />
-            Staffing &amp; Workforce Solutions
+            Staffing &amp; Workforce Management
           </p>
 
           <h1 className="mt-6 w-full">

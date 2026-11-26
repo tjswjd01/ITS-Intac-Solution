@@ -287,8 +287,8 @@ export default function ServicesOverviewCards() {
           </h2>
 
           <p className="section-copy mx-auto mt-6 max-w-2xl">
-            Managed Operations, Staffing &amp; Workforce Solutions, Direct
-            Hire, U.S. Market Entry, and Automation &amp; Robotics, delivered
+            Managed Operations, Staffing &amp; Workforce Management, Direct
+            Placement, U.S. Market Entry, and Automation Solutions, delivered
             by one partner.
           </p>
         </div>

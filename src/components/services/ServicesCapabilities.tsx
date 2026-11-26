@@ -11,7 +11,7 @@ const capabilities: {
     icon: Cog,
   },
   {
-    title: "Workforce Solutions",
+    title: "Staffing & Workforce Management",
     description: "Flexible workforce support for logistics, warehouse, and production.",
     icon: UsersRound,
   },

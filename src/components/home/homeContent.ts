@@ -147,7 +147,7 @@ export const serviceGallery = {
       alt: "Operations floor with technicians working at repair stations",
     },
     {
-      title: "Workforce Solutions",
+      title: "Staffing & Workforce Management",
       href: "/services/workforce-solutions",
       image: "/images/who-warehouse.jpeg",
       alt: "Warehouse environment supported by workforce services",
@@ -297,7 +297,7 @@ export const caseStudies = {
       metrics: ["Critical-role sourcing", "Bilingual talent pipeline", "Interview-to-offer coordination", "Long-term hiring support"],
     },
     {
-      tags: ["Workforce Solutions", "Site Support"],
+      tags: ["Staffing & Workforce Management", "Site Support"],
       title: "Integrated Workforce & Site Support",
       summary: "Onsite workforce coordination and operational support for launch, ramp-up, and daily execution.",
       description: "ITS provides workforce coordination and site-level operational support to help clients stabilize execution, manage daily floor activity, and scale with confidence.",

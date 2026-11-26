@@ -189,7 +189,7 @@ export default function AutomationCTA() {
             >
               <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-white/50">
                 <span className="h-2 w-2 rounded-full bg-white/60" aria-hidden />
-                Automation &amp; Robotics
+                Automation Solutions
               </p>
 
               <h2 className="mt-6 max-w-[520px] text-[clamp(32px,3.4vw,48px)] font-semibold leading-[1.08] tracking-[-0.04em]">

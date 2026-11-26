@@ -21,7 +21,7 @@ const serviceContent: {
   },
   {
     key: "staffing",
-    title: "Workforce Solutions",
+    title: "Staffing & Workforce Management",
     description:
       "Flexible workforce deployment, coordination, and administration.",
     highlights: ["Workforce planning & deployment", "Day-to-day workforce coordination"],
