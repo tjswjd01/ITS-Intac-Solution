@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 
 import Header from "../components/Header";
-import { StatementBand } from "@/components/site/primitives";
 import HomeHero from "../components/home/HomeHero";
 import HomeProofStrip from "../components/home/HomeProofStrip";
 import HomeServiceGallery from "../components/home/HomeServiceGallery";
@@ -9,8 +8,6 @@ import HomeItsDifference from "../components/home/HomeItsDifference";
 import HomeCompaniesSupport from "../components/home/HomeCompaniesSupport";
 import HowToGetStarted from "@/components/home/HowToGetStarted";
 import HomeCaseStudies from "../components/home/HomeCaseStudies";
-import HomeOurGoal from "../components/home/HomeOurGoal";
-import HomeWhyIts from "../components/home/HomeWhyIts";
 import HomeWhoWeAre from "../components/home/HomeWhoWeAre";
 
 const title = "Total Workforce & Operations Management | INTAC Solution";
@@ -45,12 +42,6 @@ export default function Home() {
         <div className="overflow-hidden rounded-[28px]">
           <HomeWhoWeAre />
         </div>
-        <div className="mt-[16px] overflow-hidden rounded-[28px]">
-          <HomeWhyIts />
-        </div>
-        <StatementBand className="mt-[16px] rounded-[28px] px-7 py-9 md:py-11" highlight="however much you hand over.">
-          One partner,
-        </StatementBand>
       </div>
 
       <HomeServiceGallery />
@@ -58,9 +49,6 @@ export default function Home() {
 
       <div className="page-ground">
         <div className="overflow-hidden rounded-[28px]">
-          <HomeOurGoal />
-        </div>
-        <div className="mt-[16px] overflow-hidden rounded-[28px]">
           <HomeItsDifference />
         </div>
       </div>

@@ -11,7 +11,7 @@ import { automationClosing } from "@/components/services/automation-solutions/au
 import { CtaBanner } from "@/components/site/primitives";
 
 export const metadata: Metadata = {
-  title: "Automation & Robotics | Equipment We Engineer and Run",
+  title: "Automation Solutions | Engineering Solutions Built Around Your Process.",
   description:
     "ITS designs and builds automation equipment for mobile-device refurbishment and runs it on its own line. Our engineers also take on custom equipment work: bring the process, we specify, design and build for it.",
   alternates: { canonical: "/services/automation-solutions" },

@@ -29,9 +29,21 @@ const resourceItems: NavDropdownItem[] = [
     icon: Briefcase,
   },
   {
+    label: "Candidate Support",
+    subtext: "Resume, interview and role-match guidance for candidates.",
+    href: "/careers#candidate-support",
+    icon: Briefcase,
+  },
+  {
     label: "Insights",
     subtext: "HR, job market, operations and career perspectives.",
     href: "/insights",
+    icon: Newspaper,
+  },
+  {
+    label: "Case Studies",
+    subtext: "How ITS runs real operations, and what came of it.",
+    href: "/case-studies/mobile-refurbishment",
     icon: Newspaper,
   },
 ];

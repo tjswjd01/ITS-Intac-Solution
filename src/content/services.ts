@@ -8,13 +8,13 @@ export const coreServices = [
   },
   {
     key: "staffing",
-    label: "Staffing & Workforce Solutions",
+    label: "Staffing & Workforce Management",
     href: "/services/workforce-solutions",
     subtext: "Staffing for logistics, warehouse, manufacturing and professional roles.",
   },
   {
     key: "direct-hire",
-    label: "Direct Hire",
+    label: "Direct Placement",
     href: "/services/direct-hire",
     subtext: "Executive, professional, technical and bilingual talent.",
   },
@@ -26,7 +26,7 @@ export const coreServices = [
   },
   {
     key: "automation",
-    label: "Automation & Robotics",
+    label: "Automation Solutions",
     href: "/services/automation-solutions",
     subtext: "Refurbishment-process automation and AMR robots in our facility.",
   },

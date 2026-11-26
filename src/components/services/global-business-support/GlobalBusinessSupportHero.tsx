@@ -101,7 +101,7 @@ export default function GlobalBusinessSupportHero() {
                 lg:text-[clamp(2.4rem,4vw,4rem)]
               "
             >
-              Launch in Texas with a
+              Build Your U.S. Workforce.
             </motion.span>
 
             <motion.span
@@ -126,7 +126,7 @@ export default function GlobalBusinessSupportHero() {
                 lg:text-[clamp(2.8rem,4.4vw,4.65rem)]
               "
             >
-              Team That Already Runs One.
+              Establish Your Operations.
             </motion.span>
           </h1>
 

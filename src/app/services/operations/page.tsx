@@ -12,7 +12,7 @@ import { closing } from "@/content/managedOperations";
 import { CtaBanner } from "@/components/site/primitives";
 
 export const metadata: Metadata = {
-  title: "Managed Operations | We Run the Operation End to End",
+  title: "Managed Operations | Managing Operations. Driving Performance.",
   description:
     "ITS takes on a whole function: the workforce, the supervisors, the process, the quality and the reporting, within an agreed scope, in logistics, production, QA and device refurbishment.",
   alternates: { canonical: "/services/operations" },

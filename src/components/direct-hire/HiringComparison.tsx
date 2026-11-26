@@ -76,7 +76,7 @@ export default function HiringComparison() {
           <p className="mt-5 text-[17px] leading-[1.7] text-its-slate-ink">{comparison.copy}</p>
         </div>
 
-        {/* Tablet and desktop: a matrix with the Direct Hire column raised in navy. */}
+        {/* Tablet and desktop: a matrix with the Direct Placement column raised in navy. */}
         <div
           role="table"
           aria-labelledby="compare-heading"

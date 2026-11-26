@@ -11,7 +11,8 @@ export type IndustryKey =
   | "electronics"
   | "logistics"
   | "manufacturing"
-  | "automation";
+  | "automation"
+  | "semiconductor";
 
 export const industriesHero = {
   eyebrow: "Industries",
@@ -20,7 +21,7 @@ export const industriesHero = {
   cta: { label: "Talk to Our Team", href: "/contact" },
   image: "/images/who-warehouse.jpeg",
   imageAlt: "An ITS operations floor with staged inventory and work stations",
-  callout: { value: "4", label: "industries we operate in today" },
+  callout: { value: "5", label: "industries we operate in today" },
 };
 
 export const industries: {
@@ -48,7 +49,7 @@ export const industries: {
     ],
     solutions: [
       { label: "Managed Operations", href: "/services/operations" },
-      { label: "Direct Hire", href: "/services/direct-hire" },
+      { label: "Direct Placement", href: "/services/direct-hire" },
     ],
     image: "/images/IMG_E8933.JPG",
     imageAlt: "A mobile device seated in test equipment on an ITS line",
@@ -66,8 +67,8 @@ export const industries: {
       "Supply chain and analyst recruiting",
     ],
     solutions: [
-      { label: "Staffing & Workforce Solutions", href: "/services/workforce-solutions" },
-      { label: "Direct Hire", href: "/services/direct-hire" },
+      { label: "Staffing & Workforce Management", href: "/services/workforce-solutions" },
+      { label: "Direct Placement", href: "/services/direct-hire" },
     ],
     image: "/images/who-warehouse.jpeg",
     imageAlt: "Staged inventory and material handling equipment in a warehouse",
@@ -85,11 +86,29 @@ export const industries: {
     ],
     solutions: [
       { label: "Managed Operations", href: "/services/operations" },
-      { label: "Staffing & Workforce Solutions", href: "/services/workforce-solutions" },
+      { label: "Staffing & Workforce Management", href: "/services/workforce-solutions" },
       { label: "U.S. Market Entry", href: "/services/global-business-support" },
     ],
     image: "/images/its-hhp.png",
     imageAlt: "Devices moving through an ITS refurbishment line",
+  },
+  {
+    id: "semiconductor",
+    name: "Semiconductor / Advanced Manufacturing",
+    short: "Semiconductor",
+    description:
+      "Workforce for semiconductor and advanced manufacturing sites, from equipment and production roles to the technical staff around them.",
+    support: [
+      "Equipment and production operators",
+      "Technical and engineering staffing",
+      "Shift coverage and onsite coordination",
+    ],
+    solutions: [
+      { label: "Staffing & Workforce Management", href: "/services/workforce-solutions" },
+      { label: "Direct Placement", href: "/services/direct-hire" },
+    ],
+    image: "/images/its-2025.png",
+    imageAlt: "An ITS technician at a production workstation",
   },
   {
     id: "automation",
@@ -103,8 +122,8 @@ export const industries: {
       "Engineering and field service recruiting",
     ],
     solutions: [
-      { label: "Direct Hire", href: "/services/direct-hire" },
-      { label: "Automation & Robotics", href: "/services/automation-solutions" },
+      { label: "Direct Placement", href: "/services/direct-hire" },
+      { label: "Automation Solutions", href: "/services/automation-solutions" },
     ],
     image: "/images/automation/equipment/grader.jpg",
     imageAlt: "An ITS-built grading machine on the refurbishment line",
@@ -132,7 +151,7 @@ export const industriesBand = {
   // Qualitative on purpose: no operating figures are published until the
   // owner approves them. TODO(owner): approve figures to use here instead.
   items: [
-    { key: "models", title: "Three engagement models", label: "Direct Hire, Staffing & Workforce Solutions, Managed Operations" },
+    { key: "models", title: "Three engagement models", label: "Direct Placement, Staffing & Workforce Management, Managed Operations" },
     { key: "scope", title: "One owner per scope", label: "Whatever we carry, we carry end to end" },
     { key: "texas", title: "Texas base", label: "Headquartered in Plano, operating locally" },
     { key: "bilingual", title: "Korean–English bilingual", label: "Across management and the floor" },

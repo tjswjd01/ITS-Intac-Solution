@@ -3,7 +3,7 @@ import { coreServices, type CoreServiceKey } from "@/content/services";
 const labels: Record<CoreServiceKey, string> = {
   "managed-operations": "Managed Operations",
   staffing: "Workforce Solutions",
-  "direct-hire": "Direct Hire",
+  "direct-hire": "Direct Placement",
   "market-entry": "U.S. Market Entry",
   automation: "Automation",
 };

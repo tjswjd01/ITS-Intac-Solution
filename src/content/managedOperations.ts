@@ -13,8 +13,8 @@
 
 export const hero = {
   eyebrow: "Managed Operations",
-  headline: "We Run the Operation,",
-  headlineAccent: "Not Just the Staffing.",
+  headline: "Managing Operations. Driving Performance.",
+  headlineAccent: "Taking Responsibility.",
   copy: "Hand over a function and ITS carries it: the workforce, the supervisors, the process, the quality and the reporting, within the scope we agree.",
   primary: { label: "Discuss Your Operation", href: "/contact" },
   secondary: { label: "See It in Practice", href: "/case-studies/mobile-refurbishment" },

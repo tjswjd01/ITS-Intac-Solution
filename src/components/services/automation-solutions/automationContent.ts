@@ -1,5 +1,5 @@
 /**
- * Automation & Robotics page: approved copy and the single media map.
+ * Automation Solutions page: approved copy and the single media map.
  *
  * Scope rules (owner brief): ITS is not a general warehouse-automation
  * integrator and does not design or manufacture AMR hardware. Automation
@@ -42,9 +42,9 @@ export const automationMedia = {
 } as const;
 
 export const automationHero = {
-  label: "Automation & Robotics",
-  headline: "We Design and Build the Equipment",
-  accent: "That Runs Our Own Line.",
+  label: "Automation Solutions",
+  headline: "Engineering Solutions",
+  accent: "Built Around Your Process.",
   intro:
     "ITS engineers automation equipment for mobile-device refurbishment processes and runs it in its own facility every day. The same team takes on custom equipment work: tell us the process and we will specify, design and build for it.",
   primary: { label: "Discuss a Custom Build", href: "/contact" },

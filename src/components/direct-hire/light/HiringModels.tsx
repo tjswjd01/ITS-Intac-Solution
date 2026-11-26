@@ -4,7 +4,7 @@ import { ArrowRight } from "lucide-react";
 import { Eyebrow } from "@/components/site/primitives";
 import { modelsV3 } from "@/content/directHire";
 
-/** Three-column comparison. Direct Hire (this page) is the outlined column.
+/** Three-column comparison. Direct Placement (this page) is the outlined column.
  *  Rendered as a definition grid so it reads well on phones, one model after
  *  another, instead of a wide table. */
 export default function HiringModels() {

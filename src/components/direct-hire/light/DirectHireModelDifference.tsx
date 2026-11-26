@@ -13,7 +13,7 @@ const sharedSupport = [
 const comparisons = [
   {
     key: "direct-hire",
-    title: "Direct Hire",
+    title: "Direct Placement",
     subtitle: "Your company employs the selected candidate.",
     icon: BriefcaseBusiness,
     featured: true,
@@ -25,7 +25,7 @@ const comparisons = [
   },
   {
     key: "staffing",
-    title: "Staffing & Workforce Solutions",
+    title: "Staffing & Workforce Management",
     subtitle: "ITS employs and places the worker.",
     icon: UsersRound,
     featured: false,
@@ -48,7 +48,7 @@ export default function DirectHireModelDifference() {
       <div className="layout-container">
         <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.9fr)] lg:items-end lg:gap-16">
           <div>
-            <Eyebrow rule index={4}>Direct Hire &amp; Staffing</Eyebrow>
+            <Eyebrow rule index={4}>Direct Placement &amp; Staffing</Eyebrow>
             <h2
               id="model-difference-heading"
               className="mt-5 max-w-[580px] text-[clamp(1.9rem,3.4vw,2.75rem)] font-semibold leading-[1.1] tracking-[-0.035em] text-its-navy"

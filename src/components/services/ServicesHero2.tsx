@@ -21,13 +21,13 @@ const accordionItems: AccordionItemData[] = [
   },
   {
     id: 2,
-    title: "Staffing & Workforce Solutions",
+    title: "Staffing & Workforce Management",
     description: "Flexible staffing for logistics, warehouse, manufacturing and professional roles.",
     imageUrl: "/images/who-warehouse.jpeg",
   },
   {
     id: 3,
-    title: "Direct Hire",
+    title: "Direct Placement",
     description: "Executive, professional, technical and bilingual talent acquisition.",
     imageUrl: "/images/who-team.jpeg",
   },
@@ -39,7 +39,7 @@ const accordionItems: AccordionItemData[] = [
   },
   {
     id: 5,
-    title: "Automation & Robotics",
+    title: "Automation Solutions",
     description: "Customized refurbishment-process automation and AMR robots in our facility.",
     imageUrl: "/images/its-2025.png",
   },
@@ -152,7 +152,7 @@ export default function ServicesHero2() {
                 Workforce, operations and automation solutions.
               </h1>
               <p className="section-copy mx-auto mt-6 max-w-lg lg:mx-0">
-                ITS provides Managed Operations, Staffing &amp; Workforce Solutions, Direct Hire, U.S. Market Entry, and Automation &amp; Robotics.
+                ITS provides Managed Operations, Staffing &amp; Workforce Solutions, Direct Placement, U.S. Market Entry, and Automation &amp; Robotics.
               </p>
               <div className="mt-8">
                 <Link href="/contact" className="btn-primary w-full sm:w-auto">Get In Touch</Link>

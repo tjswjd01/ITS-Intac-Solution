@@ -28,7 +28,10 @@ export default function DirectHireHeroLight() {
               <span className="block">{heroV3.headline[0]}</span>
               <span className="block text-its-slate">{heroV3.headline[1]}</span>
             </h1>
-            <p className="mt-7 max-w-[520px] text-[17.5px] leading-[1.7] text-its-slate-ink">{heroV3.copy}</p>
+            <p className="mt-4 text-[15px] font-medium leading-[1.5] tracking-[-0.01em] text-its-accent">
+              {heroV3.subtitle}
+            </p>
+            <p className="mt-5 max-w-[520px] text-[17.5px] leading-[1.7] text-its-slate-ink">{heroV3.copy}</p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
               <Link href={heroV3.primary.href} className={navyButtonClassName}>
                 {heroV3.primary.label}

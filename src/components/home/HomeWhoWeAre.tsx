@@ -15,6 +15,7 @@ export default function HomeWhoWeAre() {
             <span>{whoWeAre.highlight}</span>{" "}
             {whoWeAre.statementEnd}
           </h2>
+          <p className={styles.body}>{whoWeAre.body}</p>
         </HomeReveal>
 
         <ul className={styles.metrics} aria-label="ITS at a glance">

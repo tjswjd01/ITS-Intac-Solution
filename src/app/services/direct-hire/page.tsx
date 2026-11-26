@@ -10,7 +10,7 @@ import WhyItsLight from "@/components/direct-hire/light/WhyItsLight";
 import Header from "@/components/Header";
 
 export const metadata: Metadata = {
-  title: "Direct Hire | We Run the Search, You Employ the Hire",
+  title: "Direct Placement | The Right Talent. Carefully Selected.",
   description:
     "Executive, professional, technical and Korean–English bilingual recruiting. ITS sources, screens and presents; your company employs the person you select.",
   alternates: { canonical: "/services/direct-hire" },

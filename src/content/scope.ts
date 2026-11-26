@@ -4,10 +4,10 @@
  * This is the site's spine. It shows where the client's responsibility ends
  * and ITS's begins, which is what "total workforce and operations
  * management" means in practice. The three models are the same ones named on
- * the Direct Hire page, so the two must stay in step.
+ * the Direct Placement page, so the two must stay in step.
  *
  * Business accuracy rules (owner brief):
- * - Direct Hire: ITS runs the search; the client employs the hire.
+ * - Direct Placement: ITS runs the search; the client employs the hire.
  * - Staffing: ITS is the employer of record. Day-to-day work direction
  *   depends on the assignment and contract, so supervision is "shared".
  * - Managed Operations: ITS may run the wider function within an agreed
@@ -55,7 +55,7 @@ export const scopeModels: ScopeModel[] = [
   },
   {
     key: "staffing",
-    title: "Staffing & Workforce Solutions",
+    title: "Staffing & Workforce Management",
     summary: "ITS employs the workforce.",
     href: "/services/workforce-solutions",
     owners: {
@@ -69,7 +69,7 @@ export const scopeModels: ScopeModel[] = [
   },
   {
     key: "direct-hire",
-    title: "Direct Hire",
+    title: "Direct Placement",
     summary: "You employ the hire.",
     href: "/services/direct-hire",
     owners: {
@@ -92,7 +92,7 @@ export const ownerLabel: Record<Owner, string> = {
 
 export const scopeSection = {
   eyebrow: "How Much We Take On",
-  title: "You Decide Where Your Work Ends.",
+  title: "Find the Right Engagement Model.",
   copy: "The three engagement models differ in one thing: how much of the operation ITS carries. Start wherever you are today and move left as you hand over more.",
   footnote:
     "Supervision under Staffing depends on the assignment and contract. Managed Operations covers the scope agreed for the engagement.",

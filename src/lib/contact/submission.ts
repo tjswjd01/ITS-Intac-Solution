@@ -28,10 +28,10 @@ export const TEAM_LABELS: Record<ContactTeam, string> = {
  */
 export const INQUIRY_TYPES = [
   { code: "managed-operations", label: "Managed Operations", team: "business" },
-  { code: "staffing-workforce", label: "Staffing & Workforce Solutions", team: "business" },
-  { code: "direct-hire", label: "Direct Hire", team: "business" },
+  { code: "staffing-workforce", label: "Staffing & Workforce Management", team: "business" },
+  { code: "direct-hire", label: "Direct Placement", team: "business" },
   { code: "us-market-entry", label: "U.S. Market Entry", team: "business" },
-  { code: "automation", label: "Automation & Robotics", team: "business" },
+  { code: "automation", label: "Automation Solutions", team: "business" },
   { code: "partnership", label: "Partnership", team: "business" },
   { code: "general-business", label: "General business or service question", team: "business" },
   { code: "careers", label: "Careers and job opportunities", team: "recruiting" },

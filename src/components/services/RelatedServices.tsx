@@ -9,7 +9,7 @@ const FALLBACK_IMAGE = "/images/placeholder-photo.svg";
 const relatedServices = [
   {
     id: "workforce-management",
-    title: "Staffing & Workforce Solutions",
+    title: "Staffing & Workforce Management",
     description:
       "Flexible workforce solutions supported by NEMO workforce visibility and operational coordination.",
     url: "/services/workforce-solutions",
@@ -25,7 +25,7 @@ const relatedServices = [
   },
   {
     id: "automation-robotics",
-    title: "Automation & Robotics",
+    title: "Automation Solutions",
     description:
       "Supporting international partners with sourcing, operations, and business expansion initiatives.",
     url: "/services/automation-solutions",

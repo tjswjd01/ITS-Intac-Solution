@@ -10,7 +10,7 @@ import { articles } from "@/content/insights";
  *  intake is approved and built. */
 export function CareersResume() {
   return (
-    <section aria-labelledby="resume-heading" className="bg-its-offwhite pb-14 md:pb-20">
+    <section id="candidate-support" aria-labelledby="resume-heading" className="scroll-mt-28 bg-its-offwhite pb-14 md:pb-20">
       <div className="layout-container">
         <div className="flex flex-col gap-6 rounded-[24px] bg-[#E8EBED] px-7 py-8 sm:px-10 md:flex-row md:items-center md:gap-8 lg:px-12">
           <span className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-white text-its-slate">

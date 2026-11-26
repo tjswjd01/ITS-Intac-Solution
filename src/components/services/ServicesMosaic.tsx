@@ -28,7 +28,7 @@ const serviceContent: {
   },
   {
     key: "direct-hire",
-    title: "Direct Hire",
+    title: "Direct Placement",
     description:
       "Professional, technical, and Korean-English bilingual recruiting.",
     highlights: ["Targeted talent sourcing", "End-to-end recruitment support"],
@@ -42,7 +42,7 @@ const serviceContent: {
   },
   {
     key: "automation",
-    title: "Automation & Robotics",
+    title: "Automation Solutions",
     description:
       "Refurbishment process automation and facility AMR solutions.",
     highlights: ["Custom process automation equipment", "Facility AMRs"],

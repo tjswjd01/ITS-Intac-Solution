@@ -1,9 +1,9 @@
 /**
- * Direct Hire page wording. Edit text here; the layout lives in
+ * Direct Placement page wording. Edit text here; the layout lives in
  * `src/components/direct-hire`.
  *
  * Business accuracy rules for this page:
- * - Direct Hire: ITS manages recruiting, sourcing, screening, candidate
+ * - Direct Placement: ITS manages recruiting, sourcing, screening, candidate
  *   presentation and hiring coordination. The client employs the candidate.
  * - Staffing: ITS is the employer of record and handles applicable employment
  *   administration. Day-to-day work direction depends on the assignment and
@@ -18,8 +18,8 @@
  */
 
 export const hero = {
-  label: "Direct Hire",
-  headline: ["The Right Talent.", "Lasting Business Impact."],
+  label: "Direct Placement",
+  headline: ["The Right Talent.", "Carefully Selected."],
   copy: "Executive, professional, technical and bilingual recruiting tailored to your business.",
   primary: { label: "Request Talent", href: "/contact" },
   secondary: { label: "Explore Our Expertise", href: "#specializations" },
@@ -83,7 +83,7 @@ export const hiringModel: {
       question: "Will the person join your own payroll as a long-term employee?",
       outcome: {
         key: "direct-hire",
-        title: "Direct Hire",
+        title: "Direct Placement",
         description:
           "ITS manages the search, screening and hiring coordination. Your company employs the candidate you select.",
         current: true,
@@ -93,11 +93,11 @@ export const hiringModel: {
       question: "Do you need flexible workforce capacity, with the workers employed by ITS?",
       outcome: {
         key: "staffing",
-        title: "Staffing & Workforce Solutions",
+        title: "Staffing & Workforce Management",
         description:
           "ITS is the employer of record and handles applicable employment administration. Day-to-day work direction depends on the assignment and contract.",
         href: "/services/workforce-solutions",
-        linkLabel: "Staffing & Workforce Solutions",
+        linkLabel: "Staffing & Workforce Management",
       },
     },
     {
@@ -124,15 +124,15 @@ export type ComparisonCell = { who: string; note: string };
 // Title and intro are the approved copy. The rows are a DRAFT.
 // TODO(owner): approve each row, especially onboarding and benefits.
 export const comparison = {
-  label: "Direct Hire vs. Staffing & Workforce Solutions",
-  title: "Direct Hire or Staffing & Workforce Solutions?",
+  label: "Direct Placement vs. Staffing & Workforce Management",
+  title: "Direct Placement or Staffing & Workforce Management?",
   copy: "Two hiring solutions with different employment structures. Here’s the difference.",
-  directHire: { title: "Direct Hire", summary: "Your company employs the hire." },
+  directHire: { title: "Direct Placement", summary: "Your company employs the hire." },
   staffing: {
-    title: "Staffing & Workforce Solutions",
+    title: "Staffing & Workforce Management",
     summary: "ITS is the employer of record.",
     href: "/services/workforce-solutions",
-    linkLabel: "Staffing & Workforce Solutions",
+    linkLabel: "Staffing & Workforce Management",
   },
   rows: [
     {
@@ -222,7 +222,7 @@ export const supportServices = {
 // TODO(owner): approve the eight stage names and descriptions, and confirm
 // that follow-up support after placement is offered.
 export const process = {
-  label: "Direct Hire Process",
+  label: "Direct Placement Process",
   title: "A Structured, Employer-Focused Approach",
   copy: "A clear and efficient process to identify, evaluate, and secure the right talent for your team.",
   phases: [
@@ -317,8 +317,9 @@ export const cta = {
  * ---------------------------------------------------------------------- */
 
 export const heroV3 = {
-  label: "Direct Hire",
-  headline: ["The Right Talent.", "Lasting Business Impact."],
+  label: "Direct Placement",
+  headline: ["The Right Talent.", "Carefully Selected."],
+  subtitle: "Direct Hire Recruiting & Permanent Placement Services",
   copy: "ITS manages recruiting, sourcing, screening and executive search so your team can focus on meeting and choosing the right person. Your company employs the candidate you select.",
   primary: { label: "Request Talent", href: "/contact" },
   secondary: { label: "How We Recruit", href: "#process" },
@@ -357,7 +358,7 @@ export const placement = {
       tag: "Core",
       title: "Executive & Management",
       roles: ["C-level executives", "HR management", "Corporate administration"],
-      model: "Direct Hire",
+      model: "Direct Placement",
       featured: true,
     },
     {
@@ -365,7 +366,7 @@ export const placement = {
       tag: "Specialized",
       title: "Professional & Engineering",
       roles: ["Application & field service engineers", "Process & quality engineers", "Finance, IT and supply chain professionals"],
-      model: "Direct Hire / Staffing",
+      model: "Direct Placement / Staffing",
     },
     {
       key: "scalable",
@@ -397,13 +398,13 @@ export const processV3 = {
 // From the deck's hiring-model comparison. Rows are the deck's rows, reworded for the web.
 export const modelsV3 = {
   label: "Hiring Models",
-  title: "Direct Hire, Staffing & Workforce Solutions, or Managed Operations?",
+  title: "Direct Placement, Staffing & Workforce Management, or Managed Operations?",
   copy: "The models differ in who employs the worker and how much ITS manages. Start from the question in the first row.",
   rowLabels: ["Best when", "How it works", "Typical roles", "ITS covers"],
   columns: [
     {
       key: "direct-hire",
-      title: "Direct Hire",
+      title: "Direct Placement",
       subtitle: "Your company employs",
       current: true,
       cells: [
@@ -415,7 +416,7 @@ export const modelsV3 = {
     },
     {
       key: "staffing",
-      title: "Staffing & Workforce Solutions",
+      title: "Staffing & Workforce Management",
       subtitle: "ITS employs and places",
       href: "/services/workforce-solutions",
       cells: [

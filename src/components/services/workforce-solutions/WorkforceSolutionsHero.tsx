@@ -51,7 +51,7 @@ export default function WorkforceSolutionsHero() {
 
           <h1 className="mt-6 w-full">
             <span className="block text-[clamp(1.5rem,5.5vw,2.75rem)] font-medium leading-[1.2] tracking-[-0.04em] text-[#13243F] lg:whitespace-nowrap">
-              We employ the workforce. You keep the work.
+              We Find the People. We Manage the Work.
             </span>
 
             <span

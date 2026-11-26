@@ -75,11 +75,11 @@ const categoryCards: CategoryCard[] = [
   },
   {
     number: "02",
-    title: "Staffing & Workforce Solutions",
+    title: "Staffing & Workforce Management",
     description:
       "Flexible staffing for logistics, warehouse, manufacturing and professional roles, with HR, payroll and attendance management.",
     href: "/services/workforce-solutions",
-    exploreLabel: "Explore Staffing & Workforce Solutions",
+    exploreLabel: "Explore Staffing & Workforce Management",
     image: "/images/who-warehouse.jpeg",
     subServices: [
       {
@@ -107,11 +107,11 @@ const categoryCards: CategoryCard[] = [
   },
   {
     number: "03",
-    title: "Direct Hire",
+    title: "Direct Placement",
     description:
       "Executive, professional, technical and bilingual talent acquisition. Your company employs the hire.",
     href: "/services/direct-hire",
-    exploreLabel: "Explore Direct Hire",
+    exploreLabel: "Explore Direct Placement",
     image: "/images/global-business-support/korean-business-meeting.jpg",
     subServices: [
       {
@@ -171,11 +171,11 @@ const categoryCards: CategoryCard[] = [
   },
   {
     number: "05",
-    title: "Automation & Robotics",
+    title: "Automation Solutions",
     description:
       "Customized automation for mobile-device refurbishment processes, and AMR robots used in our facility.",
     href: "/services/automation-solutions",
-    exploreLabel: "Explore Automation & Robotics",
+    exploreLabel: "Explore Automation Solutions",
     image: "/images/its-2025.png",
     subServices: [
       { title: "Custom Equipment", description: "Purpose-built and customized equipment for specific refurbishment tasks.", icon: Cog, href: "/services/automation-solutions" },

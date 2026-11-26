@@ -17,9 +17,11 @@ export const hero = {
 };
 
 export const whoWeAre = {
-  statementStart: "ITS is an integrated workforce and operations partner,",
-  highlight: "connecting people, processes, and technology",
-  statementEnd: "to help businesses operate with confidence.",
+  statementStart: "The Right People.",
+  highlight: "The Right Management.",
+  statementEnd: "Better Operations.",
+  body:
+    "ITS brings together recruiting expertise, workforce management, and operational capabilities to support businesses at every stage, from identifying qualified talent to managing workforce and operational performance.",
   metrics: [
     {
       value: 10,
@@ -80,7 +82,7 @@ export const solutions: {
   },
   {
     key: "staffing",
-    title: "Staffing & Workforce Solutions",
+    title: "Staffing & Workforce Management",
     description:
       "Flexible talent, employment administration, and on-site workforce coordination.",
     href: "/services/workforce-solutions",
@@ -89,7 +91,7 @@ export const solutions: {
   },
   {
     key: "direct-hire",
-    title: "Direct Hire",
+    title: "Direct Placement",
     description:
       "Targeted executive, professional, technical, and bilingual recruiting for long-term roles.",
     href: "/services/direct-hire",
@@ -107,7 +109,7 @@ export const solutions: {
   },
   {
     key: "automation",
-    title: "Automation & Robotics",
+    title: "Automation Solutions",
     description:
       "Repair-process equipment, device testing, and technical workflow improvement.",
     href: "/services/automation-solutions",
@@ -151,7 +153,7 @@ export const serviceGallery = {
       alt: "Warehouse environment supported by workforce services",
     },
     {
-      title: "Direct Hire",
+      title: "Direct Placement",
       href: "/services/direct-hire",
       image: "/images/who-team.jpeg",
       alt: "ITS team collaborating in an operations environment",
@@ -286,8 +288,8 @@ export const caseStudies = {
       metrics: ["Shift coverage support", "Onsite workforce coordination", "Attendance and floor visibility", "Logistics support execution"],
     },
     {
-      tags: ["Direct Hire", "Bilingual Recruiting"],
-      title: "Direct Hire Performance",
+      tags: ["Direct Placement", "Bilingual Recruiting"],
+      title: "Direct Placement Performance",
       summary: "Specialized recruiting support for professional, technical, and Korean-English bilingual roles.",
       description: "ITS supports direct hire recruiting for technical, professional, and bilingual talent needs, helping clients secure long-term team members for business-critical roles.",
       image: "/images/who-team.jpeg",

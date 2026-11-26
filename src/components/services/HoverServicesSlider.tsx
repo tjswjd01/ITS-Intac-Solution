@@ -269,7 +269,7 @@ const categories: ServiceCategory[] = [
   },
   {
     number: "04",
-    title: "Automation & Robotics",
+    title: "Automation Solutions",
     services: [
       {
         id: "customized-automation-systems",

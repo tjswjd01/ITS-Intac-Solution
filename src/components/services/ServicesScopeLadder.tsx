@@ -6,7 +6,7 @@ import { Eyebrow, SectionTitle, navyButtonClassName } from "@/components/site/pr
 const models = [
   {
     number: "01",
-    title: "Direct Hire",
+    title: "Direct Placement",
     summary: "ITS leads the search. Your company employs the hire.",
     href: "/services/direct-hire",
     height: "lg:min-h-[340px]",
@@ -15,7 +15,7 @@ const models = [
   },
   {
     number: "02",
-    title: "Staffing & Workforce Solutions",
+    title: "Staffing & Workforce Management",
     summary: "ITS employs the worker and handles applicable employment administration.",
     href: "/services/workforce-solutions",
     height: "lg:min-h-[405px]",

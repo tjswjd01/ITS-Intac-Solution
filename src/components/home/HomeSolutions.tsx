@@ -6,9 +6,9 @@ import { solutions, type SolutionKey } from "./homeContent";
 const displayTitles: Record<SolutionKey, string> = {
   "managed-operations": "Managed Operations",
   staffing: "Staffing & Workforce",
-  "direct-hire": "Direct Hire",
+  "direct-hire": "Direct Placement",
   "market-entry": "U.S. Market Entry",
-  automation: "Automation & Robotics",
+  automation: "Automation Solutions",
 };
 
 const displayIds: Record<SolutionKey, Solution["id"]> = {

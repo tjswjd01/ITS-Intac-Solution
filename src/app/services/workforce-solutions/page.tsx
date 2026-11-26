@@ -10,7 +10,7 @@ import WorkforceCTA from "@/components/services/workforce-solutions/WorkforceCTA
 import WorkforceSolutionsHero from "@/components/services/workforce-solutions/WorkforceSolutionsHero";
 
 export const metadata: Metadata = {
-  title: "Staffing & Workforce Solutions | We Employ, Manage and Report",
+  title: "Staffing & Workforce Management | We Find the People. We Manage the Work.",
   description:
     "ITS is the employer of record: we recruit, employ and administer the workforce and report on it, while your team keeps the process and the work direction set by the contract.",
   alternates: { canonical: "/services/workforce-solutions" },
