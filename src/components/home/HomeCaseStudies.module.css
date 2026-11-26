@@ -60,7 +60,7 @@
 
 .scrim {
   z-index: 1;
-  background: linear-gradient(90deg, rgb(12 23 40 / 73%) 0%, rgb(14 25 42 / 49%) 52%, rgb(14 25 42 / 18%) 100%), linear-gradient(0deg, rgb(12 23 40 / 55%) 0%, transparent 65%);
+  background: linear-gradient(0deg, rgb(12 23 40 / 52%) 0%, rgb(12 23 40 / 18%) 34%, transparent 62%), linear-gradient(90deg, rgb(12 23 40 / 26%) 0%, transparent 46%);
 }
 
 .tags {
@@ -106,10 +106,17 @@
   border: 1px solid rgb(255 255 255 / 17%);
   border-radius: 15px;
   padding: 21px 23px 18px;
-  background: rgb(24 37 56 / 73%);
+  background: linear-gradient(180deg, rgb(20 33 52 / 48%) 0%, rgb(16 27 44 / 66%) 100%);
   color: white;
-  -webkit-backdrop-filter: blur(12px);
-  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(22px) saturate(118%);
+  backdrop-filter: blur(22px) saturate(118%);
+  box-shadow: inset 0 1px 0 rgb(214 230 252 / 22%);
+}
+
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .copyPanel {
+    background: rgb(18 30 48 / 88%);
+  }
 }
 
 .copyPanel h3 {
