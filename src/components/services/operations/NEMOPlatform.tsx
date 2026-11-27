@@ -1,194 +1,131 @@
-import { BarChart3, Clock3, FileWarning, UsersRound } from "lucide-react";
+import Link from "next/link";
+import { ArrowUpRight, CalendarCheck, ClipboardList, FileBarChart, UserRoundCog } from "lucide-react";
 
-const features = [
-  {
-    title: "Attendance Tracking",
-    description: "Monitor attendance, shifts, and workforce activity in real time.",
-    icon: Clock3,
-  },
-  {
-    title: "Issue Management",
-    description: "Track incidents, operational issues, and corrective actions.",
-    icon: FileWarning,
-  },
-  {
-    title: "Productivity Monitoring",
-    description: "Measure output, efficiency, and daily team performance.",
-    icon: UsersRound,
-  },
-  {
-    title: "Operational Analytics",
-    description: "Visualize trends, workforce metrics, and operational insights.",
-    icon: BarChart3,
-  },
-] as const;
+import { Eyebrow, SectionTitle } from "@/components/site/primitives";
+import Reveal from "@/components/site/Reveal";
+
+import NemoInterface from "./NemoInterface";
+import { nemo } from "@/content/managedOperations";
+
+/**
+ * 04 — NEMO, the internal workforce tool.
+ *
+ * The earlier version showed a mock dashboard with illustrative figures
+ * (attendance 96%, 12 open issues, productivity +18%). None of them were
+ * real, and a public page is not the place for invented numbers, so the
+ * dashboard is gone. What is left is what NEMO actually does for the people
+ * side of an operation, and a note saying what it does not do.
+ *
+ * Composition: one wide navy panel across the top carrying the interface
+ * drawing — the only tile that is a link — and the three remaining
+ * functions as equal cards underneath. The drawing is labelled as an
+ * illustration: NEMO is internal, and this is not live data.
+ */
+const icons = {
+  attendance: CalendarCheck,
+  replacement: UserRoundCog,
+  issues: ClipboardList,
+  reporting: FileBarChart,
+} as const;
+
+/** Where the system panel sends a curious reader. */
+const SYSTEM_TILE_HREF = "/case-studies/mobile-refurbishment";
 
 export default function NEMOPlatform() {
+  const [first, ...rest] = nemo.items;
+  const FirstIcon = icons[first.key as keyof typeof icons];
+
   return (
-    <section className="section-shell border-t border-black/[0.06] bg-[#F5F6F8]">
+    <section aria-labelledby="nemo-heading" className="bg-white py-14 md:py-20">
       <div className="layout-container">
-        <div className="relative z-10 grid items-start gap-6 md:grid-cols-[0.95fr_1.05fr] md:gap-12">
+        <div className="grid gap-10 lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)] lg:items-start lg:gap-16">
           <div>
-            <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-its-accent-ink">
-              <span className="h-2 w-2 rounded-full bg-its-accent" />
-              Workforce Platform
+            <Eyebrow rule index={4}>
+              {nemo.eyebrow}
+            </Eyebrow>
+            <SectionTitle className="mt-5 text-[clamp(1.8rem,3.2vw,2.6rem)]">
+              <span id="nemo-heading">{nemo.title}</span>
+            </SectionTitle>
+            <p className="mt-5 max-w-[480px] text-[16px] leading-[1.75] text-its-slate-ink">
+              {nemo.copy}
             </p>
-
-            <h2 className="section-title mt-5 max-w-[760px]">
-              NEMO connects workforce activity, attendance, issues, and
-              operational data.
-            </h2>
+            <p className="mt-6 max-w-[480px] border-l-2 border-its-accent/40 pl-4 text-[13.5px] leading-[1.65] text-its-slate">
+              {nemo.note}
+            </p>
           </div>
 
-          <p className="section-copy max-w-[520px] md:ml-auto md:pt-9">
-            A centralized platform built to support real-time visibility across
-            staffing, productivity, incident tracking, and daily operations.
-          </p>
-        </div>
-
-        <div className="relative mt-10 overflow-hidden rounded-[24px] border border-black/[0.06] bg-[#F6F8FA] p-3 shadow-[0_20px_70px_rgba(15,23,42,0.08)] lg:mt-14 lg:hidden">
-          <div className="rounded-[20px] border border-black/[0.06] bg-white p-4 shadow-[0_12px_40px_rgba(15,23,42,0.08)] sm:p-5">
-            <div className="border-b border-black/[0.06] pb-4">
-              <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-its-accent-ink">
-                NEMO Dashboard
-              </p>
-              <h3 className="mt-1 text-[17px] font-semibold leading-snug tracking-[-0.03em] text-[#13243F] sm:text-[20px]">
-                Workforce Operations Overview
-              </h3>
-            </div>
-
-            <div className="mt-4 space-y-3">
-              {[
-                ["Attendance", "96%"],
-                ["Open Issues", "12"],
-                ["Productivity", "+18%"],
-              ].map(([label, value]) => (
-                <div
-                  key={label}
-                  className="flex items-center justify-between rounded-[14px] border border-black/[0.06] bg-[#F5F6F8] px-4 py-3"
-                >
-                  <p className="text-[12px] font-medium text-[#566173]">{label}</p>
-                  <p className="text-[20px] font-semibold tracking-[-0.04em] text-[#13243F]">
-                    {value}
-                  </p>
-                </div>
-              ))}
-            </div>
-
-            <div className="mt-4 rounded-[14px] border border-black/[0.06] bg-[#F5F6F8] p-4">
-              <div className="flex items-center justify-between">
-                <p className="text-[12px] font-semibold text-[#13243F]">Daily Activity</p>
-                <span className="rounded-full bg-[#E8F0FF] px-2.5 py-1 text-[10px] font-semibold text-[#13243F]">
-                  Live
-                </span>
-              </div>
-              <div className="mt-4 flex h-24 items-end gap-1.5 sm:h-28 sm:gap-2">
-                {[42, 64, 48, 78, 58, 88, 72, 94, 69].map((height, index) => (
-                  <span
-                    key={index}
-                    className="flex-1 rounded-t-full bg-[#13243F]/80"
-                    style={{ height: `${height}%` }}
-                  />
-                ))}
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div className="relative mt-14 hidden overflow-hidden rounded-[32px] border border-black/[0.06] bg-[#F6F8FA] p-3 shadow-[0_20px_70px_rgba(15,23,42,0.08)] lg:-mx-4 lg:block lg:p-3 xl:-mx-8">
-          <div className="relative aspect-[88/36] overflow-hidden rounded-[24px] bg-[#EDEFF3]">
-            <div className="absolute inset-x-0 bottom-0 z-20 h-1/3 bg-gradient-to-t from-[#F6F8FA] to-transparent" />
-
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_20%_10%,rgba(10,58,134,0.16),transparent_32%),radial-gradient(circle_at_80%_30%,rgba(59,130,246,0.18),transparent_30%)]" />
-
-            <div className="absolute left-[5%] top-[10%] h-[74%] w-[90%] rounded-[24px] border border-white/80 bg-white/80 p-5 shadow-[0_22px_70px_rgba(15,23,42,0.16)] backdrop-blur">
-              <div className="flex items-center justify-between border-b border-black/[0.06] pb-4">
-                <div>
-                  <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-its-accent-ink">
-                    NEMO Dashboard
-                  </p>
-                  <h3 className="mt-1 text-[20px] font-semibold tracking-[-0.03em] text-[#13243F]">
-                    Workforce Operations Overview
-                  </h3>
-                </div>
-
-                <div className="hidden gap-2 sm:flex">
-                  <span className="h-2.5 w-2.5 rounded-full bg-[#D9DEE7]" />
-                  <span className="h-2.5 w-2.5 rounded-full bg-[#D9DEE7]" />
-                  <span className="h-2.5 w-2.5 rounded-full bg-[#13243F]" />
-                </div>
-              </div>
-
-              <div className="mt-5 grid h-[68%] gap-4 md:grid-cols-[1.1fr_0.9fr]">
-                <div className="rounded-[18px] border border-black/[0.06] bg-[#F5F6F8] p-4">
-                  <div className="flex items-center justify-between">
-                    <p className="text-[12px] font-semibold text-[#13243F]">
-                      Daily Activity
-                    </p>
-                    <span className="rounded-full bg-[#E8F0FF] px-2.5 py-1 text-[10px] font-semibold text-[#13243F]">
-                      Live
-                    </span>
-                  </div>
-
-                  <div className="mt-6 flex h-[62%] items-end gap-2">
-                    {[42, 64, 48, 78, 58, 88, 72, 94, 69].map((height, index) => (
-                      <span
-                        key={index}
-                        className="flex-1 rounded-t-full bg-[#13243F]/80"
-                        style={{ height: `${height}%` }}
+          <div className="space-y-4">
+            {/* The system panel — the one that carries the weight, and the only link. */}
+            <Reveal>
+              <Link
+                href={SYSTEM_TILE_HREF}
+                className="group block rounded-[20px] bg-its-navy p-6 transition-colors hover:bg-[#0E1C35] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-its-accent focus-visible:ring-offset-2 sm:p-7"
+              >
+                <div className="grid items-center gap-6 sm:grid-cols-[minmax(0,1fr)_minmax(0,1.02fr)] sm:gap-7">
+                  <div>
+                    <div className="flex items-center justify-between">
+                      <span className="flex h-11 w-11 items-center justify-center rounded-[14px] bg-white/10 text-white ring-1 ring-white/15">
+                        <FirstIcon className="h-5 w-5" strokeWidth={1.7} aria-hidden />
+                      </span>
+                      <ArrowUpRight
+                        className="h-4 w-4 text-white/55 transition-colors group-hover:text-white sm:hidden"
+                        strokeWidth={2}
+                        aria-hidden
                       />
-                    ))}
+                    </div>
+
+                    <h3 className="mt-5 text-[17px] font-semibold leading-[1.3] tracking-[-0.02em] text-white">
+                      {first.title}
+                    </h3>
+                    <p className="mt-2.5 text-[14px] leading-[1.65] text-[#B9C6D8]">
+                      {first.description}
+                    </p>
+                    <p className="mt-5 text-[13px] font-semibold text-white">
+                      See it inside the refurbishment operation
+                      <span
+                        aria-hidden
+                        className="ml-1 inline-block transition-transform group-hover:translate-x-0.5"
+                      >
+                        →
+                      </span>
+                    </p>
+                  </div>
+
+                  <div>
+                    <NemoInterface rows={3} />
+                    <p className="mt-3 text-[11.5px] leading-[1.6] text-white/55">
+                      Illustration of the NEMO interface — not live data.
+                    </p>
                   </div>
                 </div>
+              </Link>
+            </Reveal>
 
-                <div className="grid gap-4">
-                  {[
-                    ["Attendance", "96%"],
-                    ["Open Issues", "12"],
-                    ["Productivity", "+18%"],
-                  ].map(([label, value]) => (
-                    <div
-                      key={label}
-                      className="rounded-[18px] border border-black/[0.06] bg-white p-4"
-                    >
-                      <p className="text-[11px] font-medium text-[#566173]">
-                        {label}
-                      </p>
-                      <p className="mt-1 text-[24px] font-semibold tracking-[-0.04em] text-[#13243F]">
-                        {value}
-                      </p>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
+            <ul className="grid gap-4 sm:grid-cols-3">
+              {rest.map((item, index) => {
+                const Icon = icons[item.key as keyof typeof icons];
 
-            <div className="absolute -bottom-[10%] left-[18%] h-[36%] w-[64%] rounded-[28px] border border-white/80 bg-white/70 shadow-[0_18px_50px_rgba(15,23,42,0.14)] backdrop-blur-md" />
+                return (
+                  <li key={item.key} className="h-full">
+                    <Reveal delay={(index + 1) * 0.05} className="h-full">
+                      <article className="flex h-full flex-col rounded-[20px] border border-its-line bg-its-offwhite p-5">
+                        <span className="flex h-10 w-10 items-center justify-center rounded-[13px] bg-white text-its-accent-ink ring-1 ring-its-line">
+                          <Icon className="h-[18px] w-[18px]" strokeWidth={1.7} aria-hidden />
+                        </span>
+                        {/* Pushed to the foot of the tile so a stretched tile reads as composed. */}
+                        <h3 className="mt-auto pt-5 text-[15px] font-semibold leading-[1.3] tracking-[-0.02em] text-its-navy">
+                          {item.title}
+                        </h3>
+                        <p className="mt-2 text-[13.5px] leading-[1.6] text-its-slate-ink">
+                          {item.description}
+                        </p>
+                      </article>
+                    </Reveal>
+                  </li>
+                );
+              })}
+            </ul>
           </div>
-        </div>
-
-        <p className="mt-4 text-center text-[12.5px] text-its-slate">
-          Illustrative sample dashboard. Not live data.
-        </p>
-
-        <div className="relative mx-auto mt-10 grid w-full min-w-0 grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-8 lg:mt-12 lg:grid-cols-4">
-          {features.map((item) => {
-            const Icon = item.icon;
-
-            return (
-              <div key={item.title} className="space-y-3">
-                <div className="flex items-center gap-2">
-                  <Icon className="h-4 w-4 text-[#13243F]" />
-                  <h3 className="text-[14px] font-semibold tracking-[-0.02em] text-[#13243F]">
-                    {item.title}
-                  </h3>
-                </div>
-                <p className="text-[13px] leading-[1.6] text-[#566173]">
-                  {item.description}
-                </p>
-              </div>
-            );
-          })}
         </div>
       </div>
     </section>
