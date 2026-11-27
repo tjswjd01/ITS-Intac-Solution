@@ -1,39 +1,36 @@
 "use client";
 
-import {
-  ChartNoAxesColumnIncreasing,
-  RefreshCw,
-  ShieldCheck,
-  type LucideIcon,
-} from "lucide-react";
 import { motion, type Variants, useInView, useReducedMotion } from "framer-motion";
 import { useRef } from "react";
 
 import { Eyebrow } from "@/components/site/primitives";
 
-const principles: {
-  number: string;
-  title: string;
-  description: string;
-  Icon: LucideIcon;
-}[] = [
+// Approved copy. Four principles, in this order, with the wording signed off by
+// the owner on 2026-11-26; do not paraphrase.
+const principles: { number: string; title: string; description: string }[] = [
   {
     number: "01",
     title: "Accountability",
-    description: "Taking ownership of our responsibilities, from hiring through daily operations.",
-    Icon: ShieldCheck,
+    description:
+      "Taking ownership, not just providing support. We establish clear responsibilities, maintain transparent communication, and follow through on our commitments.",
   },
   {
     number: "02",
-    title: "Measurable Performance",
-    description: "Using clear KPIs to monitor quality, workforce, and operational results.",
-    Icon: ChartNoAxesColumnIncreasing,
+    title: "Hands-On Execution",
+    description:
+      "Turning plans into operational results. Our teams work directly with people, processes, and operations to deliver practical solutions that meet real business needs.",
   },
   {
     number: "03",
+    title: "Measurable Performance",
+    description:
+      "Managing with data and clear standards. We use defined performance measures, operational visibility, and structured reporting to monitor progress and support informed decisions.",
+  },
+  {
+    number: "04",
     title: "Continuous Improvement",
-    description: "Identifying issues early and refining how work gets done.",
-    Icon: RefreshCw,
+    description:
+      "Improving the way work gets done. We identify operational challenges, refine processes, and apply our practical expertise and technology to support better performance over time.",
   },
 ];
 
@@ -48,23 +45,12 @@ const revealVariants: Variants = {
 
 const sectionVariants: Variants = {
   hidden: {},
-  visible: {
-    transition: { staggerChildren: 0.14 },
-  },
+  visible: { transition: { staggerChildren: 0.12 } },
 };
 
-const contentVariants: Variants = {
+const listVariants: Variants = {
   hidden: {},
-  visible: {
-    transition: { staggerChildren: 0.12 },
-  },
-};
-
-const cardsVariants: Variants = {
-  hidden: {},
-  visible: {
-    transition: { delayChildren: 0.72, staggerChildren: 0.12 },
-  },
+  visible: { transition: { delayChildren: 0.28, staggerChildren: 0.1 } },
 };
 
 export default function OurCommitment() {
@@ -78,72 +64,70 @@ export default function OurCommitment() {
       ref={sectionRef}
       id="our-commitment"
       aria-labelledby="commitment-heading"
-      className="bg-[#F5F6F8] px-5 py-16 sm:py-14 md:py-18"
+      className="bg-[#F5F6F8] py-14 md:py-18 lg:py-20"
     >
       <motion.div
-        className="mx-auto max-w-[1160px]"
+        className="layout-container"
         initial={prefersReducedMotion ? "visible" : "hidden"}
         animate={shouldShow ? "visible" : "hidden"}
         variants={sectionVariants}
       >
-        <motion.div
-          variants={contentVariants}
-          className="mx-auto max-w-[960px] text-center"
-        >
-          <motion.div variants={revealVariants}>
-            <Eyebrow index={3} className="justify-center">
-              Our Commitment
-            </Eyebrow>
-          </motion.div>
+        {/* Two columns on desktop: the statement on the left, the principles on
+            the right. The left side stays deliberately open — no photograph,
+            no substitute graphic. */}
+        <div className="grid gap-10 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.15fr)] lg:gap-16 xl:gap-20">
+          <div className="lg:pt-1">
+            <motion.div variants={revealVariants} className="flex items-center gap-5">
+              <Eyebrow index={3}>Our Commitment</Eyebrow>
+              <span aria-hidden className="h-px flex-1 bg-its-line" />
+            </motion.div>
 
-          <motion.h2
-            id="commitment-heading"
-            variants={revealVariants}
-            className="mt-5 text-[clamp(2rem,4vw,2.75rem)] font-semibold leading-[1.15] tracking-[-0.035em] text-[#13243F]"
-          >
-            Different Services.{" "}
-            <span className="text-[#2B5FB4]">One Standard of Excellence.</span>
-          </motion.h2>
-
-          <motion.p
-            variants={revealVariants}
-            className="mx-auto mt-5 max-w-[780px] text-[15px] leading-[1.8] text-[#8A94A3] md:text-[16px]"
-          >
-            Whether managing people, improving processes, or operating a production floor, ITS applies
-            the same commitment to accountability, measurable performance, and continuous
-            improvement.
-          </motion.p>
-        </motion.div>
-
-        <motion.div
-          variants={cardsVariants}
-          className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 sm:gap-5 lg:mt-12 lg:grid-cols-3"
-        >
-          {principles.map(({ number, title, description, Icon }) => (
-            <motion.article
-              key={number}
+            <motion.h2
+              id="commitment-heading"
               variants={revealVariants}
-              className="min-h-[210px] rounded-[20px] border border-[#E0E4E9] bg-white p-6 md:min-h-[225px] md:p-7"
+              className="mt-7 text-[clamp(2rem,3.6vw,2.75rem)] font-semibold leading-[1.1] tracking-[-0.035em] text-its-navy"
             >
-              <div className="flex items-start justify-between">
-                <Icon
-                  size={27}
-                  strokeWidth={1.5}
-                  className="text-[#8A94A3]"
-                  aria-hidden="true"
-                />
-                <span className="text-[13px] font-semibold tabular-nums text-[#2B5FB4]">
+              Built on Expertise.
+              <br />
+              <span className="text-its-accent">Driven by Execution.</span>
+            </motion.h2>
+
+            <motion.p
+              variants={revealVariants}
+              className="mt-6 max-w-[460px] text-[15.5px] leading-[1.8] text-its-slate-ink md:text-[16px]"
+            >
+              Across workforce solutions, managed operations, recruiting, and engineering, ITS
+              brings the same commitment to every engagement: clear accountability, hands-on
+              execution, measurable performance, and continuous improvement.
+            </motion.p>
+          </div>
+
+          <motion.ol variants={listVariants} className="lg:pt-2">
+            {principles.map(({ number, title, description }) => (
+              <motion.li
+                key={number}
+                variants={revealVariants}
+                className="grid grid-cols-[auto_minmax(0,1fr)] items-start gap-5 border-t border-its-line py-5 first:border-t-0 first:pt-0 sm:gap-7 md:py-6"
+              >
+                <span
+                  aria-hidden
+                  className="flex h-[66px] w-[66px] items-center justify-center rounded-[18px] bg-white/70 text-[26px] font-semibold tabular-nums tracking-[-0.04em] text-its-accent md:h-[76px] md:w-[76px] md:text-[31px]"
+                >
                   {number}
                 </span>
-              </div>
 
-              <h3 className="mt-8 text-[18px] font-semibold leading-[1.3] text-[#13243F]">
-                {title}
-              </h3>
-              <p className="mt-3 text-[14px] leading-[1.7] text-[#8A94A3]">{description}</p>
-            </motion.article>
-          ))}
-        </motion.div>
+                <div className="border-l border-its-line pl-5 sm:pl-7">
+                  <h3 className="text-[18px] font-semibold leading-[1.25] tracking-[-0.02em] text-its-navy md:text-[20px]">
+                    {title}
+                  </h3>
+                  <p className="mt-2 text-[14.5px] leading-[1.65] text-its-slate-ink md:text-[15px]">
+                    {description}
+                  </p>
+                </div>
+              </motion.li>
+            ))}
+          </motion.ol>
+        </div>
       </motion.div>
     </section>
   );

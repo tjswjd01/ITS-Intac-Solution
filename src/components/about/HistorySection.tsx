@@ -11,6 +11,18 @@ import { cn } from "@/lib/utils";
 /** Height of the strip that holds each dot; the line runs through its middle. */
 const CONNECTOR_H = 40;
 
+/**
+ * Desktop photo height per milestone, in px, left to right; 0 means the
+ * milestone shows no photo.
+ *
+ * Every block sits on the same baseline and grows upward, so the photo is what
+ * decides how high a milestone reaches. Stepping the heights up across the row
+ * makes the top edge climb from 2015 to today while every description keeps its
+ * shared starting line — no text is floated off the baseline. The phone and
+ * tablet list ignores this and uses one height for all photos.
+ */
+const PHOTO_H = [0, 0, 0, 76, 184, 164, 212];
+
 const allItems = [...journeyTop, ...journeyBottom];
 
 const containerVariants: Variants = {
@@ -120,13 +132,13 @@ function TimelineRow({ items }: { items: Milestone[] }) {
         aria-hidden
       />
 
-      {items.map((item) => (
+      {items.map((item, index) => (
         <motion.li
           key={item.year}
           className="relative flex min-w-0 flex-col items-center justify-end"
           variants={itemVariants}
         >
-          <TimelineContent item={item} align="center" />
+          <TimelineContent item={item} align="center" imageHeight={PHOTO_H[index]} />
           <TimelineConnector current={item.current} />
         </motion.li>
       ))}
@@ -148,7 +160,15 @@ function TimelineConnector({ current }: { current?: boolean }) {
   );
 }
 
-function TimelineContent({ item, align }: { item: Milestone; align: "center" | "left" }) {
+function TimelineContent({
+  item,
+  align,
+  imageHeight = 120,
+}: {
+  item: Milestone;
+  align: "center" | "left";
+  imageHeight?: number;
+}) {
   const centered = align === "center";
 
   const text = (
@@ -183,7 +203,7 @@ function TimelineContent({ item, align }: { item: Milestone; align: "center" | "
         centered && "max-w-[300px] text-center",
       )}
     >
-      <div className="relative h-[120px] w-full bg-its-dusty-soft">
+      <div className="relative w-full bg-its-dusty-soft" style={{ height: imageHeight }}>
         <Image
           src={item.image}
           alt={item.imageAlt ?? ""}
