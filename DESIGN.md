@@ -128,8 +128,10 @@ must never overflow horizontally.
 - `Eyebrow`: accent label, optional index number and trailing rule.
 - `StatementBand`: navy band, one sentence, key phrase in `#9CBDF0`.
 - `IconTile`, `SectionTitle`, `PageHero`, `CtaBanner`.
-- `ScopeTable` and `ScopeSplit` both read `src/content/scope.ts`, so the
-  engagement models can never drift between pages.
+- `ScopeTable` and `ScopeRail` both read `src/content/scope.ts`, so the
+  engagement models can never drift between pages. `ScopeRail` draws one
+  model as two panels — what ITS manages, what the client directs — with a
+  hairline rail through each and the handover marked where they meet.
 - Header: floating white pill; `NavDropdown` for Solutions and Resources.
 - Cards: white or off-white, 1px border, no heavy shadow, icon in a small
   tinted tile (icon 18 to 24px, stroke 1.4 to 1.6).

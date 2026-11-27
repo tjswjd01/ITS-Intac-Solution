@@ -1,21 +1,35 @@
 import type { Metadata } from "next";
 
 import Header from "@/components/Header";
-import ScopeSplit from "@/components/site/ScopeSplit";
-import CompaniesWeSupport from "@/components/services/workforce-solutions/CompaniesWeSupport";
-import IndustrySupportAreas from "@/components/services/workforce-solutions/IndustrySupportAreas";
-import IssuePreventionVisibility from "@/components/services/workforce-solutions/IssuePreventionVisibility";
-import WorkforceAdvantage from "@/components/services/workforce-solutions/WorkforceAdvantage";
+import ScopeRail from "@/components/site/ScopeRail";
 import WorkforceCTA from "@/components/services/workforce-solutions/WorkforceCTA";
+import WorkforceCaseTeaser from "@/components/services/workforce-solutions/WorkforceCaseTeaser";
+import WorkforceLifecycle from "@/components/services/workforce-solutions/WorkforceLifecycle";
+import WorkforceNemo from "@/components/services/workforce-solutions/WorkforceNemo";
+import WorkforceOngoingSupport from "@/components/services/workforce-solutions/WorkforceOngoingSupport";
+import WorkforceRoles from "@/components/services/workforce-solutions/WorkforceRoles";
 import WorkforceSolutionsHero from "@/components/services/workforce-solutions/WorkforceSolutionsHero";
 
+import { responsibility } from "@/content/workforceSolutions";
+
 export const metadata: Metadata = {
-  title: "Staffing & Workforce Management | We Find the People. We Manage the Work.",
+  title: "Staffing & Workforce Management | We Manage the Workforce. You Direct the Work.",
   description:
-    "ITS is the employer of record: we recruit, employ and administer the workforce and report on it, while your team keeps the process and the work direction set by the contract.",
+    "ITS recruits, employs and administers the workforce behind your team — technicians, QA and test staff, corporate professionals, engineers, packaging and warehouse personnel — from onboarding and payroll to attendance, employee support and reporting.",
   alternates: { canonical: "/services/workforce-solutions" },
 };
 
+/**
+ * Nov 2026: rebuilt below the hero on the owner's revision document. The
+ * hero is untouched.
+ *
+ * What went: a six-card "Workforce Advantage" grid of adjectives, an
+ * "Issue Prevention" section whose four cells each read "Screenshot
+ * placeholder", an eight-item industry list that repeated the roles, and a
+ * logo cloud of unnamed placeholder clients. What replaced them is the
+ * employment lifecycle, the division of responsibility, the role directory,
+ * ongoing support, NEMO and the warehouse case.
+ */
 export default function WorkforceSolutionsPage() {
   return (
     <main className="page-shell bg-white">
@@ -23,21 +37,25 @@ export default function WorkforceSolutionsPage() {
 
       <WorkforceSolutionsHero />
 
-      <ScopeSplit
+      <WorkforceLifecycle />
+
+      <ScopeRail
         modelKey="staffing"
-        index={1}
-        eyebrow="What We Take On"
-        title="We Employ the Workforce. You Keep the Work."
-        copy="Under Staffing, ITS is the employer of record and carries everything that comes with employing people — payroll, benefits, attendance, replacements, employee issues and workforce reporting. Your team directs the daily work and stays responsible for the operational result."
+        index={2}
+        eyebrow={responsibility.eyebrow}
+        title={responsibility.title}
+        copy={responsibility.copy}
+        className="bg-its-offwhite py-14 md:py-18"
+        footnote={responsibility.footnote}
       />
 
-      <WorkforceAdvantage />
+      <WorkforceRoles />
 
-      <IssuePreventionVisibility />
+      <WorkforceOngoingSupport />
 
-      <IndustrySupportAreas />
+      <WorkforceNemo />
 
-      <CompaniesWeSupport />
+      <WorkforceCaseTeaser />
 
       <WorkforceCTA />
     </main>
