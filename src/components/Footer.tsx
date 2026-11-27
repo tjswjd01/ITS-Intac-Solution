@@ -77,22 +77,7 @@ export default function Footer() {
       />
 
       <div className="layout-container py-12 sm:py-14 md:py-16">
-        <div className="flex flex-col items-start gap-7 border-b border-white/[0.12] pb-10 md:flex-row md:items-center md:justify-between md:gap-14 md:pb-12">
-          <p className="max-w-[680px] text-[clamp(1.35rem,2.4vw,1.7rem)] font-semibold leading-[1.3] tracking-[-0.025em] text-white">
-            Workforce, operations and the engineering behind them — carried by one partner.
-          </p>
-          <Link
-            href="/contact"
-            className="inline-flex min-h-[52px] shrink-0 items-center gap-2.5 rounded-full bg-white px-7 text-[15px] font-semibold text-[#1A2838] transition-colors duration-200 hover:bg-[#E8EDF1] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-          >
-            Get in Touch
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden="true">
-              <path d="M7 17 17 7M9 7h8v8" />
-            </svg>
-          </Link>
-        </div>
-
-        <div className="mt-12 flex flex-col gap-10 sm:grid sm:grid-cols-2 sm:gap-12 lg:grid lg:grid-cols-[minmax(0,1.35fr)_repeat(3,minmax(0,1fr))] lg:gap-0">
+        <div className="flex flex-col gap-10 sm:grid sm:grid-cols-2 sm:gap-12 lg:grid lg:grid-cols-[minmax(0,1.35fr)_repeat(3,minmax(0,1fr))] lg:gap-0">
           <div className="max-w-md lg:pr-12">
             <Link href="/" className="inline-block">
               <Image
@@ -139,12 +124,12 @@ export default function Footer() {
             starts visible and is gone before the baseline. No blur. */}
         <div
           aria-hidden="true"
-          className="home-footer-wordmark pointer-events-none relative mt-10 h-[86px] select-none overflow-hidden sm:h-[116px] md:mt-12 md:h-[168px]"
+          className="home-footer-wordmark pointer-events-none relative mt-10 h-[86px] select-none overflow-hidden [container-type:inline-size] sm:h-[116px] md:mt-12 md:h-[168px]"
         >
           <span
             className="absolute inset-x-0 bottom-[-0.06em] block whitespace-nowrap bg-clip-text text-center font-bold leading-[0.9] tracking-[-0.045em] text-transparent"
             style={{
-              fontSize: "clamp(38px, 11.6vw, 184px)",
+              fontSize: "clamp(34px, 11.9cqw, 184px)",
               backgroundImage:
                 "linear-gradient(104deg, transparent 14%, rgba(244,249,255,0.30) 34%, rgba(255,255,255,0.40) 44%, rgba(214,228,245,0.16) 55%, transparent 72%), " +
                 "linear-gradient(to bottom, rgba(226,234,244,0.42) 0%, rgba(196,209,226,0.24) 26%, rgba(163,179,201,0.10) 48%, rgba(140,156,177,0.03) 62%, rgba(140,156,177,0) 74%)",
