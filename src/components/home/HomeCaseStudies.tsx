@@ -71,7 +71,7 @@ export default function HomeCaseStudies() {
                   </ul>
                   {item.note ? <p className={styles.note}>{item.note}</p> : null}
                 </div>
-                <Link href="#contact" className={styles.cta}>
+                <Link href={item.href ?? "/case-studies"} className={styles.cta}>
                   View Case Study <ArrowUpRight aria-hidden="true" size={17} />
                 </Link>
               </article>

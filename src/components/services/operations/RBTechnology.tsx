@@ -1,67 +1,55 @@
 import ImageSurface from "@/components/ui/ImageSurface";
 import OperationsSectionHeader from "./OperationsSectionHeader";
 
+/**
+ * Five capabilities, one real video.
+ *
+ * Every card used to carry a VIDEO badge, a play button and a grey
+ * placeholder still, which promised five clips that do not exist. ITS has one
+ * usable clip of its equipment running, so one card plays it and the rest
+ * carry photographs of the line with no play affordance.
+ *
+ * TODO(owner): confirm which machine each photograph shows so the captions
+ * can name it; add a clip to a card only when real footage exists.
+ */
 const technologies = [
   {
     title: "AMR Moving Robot",
     description:
-      "Autonomous material movement across refurbishment workstations and staging areas.",
-    mediaLabel: "VIDEO",
-    image: "/images/placeholder-photo.svg",
+      "Autonomous material movement between applicable workstations and staging areas.",
+    image: "/images/IMG_E8917.JPG",
     size: "large",
   },
   {
     title: "Auto Screw Machine",
     description:
-      "Automated fastening support for consistent assembly and repair throughput.",
-    mediaLabel: "VIDEO",
-    image: "/images/placeholder-photo.svg",
+      "Automated screw handling to support device disassembly or assembly.",
+    video: "/videos/its-refurbishment-equipment.mp4",
+    image: "/images/IMG_E8913.JPG",
     size: "large",
   },
   {
     title: "RF Test System",
     description:
-      "Radio frequency validation for connectivity, signal integrity, and device performance.",
-    mediaLabel: "VIDEO",
-    image: "/images/placeholder-photo.svg",
+      "Radio-frequency testing for connectivity, signal integrity, and device performance.",
+    image: "/images/IMG_E8937.JPG",
     size: "small",
   },
   {
     title: "Waterproof Test System",
     description:
-      "Water resistance testing to ensure device durability and reliability.",
-    mediaLabel: "VIDEO",
-    image: "/images/placeholder-photo.svg",
+      "Water-resistance verification as required by device specifications and workflow.",
+    image: "/images/IMG_E8943.JPG",
     size: "small",
   },
   {
     title: "Functional QA System",
     description:
-      "Automated quality verification for key functions and device performance.",
-    mediaLabel: "VIDEO",
-    image: "/images/placeholder-photo.svg",
+      "Functional testing and validation of key device capabilities.",
+    image: "/images/IMG_E8936.JPG",
     size: "small",
   },
 ] as const;
-
-function PlayBadge({ label }: { label: string }) {
-  return (
-    <div className="absolute left-4 top-4 z-20 inline-flex items-center gap-2 rounded-full border border-white/25 bg-black/35 px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[0.12em] text-white backdrop-blur-md">
-      <span className="flex h-4 w-4 items-center justify-center rounded-full border border-white/40 text-[8px]">
-        ▶
-      </span>
-      {label}
-    </div>
-  );
-}
-
-function PlayButton() {
-  return (
-    <div className="absolute bottom-5 left-5 z-20 flex h-12 w-12 items-center justify-center rounded-full border border-white/35 bg-black/30 text-white shadow-[0_12px_32px_rgba(0,0,0,0.25)] backdrop-blur-md">
-      <span className="ml-0.5 text-[16px]">▶</span>
-    </div>
-  );
-}
 
 function TechnologyCard({
   item,
@@ -69,6 +57,7 @@ function TechnologyCard({
   item: (typeof technologies)[number];
 }) {
   const isLarge = item.size === "large";
+  const hasVideo = "video" in item;
 
   return (
     <article
@@ -77,15 +66,24 @@ function TechnologyCard({
       }`}
     >
       <div className="relative">
-        <ImageSurface
-          src={item.image}
-          alt={item.title}
-          className={`w-full ${isLarge ? "aspect-[16/9]" : "aspect-[16/10]"}`}
-          overlayClassName="bg-[linear-gradient(180deg,rgba(8,15,20,0.06),rgba(8,15,20,0.35))]"
-        />
-
-        <PlayBadge label={item.mediaLabel} />
-        <PlayButton />
+        {hasVideo ? (
+          <video
+            className={`w-full bg-[#0B1626] object-cover ${
+              isLarge ? "aspect-[16/9]" : "aspect-[16/10]"
+            }`}
+            src={item.video}
+            controls
+            preload="metadata"
+            playsInline
+          />
+        ) : (
+          <ImageSurface
+            src={item.image}
+            alt={item.title}
+            className={`w-full ${isLarge ? "aspect-[16/9]" : "aspect-[16/10]"}`}
+            overlayClassName="bg-[linear-gradient(180deg,rgba(8,15,20,0.06),rgba(8,15,20,0.35))]"
+          />
+        )}
       </div>
 
       <div className="p-6">
@@ -106,9 +104,9 @@ export default function RBTechnology() {
     <section className="section-shell border-t border-black/[0.06] bg-[#F5F6F8]">
       <div className="layout-container">
         <OperationsSectionHeader
-          eyebrow="RB Technology"
-          title="Refurbishment technologies and automation that support consistent output."
-          description="ITS invests in equipment, testing systems, and automation tools that improve throughput, reduce variability, and strengthen quality control across refurbishment operations."
+          eyebrow="Refurbishment Technology"
+          title="Technology Built Into the Process."
+          description="Specialized equipment, testing systems, and automation support consistent execution, controlled quality, and efficient material movement within the refurbishment operation."
         />
 
         <div className="mt-12 grid gap-5 lg:grid-cols-6">
@@ -116,6 +114,12 @@ export default function RBTechnology() {
             <TechnologyCard key={item.title} item={item} />
           ))}
         </div>
+
+        <p className="mt-8 max-w-[760px] text-[13px] leading-[1.7] text-[#8A94A3]">
+          ITS designs and builds the refurbishment equipment on this line. The
+          AMR logistics robot is partner equipment. Footage is shown where real
+          footage of the equipment exists.
+        </p>
       </div>
     </section>
   );

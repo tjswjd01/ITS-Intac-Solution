@@ -17,7 +17,11 @@ function rbPctY(y: number) {
   return `${(y / RB_MAP_HEIGHT) * 100}%`;
 }
 
-const PLACEHOLDER_IMAGE = "/images/placeholder-photo.svg";
+// Photographs of the Texas line. No placeholder tiles in a process step.
+// TODO(owner): confirm each photo shows the step it sits under.
+const DISASSEMBLE_PHOTO = "/images/IMG_E8913.JPG";
+const POLISHING_PHOTO = "/images/IMG_E8946.JPG";
+const AUTO_TEST_PHOTO = "/images/IMG_E8936.JPG";
 
 type RBStep = {
   number: string;
@@ -53,59 +57,59 @@ const rbSteps: RBStep[] = [
     number: "04",
     title: "Disassemble",
     bullets: ["Auto Screw Machine"],
-    image: PLACEHOLDER_IMAGE,
+    image: DISASSEMBLE_PHOTO,
   },
   {
     number: "05",
     title: "Harvest",
-    bullets: ["H/W part reuse", "Metal, battery", "FPCB, NFC/MST", "Display reclamation"],
+    bullets: ["H/W part reuse", "Metal and battery", "FPCB, NFC/MST", "Display reclamation"],
   },
   {
     number: "06",
     title: "Repair",
-    bullets: ["3-level repair", "Included soldering"],
+    bullets: ["3-level repair", "Soldering"],
     image: "/images/its-refurbish.png",
   },
   {
     number: "07",
     title: "Assemble",
-    bullets: ["Part managing", "Inventory"],
+    bullets: ["Part management", "Inventory"],
   },
   {
     number: "08",
     title: "Polishing",
     bullets: ["Display polishing", "AF coating", "Surface enhancement"],
-    image: PLACEHOLDER_IMAGE,
+    image: POLISHING_PHOTO,
   },
   {
     number: "09",
     title: "QA Testing",
-    bullets: ["All function test"],
+    bullets: ["All-function test"],
   },
   {
     number: "10",
     title: "Auto Testing",
-    bullets: ["Etching / press", "Water proof", "3G/4G/5G RF test"],
-    image: PLACEHOLDER_IMAGE,
+    bullets: ["Etching / press", "Waterproof", "3G/4G/5G RF test"],
+    image: AUTO_TEST_PHOTO,
   },
   {
     number: "11",
     title: "Final QA",
-    bullets: ["Sampling test", "All function test", "Water proof", "RF test"],
+    bullets: ["Sampling test", "All-function test", "Waterproof", "RF test"],
     image: "/images/its-qa.png",
   },
   {
     number: "12",
     title: "Packing & Shipping",
-    bullets: ["Secure packing, labeling", "AMR Moving Robot", "Outbound & tracking"],
+    bullets: ["Secure packing and labeling", "AMR Moving Robot", "Outbound and tracking"],
   },
 ];
 
 const highlights = [
-  ["3-Level Repair Capability", "Component-level diagnostics and restoration.", Layers3],
-  ["Advanced Testing", "RF, function and performance validation.", Radio],
-  ["Quality Assurance", "Multi-layer QA from grading to final check.", ShieldCheck],
-  ["Smart Automation", "AMR robots and automated equipment.", Bot],
+  ["3-Level Repair", "Component-level diagnostics and restoration.", Layers3],
+  ["Advanced Testing", "RF, functional, and performance validation.", Radio],
+  ["Quality Assurance", "Inspection checkpoints from grading through final QA.", ShieldCheck],
+  ["Applicable Automation", "Specialized equipment and AMR-supported material movement.", Bot],
 ] as const;
 
 function Eyebrow({ children }: { children: ReactNode }) {
@@ -325,13 +329,14 @@ export default function RBProcess() {
             <Eyebrow>Refurbishment Process</Eyebrow>
 
             <h2 className="mt-5 text-[clamp(34px,3vw,52px)] font-semibold leading-[1.05] tracking-[-0.05em]">
-              From Receiving to Shipping
+              From Receiving to Shipping.
             </h2>
 
             <p className="mt-6 text-[16px] leading-[1.75] text-white/60">
-              One standardized flow covers the whole device lifecycle: inbound
-              receiving and grading, diagnostics and repair, quality assurance,
-              and packing for outbound delivery.
+              A standardized twelve-step workflow organizes device intake,
+              grading, testing, repair, inspection, and outbound processing.
+              The controlled sequence helps maintain consistency and
+              accountability across the refurbishment operation.
             </p>
 
             <div className="mt-10 space-y-4">
@@ -372,8 +377,9 @@ export default function RBProcess() {
         </div>
 
         <div className="mt-10 rounded-[18px] border border-white/10 bg-white/[0.04] px-6 py-4 text-center text-[13px] text-white/60">
-          Every device goes through the same twelve steps, so quality and
-          turnaround stay consistent at volume.
+          The sequence describes the full workflow. Repair, harvest and
+          polishing routes depend on the condition found at grading, so not
+          every device passes through every optional step.
         </div>
       </div>
     </section>

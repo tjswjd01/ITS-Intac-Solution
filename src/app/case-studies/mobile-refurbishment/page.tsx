@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 
 import Header from "@/components/Header";
 import CaseStudyHero from "@/components/case-studies/CaseStudyHero";
+import MoreCases from "@/components/case-studies/MoreCases";
 import MobileRefurbishmentIntro from "@/components/services/operations/MobileRefurbishmentIntro";
-import PackagingOperationalSupportIntro from "@/components/services/operations/PackagingOperationalSupportIntro";
 import QualityAssuranceIntro from "@/components/services/operations/QualityAssuranceIntro";
 import RBKPI from "@/components/services/operations/RBKPI";
 import RBProcess from "@/components/services/operations/RBProcess";
@@ -19,6 +19,10 @@ export const metadata: Metadata = {
 
 // Nov 2026: the operating detail that used to sit on /services/operations.
 // Here it is a proof point for Managed Operations, not the company identity.
+//
+// The Packaging & Operational Support block was removed rather than restyled:
+// it repeated the staffing pitch at the foot of a refurbishment case, and
+// packing belongs to the workflow above as step 12.
 export default function MobileRefurbishmentCaseStudy() {
   return (
     <main className="page-shell">
@@ -30,11 +34,12 @@ export default function MobileRefurbishmentCaseStudy() {
       <RBTechnology />
       <RBKPI />
       <QualityAssuranceIntro />
-      <PackagingOperationalSupportIntro />
+
+      <MoreCases currentSlug="mobile-refurbishment" />
 
       <CtaBanner
-        title="Want this run for your operation?"
-        copy="The same model applies to logistics, production and QA floors. Tell us the function and the measures that matter."
+        title="Want This Model Applied to Your Operation?"
+        copy="Tell us about the function, volume, quality standards, and performance measures that matter to your business. ITS can discuss an appropriate management scope and operating approach."
         label="Discuss Your Operation"
       />
     </main>

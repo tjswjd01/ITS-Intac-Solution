@@ -3,49 +3,49 @@
 import { motion } from "framer-motion";
 import {
   Bot,
+  GaugeCircle,
   Layers3,
-  LayoutDashboard,
-  PackageCheck,
   Radio,
+  ShieldCheck,
   Users,
 } from "lucide-react";
 
 const keyAdvantages = [
   {
-    title: "Flexible Workforce Scaling",
+    title: "Workforce & Onsite Management",
     description:
-      "Rapid workforce expansion and adjustment based on volume fluctuations.",
+      "Technical workforce staffing, employment administration, shift coordination, and onsite supervision.",
     icon: Users,
   },
   {
-    title: "Advanced RF Testing",
+    title: "Advanced Diagnostics & Repair",
     description:
-      "Comprehensive device validation including function, signal, and performance testing.",
+      "Device diagnostics, RF validation, functional testing, and 3-level repair capability.",
     icon: Radio,
   },
   {
-    title: "3-Level Repair Capability",
+    title: "Standardized Production Workflow",
     description:
-      "Component-level diagnostics and restoration performed by experienced technicians.",
+      "Defined procedures from intake and grading through repair, QA, packing, and shipping.",
     icon: Layers3,
   },
   {
-    title: "NEMO Workforce Platform",
+    title: "Quality & Traceability",
     description:
-      "Real-time visibility into productivity, attendance, and operational performance.",
-    icon: LayoutDashboard,
+      "Inspection checkpoints, validation records, defect monitoring, and corrective-action processes.",
+    icon: ShieldCheck,
   },
   {
-    title: "Automation Ready Operations",
+    title: "Equipment & Automation",
     description:
-      "AMR integration and scalable workflow automation for higher efficiency.",
+      "Applicable testing systems, automated screw machines, specialized equipment, and AMR material movement where deployed.",
     icon: Bot,
   },
   {
-    title: "End-to-End Fulfillment",
+    title: "Performance Management",
     description:
-      "From receiving and refurbishment through packaging and outbound logistics.",
-    icon: PackageCheck,
+      "Monitoring and reporting against customer-defined quality, productivity, and turnaround requirements.",
+    icon: GaugeCircle,
   },
 ] as const;
 
@@ -129,23 +129,23 @@ export default function MobileRefurbishmentIntro() {
           <div>
             <p className="flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.22em] text-its-accent-ink">
               <span className="h-2 w-2 rounded-full bg-its-accent" aria-hidden />
-              Mobile Refurbishment
+              Operational Scope
             </p>
 
             <h2 className="mt-5 max-w-[720px] text-[clamp(32px,3.2vw,52px)] font-medium leading-[1.05] tracking-[-0.04em] text-[#13243F]">
-              Mobile Refurbishment Services
+              One Defined Operation. Managed Across Every Function.
             </h2>
 
             <p className="mt-6 max-w-[680px] text-[17px] leading-[1.75] text-[#566173]">
-              ITS delivers end-to-end refurbishment operations from receiving
-              and grading through testing, repair, quality assurance, packing,
-              and shipment.
+              ITS coordinates the people, processes, equipment, quality
+              controls, and reporting required to execute the refurbishment
+              workflow within the agreed operating scope.
             </p>
 
             <p className="mt-4 max-w-[680px] text-[17px] leading-[1.75] text-[#566173]">
-              Advanced testing technology, standardized workflows, and workforce
-              coordination help ensure consistent quality, operational
-              efficiency, and scalable execution.
+              Workforce scaling is part of that scope rather than a separate
+              service: the staffing plan follows the volume the operation is
+              contracted to run.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-2.5">

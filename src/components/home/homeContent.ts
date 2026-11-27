@@ -271,6 +271,7 @@ export const caseStudies = {
     {
       tags: ["Managed Operations", "Refurbishment"],
       title: "Samsung Refurbishment Operation",
+      href: "/case-studies/mobile-refurbishment",
       summary: "Workforce supervision, device-processing support, and floor coordination for a refurbishment operation.",
       description: "ITS supports day-to-day workforce coordination, floor execution, and operational visibility for refurbishment environments with production-sensitive workflows.",
       image: "/images/its-hhp.png",
@@ -281,6 +282,7 @@ export const caseStudies = {
     {
       tags: ["Workforce Management", "Logistics / Warehouse"],
       title: "Pantos Warehouse Operation",
+      href: "/case-studies/warehouse-operations",
       summary: "Warehouse staffing, shift coordination, and operational support across logistics functions.",
       description: "ITS helps support warehouse operations with workforce deployment, onsite coordination, and operational responsiveness across daily logistics activity.",
       image: "/images/who-warehouse.jpeg",
@@ -290,6 +292,7 @@ export const caseStudies = {
     {
       tags: ["Direct Placement", "Bilingual Recruiting"],
       title: "Direct Placement Performance",
+      href: "/case-studies",
       summary: "Specialized recruiting support for professional, technical, and Korean-English bilingual roles.",
       description: "ITS supports direct hire recruiting for technical, professional, and bilingual talent needs, helping clients secure long-term team members for business-critical roles.",
       image: "/images/who-team.jpeg",
@@ -299,6 +302,7 @@ export const caseStudies = {
     {
       tags: ["Staffing & Workforce Management", "Site Support"],
       title: "Integrated Workforce & Site Support",
+      href: "/case-studies/nemo-workforce-system",
       summary: "Onsite workforce coordination and operational support for launch, ramp-up, and daily execution.",
       description: "ITS provides workforce coordination and site-level operational support to help clients stabilize execution, manage daily floor activity, and scale with confidence.",
       image: "/images/its-2022.png",

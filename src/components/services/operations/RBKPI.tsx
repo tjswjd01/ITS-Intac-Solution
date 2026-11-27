@@ -10,35 +10,35 @@ const metricCards = [
     value: "0.0003%",
     label: "Defect Rate",
     description:
-      "Maintaining exceptional quality standards through inspection, testing, and controlled refurbishment processes.",
+      "Measured under the inspection and reporting method agreed with the customer, and reviewed with them on the agreed cadence.",
   },
   {
     type: "icon",
     icon: BadgeCheck,
     label: "First Pass Yield",
     description:
-      "Devices completing workflow without rework on initial pass.",
+      "Share of devices passing the relevant process without rework on the first pass.",
   },
   {
     type: "chart",
     icon: Activity,
     label: "Functional Pass Rate",
     description:
-      "Devices meeting functional testing and validation standards.",
+      "Devices meeting required functional and RF testing standards.",
   },
   {
     type: "wideChart",
     icon: Timer,
     label: "Turnaround Time",
     description:
-      "Cycle time from intake through outbound processing.",
+      "Processing time from a defined intake event to outbound completion.",
   },
   {
     type: "widePeople",
     icon: ShieldCheck,
     label: "Quality Score",
     description:
-      "Composite quality performance across inspection checkpoints and return benchmarks.",
+      "Customer-defined composite or audit quality indicators, where used.",
   },
 ] as const;
 
@@ -205,9 +205,9 @@ export default function RBKPI() {
     <section className="section-shell border-t border-black/[0.06] bg-white">
       <div className="layout-container">
         <OperationsSectionHeader
-          eyebrow="RB KPI"
-          title="Metrics tracked across device refurbishment programs."
-          description="ITS monitors defect rate, turnaround time, pass rates, recovery performance, and quality indicators to support transparent reporting and continuous improvement."
+          eyebrow="Customer-Defined KPIs"
+          title="Measured Against the Standards That Matter."
+          description="ITS monitors refurbishment quality, first-pass performance, throughput, and turnaround against the metrics and reporting cadence agreed with each customer. Performance reviews help identify exceptions, guide corrective actions, and support continuous improvement."
         />
 
         <div className="mt-12 grid grid-cols-1 gap-5 sm:grid-cols-6">
@@ -216,7 +216,30 @@ export default function RBKPI() {
           ))}
         </div>
 
-        {/* From the deck's proven-operations slide. TODO(owner): edit. */}
+        <div className="mt-10 grid gap-6 rounded-[24px] border border-black/10 bg-[#F5F6F8] px-7 py-6 lg:grid-cols-[minmax(0,0.75fr)_minmax(0,1.25fr)] lg:items-center lg:gap-10">
+          <div>
+            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-its-accent-ink">
+              KPI operating loop
+            </p>
+            <p className="mt-3 text-[18px] font-semibold tracking-[-0.03em] text-[#13243F]">
+              Measure → Review → Correct → Improve
+            </p>
+          </div>
+          <div>
+            <p className="text-[14px] leading-[1.7] text-[#566173]">
+              Reported where operational records support them: daily throughput
+              against the agreed plan, rework rate, on-time delivery, recovery
+              or yield rate under a defined grading standard, and productivity
+              per direct labor hour.
+            </p>
+            <p className="mt-3 text-[13px] leading-[1.7] text-[#8A94A3]">
+              Measures, targets and reporting cadence are set per contract.
+              Figures other than the defect rate above are reported to the
+              customer rather than published here.
+            </p>
+          </div>
+        </div>
+
         <StatementBand className="mt-10" highlight="managed as one operation.">
           People, process, materials, quality, delivery and KPIs,
         </StatementBand>

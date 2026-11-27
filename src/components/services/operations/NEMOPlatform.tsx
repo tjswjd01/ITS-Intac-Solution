@@ -29,7 +29,7 @@ const icons = {
 } as const;
 
 /** Where the system panel sends a curious reader. */
-const SYSTEM_TILE_HREF = "/case-studies/mobile-refurbishment";
+const SYSTEM_TILE_HREF = "/case-studies/nemo-workforce-system";
 
 export default function NEMOPlatform() {
   const [first, ...rest] = nemo.items;
@@ -81,7 +81,7 @@ export default function NEMOPlatform() {
                       {first.description}
                     </p>
                     <p className="mt-5 text-[13px] font-semibold text-white">
-                      See it inside the refurbishment operation
+                      See how NEMO runs across our sites
                       <span
                         aria-hidden
                         className="ml-1 inline-block transition-transform group-hover:translate-x-0.5"

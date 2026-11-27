@@ -52,7 +52,7 @@ const industryItems: NavDropdownItem[] = [
   {
     label: "Case Studies",
     subtext: "How ITS runs real operations, and what came of it.",
-    href: "/case-studies/mobile-refurbishment",
+    href: "/case-studies",
     icon: Newspaper,
   },
 ];

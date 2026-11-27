@@ -5,6 +5,7 @@ import { coreServices } from "@/content/services";
 const companyLinks = [
   { label: "About Us", href: "/about" },
   { label: "Industries", href: "/industries" },
+  { label: "Case Studies", href: "/case-studies" },
   { label: "Insights", href: "/insights" },
   { label: "Careers", href: "/careers" },
 ];
