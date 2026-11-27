@@ -5,9 +5,11 @@
  * Business accuracy rules for this page:
  * - Direct Placement: ITS manages recruiting, sourcing, screening, candidate
  *   presentation and hiring coordination. The client employs the candidate.
- * - Staffing: ITS is the employer of record and handles applicable employment
- *   administration. Day-to-day work direction depends on the assignment and
- *   contract. Never describe Staffing as ITS-managed operations.
+ * - Staffing: ITS is the employer of record and carries the whole workforce —
+ *   employment, payroll, benefits, attendance, replacements, employee issues
+ *   and workforce reporting. The client directs the daily work and stays
+ *   responsible for operational performance. Never describe Staffing as
+ *   ITS-managed operations.
  * - Managed Operations: ITS may manage the wider function (workforce,
  *   supervisors, processes, systems, KPIs) depending on the agreed scope.
  * - No metrics, testimonials, client logos or guarantees.
@@ -95,7 +97,7 @@ export const hiringModel: {
         key: "staffing",
         title: "Staffing & Workforce Management",
         description:
-          "ITS is the employer of record and handles applicable employment administration. Day-to-day work direction depends on the assignment and contract.",
+          "ITS is the employer of record and carries the workforce: payroll, benefits, attendance, replacements and employee issues. Your team directs the daily work.",
         href: "/services/workforce-solutions",
         linkLabel: "Staffing & Workforce Management",
       },
@@ -163,7 +165,7 @@ export const comparison = {
       key: "manages",
       label: "Directs daily work",
       directHire: { who: "Your company", note: "Your employee, your management." },
-      staffing: { who: "Varies", note: "Depends on the assignment and contract." },
+      staffing: { who: "Your company", note: "ITS manages the people; your team directs the work." },
     },
   ] satisfies { key: string; label: string; directHire: ComparisonCell; staffing: ComparisonCell }[],
   note: {

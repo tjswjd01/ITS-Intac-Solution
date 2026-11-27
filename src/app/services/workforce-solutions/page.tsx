@@ -28,7 +28,7 @@ export default function WorkforceSolutionsPage() {
         index={1}
         eyebrow="What We Take On"
         title="We Employ the Workforce. You Keep the Work."
-        copy="Under Staffing, ITS is the employer of record and carries everything that comes with employing people. Your team keeps the process and the output. Day-to-day work direction depends on the assignment and contract."
+        copy="Under Staffing, ITS is the employer of record and carries everything that comes with employing people — payroll, benefits, attendance, replacements, employee issues and workforce reporting. Your team directs the daily work and stays responsible for the operational result."
       />
 
       <WorkforceAdvantage />

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowRight, Check, Minus } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
 
 import {
   ownerLabel,
@@ -13,9 +13,9 @@ import { Eyebrow, SectionTitle, navyButtonClassName } from "./primitives";
 
 const cellTone: Record<Owner, string> = {
   its: "bg-its-navy text-white",
-  shared: "bg-its-accent-soft text-its-accent-ink",
+  "its-support": "bg-[#26405F] text-white",
+  "its-when-employer": "bg-[#26405F] text-white",
   client: "bg-white text-its-slate-ink ring-1 ring-inset ring-its-line",
-  "n/a": "bg-transparent text-its-slate",
 };
 
 function Cell({ owner }: { owner: Owner }) {
@@ -24,8 +24,7 @@ function Cell({ owner }: { owner: Owner }) {
       className={`inline-flex min-h-8 w-full items-center justify-center gap-1.5 rounded-lg px-2 py-1.5 text-[13px] font-medium ${cellTone[owner]}`}
     >
       {owner === "its" ? <Check className="h-3.5 w-3.5" strokeWidth={2.4} aria-hidden /> : null}
-      {owner === "n/a" ? <Minus className="h-3.5 w-3.5" aria-hidden /> : null}
-      {owner === "n/a" ? <span className="sr-only">Not applicable</span> : ownerLabel[owner]}
+      {ownerLabel[owner]}
     </span>
   );
 }

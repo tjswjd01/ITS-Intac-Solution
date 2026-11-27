@@ -3,27 +3,54 @@
  *
  * This is the site's spine. It shows where the client's responsibility ends
  * and ITS's begins, which is what "total workforce and operations
- * management" means in practice. The three models are the same ones named on
- * the Direct Placement page, so the two must stay in step.
+ * management" means in practice.
  *
- * Business accuracy rules (owner brief):
- * - Direct Placement: ITS runs the search; the client employs the hire.
- * - Staffing: ITS is the employer of record. Day-to-day work direction
- *   depends on the assignment and contract, so supervision is "shared".
- * - Managed Operations: ITS may run the wider function within an agreed
- *   scope. Nothing here promises a scope that has not been contracted.
+ * Owner-approved 2026-11-26. The eleven responsibilities and their owners
+ * come from the owner's comparison table; do not soften or re-split them:
+ * - Direct Placement: ITS finds the talent. The client employs and manages.
+ * - Staffing & Workforce Management: ITS carries everything about the people
+ *   — employment, payroll, benefits, attendance, replacements, employee
+ *   issues and workforce reporting. The client directs the daily work and
+ *   stays responsible for operational performance.
+ * - Managed Operations: workforce management plus the contracted operation
+ *   itself and its performance. Where ITS directly employs the workforce it
+ *   also carries payroll, benefits, attendance, replacements and employee
+ *   administration.
+ * The distinction is not only who manages the employees; it is who is
+ * accountable for the operational result.
  */
 
-export type Owner = "its" | "shared" | "client" | "n/a";
+export type Owner = "its" | "its-support" | "its-when-employer" | "client";
+
+export const ownerLabel: Record<Owner, string> = {
+  its: "ITS",
+  "its-support": "ITS supports",
+  "its-when-employer": "ITS, when ITS employs",
+  client: "You",
+};
+
+/** The three stages of responsibility, in the order a client hands them over. */
+export const scopeStages = [
+  { key: "talent", label: "Finding the talent" },
+  { key: "workforce", label: "Managing the workforce" },
+  { key: "operation", label: "Running the operation" },
+] as const;
+
+export type ScopeStageKey = (typeof scopeStages)[number]["key"];
 
 export const scopeAreas = [
-  { key: "recruiting", label: "Recruiting", note: "Sourcing, screening, presentation" },
-  { key: "employment", label: "Employment & Payroll", note: "Employer of record, benefits, tax" },
-  { key: "supervision", label: "On-Site Supervision", note: "Shift leads, scheduling, attendance" },
-  { key: "process", label: "Process & Quality", note: "Workflows, QA, productivity" },
-  { key: "equipment", label: "Equipment & Automation", note: "Line equipment, AMR robots" },
-  { key: "reporting", label: "Reporting", note: "KPIs and operational visibility" },
-] as const;
+  { key: "sourcing", stage: "talent", label: "Sourcing & screening", note: "Finding and vetting candidates" },
+  { key: "placement", stage: "talent", label: "Recruiting & placement", note: "Offer stage and start" },
+  { key: "employment", stage: "workforce", label: "Employment, payroll & benefits", note: "Employer of record" },
+  { key: "attendance", stage: "workforce", label: "Attendance & replacement staffing", note: "Coverage when someone is out" },
+  { key: "people", stage: "workforce", label: "Employee issues & workforce management", note: "Day-to-day people matters" },
+  { key: "workforce-reporting", stage: "workforce", label: "Workforce reporting", note: "Headcount, hours, turnover" },
+  { key: "direction", stage: "operation", label: "Daily work direction on site", note: "Who tells the floor what to do" },
+  { key: "kpi", stage: "operation", label: "Output, defect rate & quality KPIs", note: "The operating numbers" },
+  { key: "process", stage: "operation", label: "Operating process management", note: "Workflows and methods" },
+  { key: "issues", stage: "operation", label: "Customer service & operational issues", note: "When something goes wrong" },
+  { key: "performance", stage: "operation", label: "Overall operational performance", note: "Accountability for the result" },
+] as const satisfies readonly { key: string; stage: ScopeStageKey; label: string; note: string }[];
 
 export type ScopeAreaKey = (typeof scopeAreas)[number]["key"];
 
@@ -39,62 +66,130 @@ export type ScopeModel = {
 
 export const scopeModels: ScopeModel[] = [
   {
-    key: "managed-operations",
-    title: "Managed Operations",
-    summary: "ITS runs the operation.",
-    href: "/services/operations",
-    widest: true,
+    key: "direct-hire",
+    title: "Direct Placement",
+    summary: "We find the talent.",
+    href: "/services/direct-hire",
     owners: {
-      recruiting: "its",
-      employment: "its",
-      supervision: "its",
-      process: "its",
-      equipment: "its",
-      reporting: "its",
+      sourcing: "its",
+      placement: "its-support",
+      employment: "client",
+      attendance: "client",
+      people: "client",
+      "workforce-reporting": "client",
+      direction: "client",
+      kpi: "client",
+      process: "client",
+      issues: "client",
+      performance: "client",
     },
   },
   {
     key: "staffing",
     title: "Staffing & Workforce Management",
-    summary: "ITS employs the workforce.",
+    summary: "We manage the workforce.",
     href: "/services/workforce-solutions",
     owners: {
-      recruiting: "its",
+      sourcing: "its",
+      placement: "its",
       employment: "its",
-      supervision: "shared",
+      attendance: "its",
+      people: "its",
+      "workforce-reporting": "its",
+      direction: "client",
+      kpi: "client",
       process: "client",
-      equipment: "n/a",
-      reporting: "its",
+      issues: "client",
+      performance: "client",
     },
   },
   {
-    key: "direct-hire",
-    title: "Direct Placement",
-    summary: "You employ the hire.",
-    href: "/services/direct-hire",
+    key: "managed-operations",
+    title: "Managed Operations",
+    summary: "We run the operation.",
+    href: "/services/operations",
+    widest: true,
     owners: {
-      recruiting: "its",
-      employment: "client",
-      supervision: "client",
-      process: "client",
-      equipment: "n/a",
-      reporting: "n/a",
+      sourcing: "its",
+      placement: "its",
+      employment: "its-when-employer",
+      attendance: "its",
+      people: "its",
+      "workforce-reporting": "its",
+      direction: "its",
+      kpi: "its",
+      process: "its",
+      issues: "its",
+      performance: "its",
     },
   },
 ];
 
-export const ownerLabel: Record<Owner, string> = {
-  its: "ITS",
-  shared: "Shared",
-  client: "You",
-  "n/a": "—",
-};
+/** The three models as cards: the approved headline message for each. */
+export const engagementModels: {
+  key: string;
+  index: string;
+  eyebrow: string;
+  headline: string;
+  copy: string;
+  /** Stages this model carries, used for the three-segment strip. */
+  stages: ScopeStageKey[];
+  points: string[];
+  href: string;
+  linkLabel: string;
+  tone: "light" | "accent" | "dark";
+}[] = [
+  {
+    key: "direct-hire",
+    index: "01",
+    eyebrow: "Direct Placement",
+    headline: "We Find the Talent.",
+    copy: "ITS handles sourcing and screening, helping you save time and hire the right people. Your company employs and manages the team.",
+    stages: ["talent"],
+    points: ["Sourcing & screening", "Recruiting & placement support"],
+    href: "/services/direct-hire",
+    linkLabel: "Explore Direct Placement",
+    tone: "light",
+  },
+  {
+    key: "staffing",
+    index: "02",
+    eyebrow: "Staffing & Workforce Management",
+    headline: "We Manage the Workforce.",
+    copy: "ITS manages recruiting, employment, payroll, benefits, attendance, replacement staffing, employee issues and workforce reporting. Your company directs daily operations and remains responsible for operational performance.",
+    stages: ["talent", "workforce"],
+    points: [
+      "Employment, payroll & benefits",
+      "Attendance & replacement staffing",
+      "Employee issues & workforce reporting",
+    ],
+    href: "/services/workforce-solutions",
+    linkLabel: "Explore Staffing & Workforce Management",
+    tone: "accent",
+  },
+  {
+    key: "managed-operations",
+    index: "03",
+    eyebrow: "Managed Operations",
+    headline: "We Run the Operation.",
+    copy: "ITS provides integrated workforce and operational management, including staffing administration, onsite supervision, process control, quality, productivity and KPI reporting. When ITS directly employs the workforce, we also manage payroll, benefits, attendance, replacements and employee administration.",
+    stages: ["talent", "workforce", "operation"],
+    points: [
+      "Onsite supervision & process control",
+      "Output, defect rate & quality KPIs",
+      "Overall operational performance",
+    ],
+    href: "/services/operations",
+    linkLabel: "Explore Managed Operations",
+    tone: "dark",
+  },
+];
 
 export const scopeSection = {
   eyebrow: "How Much We Take On",
   title: "Find the Right Engagement Model.",
-  copy: "The three engagement models differ in one thing: how much of the operation ITS carries. Start wherever you are today and move left as you hand over more.",
+  copy: "The difference is not only who manages the employees. It is who is accountable for the operational result.",
   footnote:
-    "Supervision under Staffing depends on the assignment and contract. Managed Operations covers the scope agreed for the engagement.",
+    "Each model describes the standard scope. Under Managed Operations the employment structure and the operational responsibility follow the scope agreed in the contract.",
   cta: { label: "Talk Through Your Scope", href: "/contact" },
 };

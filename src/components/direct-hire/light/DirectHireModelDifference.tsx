@@ -32,7 +32,7 @@ const comparisons = [
     differences: [
       { label: "Employment", value: "ITS is the employer of record." },
       { label: "Employment administration", value: "ITS handles applicable administration." },
-      { label: "Day-to-day direction", value: "Varies by assignment and contract." },
+      { label: "Day-to-day direction", value: "Directed by your team; ITS manages the people." },
     ],
   },
 ];

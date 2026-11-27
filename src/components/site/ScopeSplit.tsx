@@ -11,19 +11,20 @@ import {
 
 import { Eyebrow, SectionTitle } from "./primitives";
 
-const groups: { owner: Owner; heading: string; tone: string }[] = [
+// Two columns, as the approved scope table has no shared responsibilities:
+// an area is either carried by ITS or kept by the client. The two qualified
+// ITS values ("ITS supports", "ITS, when ITS employs") sit on the ITS side
+// and keep their qualifier on the row itself.
+const groups: { key: "its" | "client"; owners: Owner[]; heading: string; tone: string }[] = [
   {
-    owner: "its",
+    key: "its",
+    owners: ["its", "its-support", "its-when-employer"],
     heading: "ITS carries",
     tone: "border-its-navy bg-its-navy text-white",
   },
   {
-    owner: "shared",
-    heading: "Shared, by contract",
-    tone: "border-its-accent bg-its-accent-soft text-its-navy",
-  },
-  {
-    owner: "client",
+    key: "client",
+    owners: ["client"],
     heading: "You keep",
     tone: "border-its-line bg-white text-its-navy",
   },
@@ -53,10 +54,10 @@ export default function ScopeSplit({
   const model = scopeModels.find((m) => m.key === modelKey);
   if (!model) return null;
 
-  const areaFor = (owner: Owner) =>
-    scopeAreas.filter((area) => model.owners[area.key as ScopeAreaKey] === owner);
+  const areaFor = (owners: Owner[]) =>
+    scopeAreas.filter((area) => owners.includes(model.owners[area.key as ScopeAreaKey]));
 
-  const shown = groups.filter((g) => areaFor(g.owner).length > 0);
+  const shown = groups.filter((g) => areaFor(g.owners).length > 0);
 
   return (
     <section aria-labelledby={`${modelKey}-scope-heading`} className={className}>
@@ -75,12 +76,12 @@ export default function ScopeSplit({
           </p>
         </div>
 
-        <div className={`mt-10 grid gap-4 ${shown.length === 3 ? "lg:grid-cols-3" : "lg:grid-cols-2"}`}>
+        <div className={`mt-10 grid gap-4 lg:grid-cols-2`}>
           {shown.map((group) => {
-            const areas = areaFor(group.owner);
-            const onDark = group.owner === "its";
+            const areas = areaFor(group.owners);
+            const onDark = group.key === "its";
             return (
-              <div key={group.owner} className={`rounded-[22px] border p-7 ${group.tone}`}>
+              <div key={group.key} className={`rounded-[22px] border p-7 ${group.tone}`}>
                 <p
                   className={`text-[12px] font-semibold uppercase tracking-[0.14em] ${
                     onDark ? "text-[#9CBDF0]" : "text-its-accent-ink"
@@ -93,6 +94,11 @@ export default function ScopeSplit({
                     <li key={area.key}>
                       <p className={`text-[16px] font-semibold ${onDark ? "text-white" : "text-its-navy"}`}>
                         {area.label}
+                        {onDark && model.owners[area.key as ScopeAreaKey] !== "its" ? (
+                          <span className="ml-2 align-middle text-[12px] font-medium text-[#9CBDF0]">
+                            {ownerLabel[model.owners[area.key as ScopeAreaKey]]}
+                          </span>
+                        ) : null}
                       </p>
                       <p
                         className={`mt-1 text-[14px] leading-[1.6] ${
