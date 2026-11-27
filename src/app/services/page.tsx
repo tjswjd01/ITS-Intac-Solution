@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 
 import Header from "@/components/Header";
 import ServicesHero2 from "@/components/services/ServicesHero2";
+import ServicesClosingCta from "@/components/services/ServicesClosingCta";
+import ServicesIntro from "@/components/services/ServicesIntro";
 import ServicesMosaic from "@/components/services/ServicesMosaic";
 import ServicesIntegratedContact from "@/components/services/ServicesIntegratedContact";
-import ScopeTable from "@/components/site/ScopeTable";
+import EngagementModels from "@/components/site/EngagementModels";
 import { isDeliveryConfigured } from "@/lib/contact/delivery";
 
 export const metadata: Metadata = {
@@ -19,9 +21,11 @@ export default function ServicesPage() {
     <main className="page-shell">
       <Header />
       <ServicesHero2 />
+      <ServicesIntro />
       <ServicesMosaic />
-      <ScopeTable className="bg-its-offwhite py-12 md:py-16" index={2} />
+      <EngagementModels className="bg-white py-12 md:py-16" index={2} />
       <ServicesIntegratedContact deliveryReady={isDeliveryConfigured()} />
+      <ServicesClosingCta />
     </main>
   );
 }

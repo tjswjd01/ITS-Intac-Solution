@@ -16,12 +16,11 @@
 
 .panel {
   display: grid;
-  grid-template-columns: 200px minmax(0, 600px);
-  justify-content: center;
-  align-items: center;
+  grid-template-columns: minmax(0, 0.86fr) minmax(0, 1.14fr);
+  align-items: stretch;
   gap: 40px;
-  min-height: 286px;
-  padding: 20px 36px;
+  min-height: 340px;
+  padding: 22px;
   border: 1px solid rgb(20 36 61 / 5%);
   border-radius: 22px;
   background: #fff;
@@ -29,7 +28,7 @@
 }
 
 .panel[data-image-first="false"] {
-  grid-template-columns: minmax(0, 600px) 200px;
+  grid-template-columns: minmax(0, 1.14fr) minmax(0, 0.86fr);
 }
 
 .panel[data-image-first="false"] .photoFrame {
@@ -40,13 +39,13 @@
 .panel[data-image-first="false"] .copy {
   grid-column: 1;
   grid-row: 1;
+  padding: 6px 0 6px 14px;
 }
 
 .photoFrame {
   position: relative;
-  width: 200px;
-  height: 240px;
-  justify-self: center;
+  width: 100%;
+  min-height: 296px;
   overflow: hidden;
   border-radius: 16px;
   background: #e8ebed;
@@ -62,9 +61,10 @@
 }
 
 .copy {
+  align-self: center;
   min-width: 0;
   width: 100%;
-  max-width: 600px;
+  padding: 6px 14px 6px 0;
   color: #13243F;
 }
 
@@ -86,36 +86,41 @@
 }
 
 .description {
-  max-width: 700px;
-  margin: 10px 0 0;
+  margin: 12px 0 0;
   color: #657184;
   font-size: 15px;
-  line-height: 1.65;
+  line-height: 1.7;
 }
 
 .highlights {
   display: grid;
-  gap: 10px;
-  margin: 21px 0 0;
+  gap: 13px;
+  margin: 20px 0 0;
   padding: 0;
   list-style: none;
 }
 
 .highlights li {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   gap: 11px;
-  color: #344154;
+  color: #657184;
   font-size: 14px;
-  line-height: 1.45;
+  line-height: 1.62;
 }
 
 .highlights svg {
   width: 17px;
   height: 17px;
   flex: 0 0 17px;
+  margin-top: 3px;
   color: #8A94A3;
   stroke-width: 1.8;
+}
+
+.highlights strong {
+  color: #13243F;
+  font-weight: 650;
 }
 
 .link {
@@ -162,19 +167,19 @@
 @media (min-width: 768px) and (max-width: 1100px) {
   .panel,
   .panel[data-image-first="false"] {
-    grid-template-columns: 180px minmax(0, 1fr);
-    gap: 24px;
-    min-height: 260px;
-    padding: 20px 24px;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+    gap: 26px;
+    min-height: 300px;
+    padding: 18px;
   }
 
   .panel[data-image-first="false"] {
-    grid-template-columns: minmax(0, 1fr) 180px;
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
   }
 
   .photoFrame {
-    width: 180px;
-    height: 220px;
+    width: 100%;
+    min-height: 262px;
   }
 }
 
@@ -205,11 +210,15 @@
   }
 
   .photoFrame {
-    width: min(100%, 200px);
-    height: 220px;
-    min-height: 0;
-    justify-self: start;
+    width: 100%;
+    min-height: 196px;
+    justify-self: stretch;
     border-radius: 13px;
+  }
+
+  .copy,
+  .panel[data-image-first="false"] .copy {
+    padding: 0;
   }
 
   .title {
@@ -262,8 +271,7 @@
   }
 
   .photoFrame {
-    width: min(100%, 180px);
-    height: 198px;
+    min-height: 176px;
   }
 
   .number {

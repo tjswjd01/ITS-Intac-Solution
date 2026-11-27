@@ -6,46 +6,112 @@ import { coreServices, type CoreServiceKey } from "@/content/services";
 import { servicesHubSolutions } from "@/content/servicesHub";
 import styles from "./ServicesMosaic.module.css";
 
+/**
+ * Row copy for the services overview.
+ *
+ * Every sentence restates scope already published elsewhere on the site —
+ * the ownership split in src/content/scope.ts and the service subtexts in
+ * src/content/services.ts. No figures, client names or guarantees.
+ * Automation stays described as equipment used inside the ITS facility.
+ */
 const serviceContent: {
   key: CoreServiceKey;
   title: string;
   description: string;
-  highlights: readonly [string, string];
+  highlights: readonly [
+    { label: string; detail: string },
+    { label: string; detail: string },
+  ];
 }[] = [
   {
     key: "managed-operations",
     title: "Managed Operations",
     description:
-      "Engineering-led onsite management, quality control, and operational execution.",
-    highlights: ["Onsite operations & supervision", "Quality & productivity management"],
+      "Engineering-led onsite management, quality control and operational execution. Within an agreed scope ITS carries the whole function: recruiting and employing the crew, supervising the floor, owning process and quality, and reporting the results back to you.",
+    highlights: [
+      {
+        label: "Onsite operations & supervision",
+        detail:
+          "Shift leads, scheduling and attendance run by ITS, so the floor has one owner instead of a split chain of command.",
+      },
+      {
+        label: "Quality & productivity management",
+        detail:
+          "Workflows, QA and productivity sit with us, managed against defined measures with structured reporting on how the operation performs.",
+      },
+    ],
   },
   {
     key: "staffing",
     title: "Staffing & Workforce Management",
     description:
-      "Flexible workforce deployment, coordination, and administration.",
-    highlights: ["Workforce planning & deployment", "Day-to-day workforce coordination"],
+      "Flexible workforce deployment, coordination and administration for logistics, warehouse, manufacturing and professional roles. ITS is the employer of record; day-to-day work direction is shared with your team according to the assignment.",
+    highlights: [
+      {
+        label: "Workforce planning & deployment",
+        detail:
+          "Sourcing, screening and onboarding a crew sized to your volume, with employment, payroll and benefits carried by ITS.",
+      },
+      {
+        label: "Day-to-day workforce coordination",
+        detail:
+          "Attendance, scheduling and replacements handled alongside your supervisors, with reporting on how the crew is performing.",
+      },
+    ],
   },
   {
     key: "direct-hire",
     title: "Direct Placement",
     description:
-      "Professional, technical, and Korean-English bilingual recruiting.",
-    highlights: ["Targeted talent sourcing", "End-to-end recruitment support"],
+      "Professional, technical and Korean–English bilingual recruiting. ITS runs the search from first brief to offer stage, and your company employs the hire directly.",
+    highlights: [
+      {
+        label: "Targeted talent sourcing",
+        detail:
+          "Searches built around the role you actually need to fill, across engineering, analytics, finance, HR, supply chain and leadership.",
+      },
+      {
+        label: "End-to-end recruitment support",
+        detail:
+          "Screening, presentation, interview coordination and offer stage, so your team spends its time only on candidates worth meeting.",
+      },
+    ],
   },
   {
     key: "market-entry",
     title: "U.S. Market Entry",
     description:
-      "Operational and workforce setup support for companies expanding to the U.S.",
-    highlights: ["U.S. workforce setup", "Local operational coordination"],
+      "Operational and workforce setup support for companies expanding into the U.S. Workforce planning, facility support and local coordination from a Texas base, in Korean and English.",
+    highlights: [
+      {
+        label: "U.S. workforce setup",
+        detail:
+          "Hiring plan, employment structure and the first crews, so a new site can start operating rather than waiting on headcount.",
+      },
+      {
+        label: "Local operational coordination",
+        detail:
+          "On-the-ground coordination with your head office, bridging Korean and English across management and the floor.",
+      },
+    ],
   },
   {
     key: "automation",
     title: "Automation Solutions",
     description:
-      "Refurbishment process automation and facility AMR solutions.",
-    highlights: ["Custom process automation equipment", "Facility AMRs"],
+      "Automation applied inside the ITS refurbishment operation: equipment our engineers design and build for the process, and the robots that move material through the facility.",
+    highlights: [
+      {
+        label: "Custom process automation equipment",
+        detail:
+          "Inspection, testing and grading equipment built for the refurbishment line by the same engineers who run it.",
+      },
+      {
+        label: "Facility AMRs",
+        detail:
+          "Autonomous mobile robots moving material between stations inside the refurbishment facility.",
+      },
+    ],
   },
 ];
 
@@ -94,7 +160,7 @@ export default function ServicesMosaic() {
                   src={image.src}
                   alt={image.alt}
                   fill
-                  sizes="(min-width: 1024px) 250px, (min-width: 640px) 28vw, 32vw"
+                  sizes="(min-width: 1100px) 46vw, (min-width: 768px) 42vw, 100vw"
                   className={styles.photo}
                 />
               </div>
@@ -105,9 +171,11 @@ export default function ServicesMosaic() {
                 <p className={styles.description}>{item.description}</p>
                 <ul className={styles.highlights}>
                   {item.highlights.map((highlight) => (
-                    <li key={highlight}>
+                    <li key={highlight.label}>
                       <CircleCheck aria-hidden="true" />
-                      <span>{highlight}</span>
+                      <span>
+                        <strong>{highlight.label}:</strong> {highlight.detail}
+                      </span>
                     </li>
                   ))}
                 </ul>

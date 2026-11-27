@@ -7,7 +7,7 @@ export default function ServicesIntegratedContact({
   deliveryReady: boolean;
 }) {
   return (
-    <section aria-label="Integrated solutions and consultation" className="bg-white py-12 md:py-16">
+    <section aria-label="Integrated solutions and consultation" className="bg-its-offwhite py-12 md:py-16">
       <div className="layout-container">
         <div className="mx-auto grid max-w-[1180px] gap-9 lg:grid-cols-[1.1fr_0.9fr] lg:gap-12">
           <div>
