@@ -39,7 +39,6 @@ export default function DirectHireHeroLight() {
               </Link>
               <a href={heroV3.secondary.href} className={quietLinkClassName}>
                 {heroV3.secondary.label}
-                <ArrowRight className="h-4 w-4" aria-hidden />
               </a>
             </div>
           </div>
