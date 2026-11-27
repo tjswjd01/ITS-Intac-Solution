@@ -126,6 +126,10 @@ export const journeyTop: Milestone[] = [
     title: "Enterprise Relationships & Workforce",
     description:
       "Partnered with Samsung SDS, providing sourcing logistics, software engineering, and asset coordinator workforce.",
+    // TODO(owner): existing ITS facility media, used until a photo from this
+    // period is supplied. The caption describes the photo, not the milestone.
+    image: "/images/its-qa.png",
+    imageAlt: "Technician loading devices into a test fixture at an ITS station",
   },
 ];
 
@@ -143,6 +147,10 @@ export const journeyBottom: Milestone[] = [
     title: "Expanded Operational Capabilities",
     description:
       "Began operating a packaging production center with Samsung, running commercial packaging lines for phones, tablets, and accessories.",
+    // TODO(owner): existing ITS facility media, used until a photo of the
+    // packaging center is supplied. The caption describes the photo only.
+    image: "/images/its-hhp.png",
+    imageAlt: "Assembly and verification stations across an ITS production floor",
   },
   {
     year: "Today",
@@ -155,42 +163,54 @@ export const journeyBottom: Milestone[] = [
   },
 ];
 
-// TODO(owner): confirm the four industry names. They describe markets, not
-// services, and currently differ from the names on the /industries page.
-// Photos are existing ITS media used as placeholders.
+// The four areas ITS supports, matching /industries section 01 one for one:
+// same labels, same order. ITS supplies workforce, recruiting and operational
+// support to businesses in these environments; it does not run them.
 export const aboutIndustries = {
   title: "Industries We Support",
-  copy: "We deliver flexible workforce and operational solutions across diverse industries.",
+  copy: "Workforce, recruiting and operational support across the environments our clients work in.",
   link: { label: "View Industries", href: "/industries" },
   items: [
     {
-      key: "consumer-electronics",
-      label: "Consumer Electronics",
+      key: "technology",
+      label: "Technology & Electronics",
+      description:
+        "Electronics, mobile devices, IT, testing, and refurbishment operations.",
       image: "/images/IMG_E8933.JPG",
       alt: "Mobile device seated in a test fixture",
     },
     {
       key: "manufacturing",
       label: "Manufacturing & Industrial",
-      image: "/images/who-team.jpeg",
-      alt: "Production stations on an ITS operations floor",
+      description:
+        "Manufacturing, industrial equipment, semiconductor companies, and production environments.",
+      image: "/images/its-hhp.png",
+      alt: "Assembly and verification stations on an ITS production floor",
     },
     {
       key: "logistics",
-      label: "Logistics & Distribution",
+      label: "Logistics & Supply Chain",
+      description:
+        "Warehousing, distribution, inventory, and supply chain operations.",
       image: "/images/who-warehouse.jpeg",
       alt: "Warehouse floor with staged pallets",
     },
     {
-      key: "technology",
-      label: "Technology & Electronics",
-      image: "/images/its-automation.jpeg",
-      alt: "Test stations with screens on an ITS line",
+      key: "corporate",
+      label: "Corporate & Business Services",
+      description:
+        "Corporate operations, business administration, professional services, and management functions.",
+      // TODO(owner): placeholder. No corporate or office photograph exists in
+      // the media library yet; supply one and replace this.
+      image: "/images/who-team.jpeg",
+      alt: "Work stations on an ITS operations floor",
     },
   ],
 } as const;
 
 export const aboutCta = {
+  // Positioning line already used in the footer; not a new claim.
+  badge: "One partner, end to end",
   title: "Let's Build What's Next Together.",
   copy: "From talent and operations to automation and U.S. expansion, ITS is ready to support your next stage of growth.",
   primary: { label: "Explore Our Solutions", href: "/services" },

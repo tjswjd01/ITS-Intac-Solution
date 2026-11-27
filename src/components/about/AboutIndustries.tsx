@@ -1,18 +1,18 @@
 import Image from "next/image";
-import { Cpu, Factory, Smartphone, Truck, type LucideIcon } from "lucide-react";
+import { Briefcase, Cpu, Factory, Truck, type LucideIcon } from "lucide-react";
 
 import { ArrowLink, Eyebrow } from "@/components/site/primitives";
 import Reveal from "@/components/site/Reveal";
 import { aboutIndustries } from "@/content/about";
 
 const icons: Record<(typeof aboutIndustries.items)[number]["key"], LucideIcon> = {
-  "consumer-electronics": Smartphone,
+  technology: Cpu,
   manufacturing: Factory,
   logistics: Truck,
-  technology: Cpu,
+  corporate: Briefcase,
 };
 
-/** Markets ITS supports. Kept separate from the five solutions on purpose. */
+/** The four areas ITS supports. Kept separate from the solutions on purpose. */
 export default function AboutIndustries() {
   return (
     <section aria-labelledby="about-industries-heading" className="bg-its-cool py-12 md:py-16">
@@ -56,6 +56,10 @@ export default function AboutIndustries() {
                       </h3>
                     </div>
                   </div>
+
+                  <p className="mt-3 px-0.5 text-[13px] leading-[1.6] text-its-slate-ink sm:text-[13.5px]">
+                    {item.description}
+                  </p>
                 </Reveal>
               </li>
             );

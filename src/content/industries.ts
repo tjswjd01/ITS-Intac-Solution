@@ -1,29 +1,34 @@
 /**
  * Industries page content.
  *
- * Scope rules from the owner brief: warehouse and forklift staffing is a
- * labor service, not automation. Automation means equipment applied in the
- * mobile-device refurbishment process and the AMR robots operating in that
- * facility. TODO(owner): review every description before publishing.
+ * Two sections, kept deliberately apart:
+ *   01 — the client environments ITS works in (this file's `industries`)
+ *   02 — the roles ITS recruits for (`recruitingExpertise`)
+ *
+ * Scope rules from the owner brief: ITS supplies workforce, recruiting and
+ * operational support to businesses in these environments. It does not operate
+ * semiconductor fabs and does not independently deliver every specialist
+ * service in these sectors. Automation stays a service under Solutions, not an
+ * industry. TODO(owner): review every description before publishing.
  */
 
 export type IndustryKey =
-  | "electronics"
-  | "logistics"
+  | "technology"
   | "manufacturing"
-  | "automation"
-  | "semiconductor";
+  | "logistics"
+  | "corporate";
 
 export const industriesHero = {
   eyebrow: "Industries",
-  headline: ["One Operating Model,", "Four Kinds of Floor."],
+  headline: ["One Operating Model,", "Four Kinds of Work."],
   copy: "ITS works where people, process and technology meet. The engagement model is the same in every one of them; what changes is the work on the floor.",
   cta: { label: "Talk to Our Team", href: "/contact" },
   image: "/images/who-warehouse.jpeg",
   imageAlt: "An ITS operations floor with staged inventory and work stations",
-  callout: { value: "5", label: "industries we operate in today" },
+  callout: { value: "4", label: "areas we support" },
 };
 
+/** Section 01: where the work happens. Labels and order match /about. */
 export const industries: {
   id: IndustryKey;
   name: string;
@@ -33,38 +38,56 @@ export const industries: {
   solutions: { label: string; href: string }[];
   image: string;
   imageAlt: string;
-  /** The one card set in coral, as the reference layout does. */
+  /** The one card set in the accent, as the reference layout does. */
   featured?: boolean;
 }[] = [
   {
-    id: "electronics",
-    name: "Electronics / IT",
+    id: "technology",
+    name: "Technology & Electronics",
     short: "Devices",
     description:
-      "Device repair, refurbishment, testing and quality inspection programs, and the engineering and IT professionals behind them.",
+      "Device lifecycle operations, software and network testing, quality inspection, refurbishment, and the workforce behind them.",
     support: [
-      "Repair and refurbishment line operations",
-      "Testing and quality inspection",
+      "Device lifecycle and refurbishment line operations",
+      "Software, network testing and quality inspection",
       "Engineering and IT recruiting",
     ],
     solutions: [
       { label: "Managed Operations", href: "/services/operations" },
-      { label: "Direct Placement", href: "/services/direct-hire" },
+      { label: "Automation Solutions", href: "/services/automation-solutions" },
     ],
     image: "/images/IMG_E8933.JPG",
     imageAlt: "A mobile device seated in test equipment on an ITS line",
     featured: true,
   },
   {
+    id: "manufacturing",
+    name: "Manufacturing & Industrial",
+    short: "Production",
+    description:
+      "Production environments, industrial equipment organizations and semiconductor businesses, supported through workforce, field service, operations and supply chain roles.",
+    support: [
+      "Production and manufacturing workforce",
+      "Semiconductor and advanced manufacturing staffing",
+      "Field service, operations and supply chain roles",
+    ],
+    solutions: [
+      { label: "Managed Operations", href: "/services/operations" },
+      { label: "Staffing & Workforce Management", href: "/services/workforce-solutions" },
+    ],
+    image: "/images/its-hhp.png",
+    imageAlt: "Assembly and verification stations across an ITS production floor",
+  },
+  {
     id: "logistics",
-    name: "Logistics / Supply Chain",
+    name: "Logistics & Supply Chain",
     short: "Warehouse",
     description:
-      "Warehouse and logistics staffing with workforce management, plus supply chain and analyst recruiting.",
+      "Warehousing, distribution, inventory coordination, purchasing and logistics workforce support.",
     support: [
-      "Forklift operators and warehouse associates",
-      "Shipping, receiving, inventory and material handling staff",
-      "Supply chain and analyst recruiting",
+      "Warehouse, shipping and receiving associates",
+      "Inventory coordination and material handling",
+      "Purchasing and supply chain recruiting",
     ],
     solutions: [
       { label: "Staffing & Workforce Management", href: "/services/workforce-solutions" },
@@ -74,61 +97,77 @@ export const industries: {
     imageAlt: "Staged inventory and material handling equipment in a warehouse",
   },
   {
-    id: "manufacturing",
-    name: "Manufacturing / Refurbishment",
-    short: "Production",
+    id: "corporate",
+    name: "Corporate & Business Services",
+    short: "Corporate",
     description:
-      "Manufacturing and production workers, line planning support, and engineering-led process and quality management.",
+      "Corporate business operations, administration, finance, HR, analytics and management support across client organizations.",
     support: [
-      "Manufacturing and production workforce",
-      "Process and production-line planning support",
-      "Process, quality and KPI management",
-    ],
-    solutions: [
-      { label: "Managed Operations", href: "/services/operations" },
-      { label: "Staffing & Workforce Management", href: "/services/workforce-solutions" },
-      { label: "U.S. Market Entry", href: "/services/global-business-support" },
-    ],
-    image: "/images/its-hhp.png",
-    imageAlt: "Devices moving through an ITS refurbishment line",
-  },
-  {
-    id: "semiconductor",
-    name: "Semiconductor / Advanced Manufacturing",
-    short: "Semiconductor",
-    description:
-      "Workforce for semiconductor and advanced manufacturing sites, from equipment and production roles to the technical staff around them.",
-    support: [
-      "Equipment and production operators",
-      "Technical and engineering staffing",
-      "Shift coverage and onsite coordination",
-    ],
-    solutions: [
-      { label: "Staffing & Workforce Management", href: "/services/workforce-solutions" },
-      { label: "Direct Placement", href: "/services/direct-hire" },
-    ],
-    image: "/images/its-2025.png",
-    imageAlt: "An ITS technician at a production workstation",
-  },
-  {
-    id: "automation",
-    name: "Automation / Engineering",
-    short: "Equipment",
-    description:
-      "Customized equipment applied in the mobile-device refurbishment process, AMR robots operating in that facility, and the engineering talent behind both.",
-    support: [
-      "Refurbishment-process equipment for inspection, testing and grading",
-      "AMR robots in refurbishment facility operations",
-      "Engineering and field service recruiting",
+      "Business administration and corporate operations",
+      "Finance, HR and analytics roles",
+      "Management and leadership recruiting",
     ],
     solutions: [
       { label: "Direct Placement", href: "/services/direct-hire" },
-      { label: "Automation Solutions", href: "/services/automation-solutions" },
+      { label: "Staffing & Workforce Management", href: "/services/workforce-solutions" },
     ],
-    image: "/images/automation/equipment/grader.jpg",
-    imageAlt: "An ITS-built grading machine on the refurbishment line",
+    // TODO(owner): placeholder. No corporate or office photograph exists in the
+    // media library yet; supply one and replace this.
+    image: "/images/who-team.jpeg",
+    imageAlt: "Work stations on an ITS operations floor",
   },
 ];
+
+/**
+ * Section 02: the roles ITS recruits for — a summary only.
+ *
+ * The detailed version of this list lives on /services/direct-hire
+ * (`specializations` in src/content/directHire.ts), which stays the single
+ * source of truth. This section links there instead of repeating it, so the
+ * two pages cannot drift apart.
+ */
+export const recruitingExpertise = {
+  eyebrow: "Roles we recruit",
+  title: "Specialized Recruiting & Talent Expertise",
+  copy: "Professional recruiting across technical, operational, corporate and leadership functions. Where section 01 describes the floors we work on, these are the positions we fill on them.",
+  items: [
+    {
+      key: "engineering",
+      label: "Engineering & Technology",
+      examples: "Software QA, network testing, field service engineering and related technical roles.",
+    },
+    {
+      key: "analytics",
+      label: "Business & Data Analytics",
+      examples: "Business analyst, data analyst, reporting and project-related positions.",
+    },
+    {
+      key: "finance",
+      label: "Finance & Accounting",
+      examples: "Financial analyst, FP&A, finance manager and accounting roles.",
+    },
+    {
+      key: "hr",
+      label: "HR & Administration",
+      examples: "HR coordinator, generalist and manager, executive assistant and administration.",
+    },
+    {
+      key: "supply-chain",
+      label: "Supply Chain & Operations",
+      examples: "Buyer, supply chain analyst, sales and operations coordinator and operational roles.",
+    },
+    {
+      key: "executive",
+      // Describes the search service offered. No placement record is claimed.
+      label: "Executive & Leadership Search",
+      examples: "Targeted search for management, leadership and senior professional roles.",
+    },
+  ],
+  ctas: [
+    { label: "Explore Direct Placement", href: "/services/direct-hire" },
+    { label: "Explore Staffing & Workforce Management", href: "/services/workforce-solutions" },
+  ],
+};
 
 /** Capability chips for the scrolling row, alternating with photographs. */
 export const capabilityMarquee: ({ label: string } | { image: string; alt: string })[] = [

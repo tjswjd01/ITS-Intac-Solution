@@ -13,10 +13,10 @@ export default function IndustryCards() {
         <div className="mx-auto max-w-[1280px]">
           <div className="mb-9 flex flex-col justify-between gap-4 md:mb-12 md:flex-row md:items-end">
             <div>
-              <Eyebrow rule>Industry environments</Eyebrow>
-              <h2 id="industry-cards-heading" className="mt-4 max-w-[680px] text-[clamp(1.9rem,3.4vw,2.8rem)] font-semibold leading-[1.08] tracking-[-0.035em] text-its-navy">Different Work. Distinct Operating Needs.</h2>
+              <Eyebrow index={1} rule>Where we work</Eyebrow>
+              <h2 id="industry-cards-heading" className="mt-4 max-w-[680px] text-[clamp(1.9rem,3.4vw,2.8rem)] font-semibold leading-[1.08] tracking-[-0.035em] text-its-navy">Industries We Support</h2>
             </div>
-            <p className="max-w-[420px] text-[15.5px] leading-[1.7] text-its-slate-ink">Explore the environments ITS supports and the related services for each one.</p>
+            <p className="max-w-[420px] text-[15.5px] leading-[1.7] text-its-slate-ink">The client environments ITS works in. Industry-focused workforce and operational support, with the related services for each one.</p>
           </div>
 
           <ul className="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
@@ -38,7 +38,7 @@ export default function IndustryCards() {
                         <ul className="flex flex-wrap gap-2">
                           {industry.solutions.map((solution) => <li key={solution.href}><Link href={solution.href} className="inline-flex min-h-8 items-center rounded-full border border-its-line bg-its-offwhite px-3 text-[11px] font-medium text-its-navy transition-colors hover:border-its-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-its-navy">{solution.label}</Link></li>)}
                         </ul>
-                        <Link href={industry.solutions[0].href} aria-label={`Explore services for ${industry.name}`} className="mt-4 inline-flex items-center gap-2 text-[13px] font-semibold text-its-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-its-navy">Explore related services<ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden /></Link>
+                        <Link href={industry.solutions[0].href} aria-label={`Explore ${industry.solutions[0].label} for ${industry.name}`} className="mt-4 inline-flex items-center gap-2 text-[13px] font-semibold text-its-navy focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-its-navy">Explore {industry.solutions[0].label}<ArrowUpRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" aria-hidden /></Link>
                       </div>
                     </div>
                   </article>
