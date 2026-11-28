@@ -2,59 +2,81 @@ import Reveal from "@/components/site/Reveal";
 import { Eyebrow, StatementBand } from "@/components/site/primitives";
 import { processV3 } from "@/content/directHire";
 
-/** Six steps on a thin rail. Step 03 (technical screening) is the one
- *  highlighted card, matching the deck's emphasis. */
+/**
+ * 02 — the six stages, on one hairline rail.
+ *
+ * One line each, and one stage marked: candidate evaluation is where ITS
+ * argues it earns the fee, so it carries the accent — a heavier rule, a
+ * ringed node and an underlined title. The shape of the cell is unchanged,
+ * so the row keeps its height. The deck used to mark this step in coral;
+ * coral left the palette in November, so the emphasis is the accent blue.
+ *
+ * The last stage says plainly where ITS stops — the client runs its own
+ * employment onboarding.
+ */
 export default function ProcessTimeline() {
   return (
-    <section id="process" aria-labelledby="process-heading" className="scroll-mt-24 bg-white py-12 md:py-16">
+    <section
+      id="process"
+      aria-labelledby="process-heading"
+      className="scroll-mt-24 bg-its-offwhite py-12 md:py-16"
+    >
       <div className="layout-container">
         <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,0.9fr)] lg:items-end lg:gap-16">
           <div>
-            <Eyebrow rule index={3}>{processV3.label}</Eyebrow>
+            <Eyebrow rule index={2}>{processV3.label}</Eyebrow>
             <h2
               id="process-heading"
-              className="mt-5 max-w-[560px] text-[clamp(1.9rem,3.4vw,2.75rem)] font-semibold leading-[1.1] tracking-[-0.035em] text-its-navy"
+              className="mt-5 max-w-[560px] text-[clamp(1.8rem,3.2vw,2.6rem)] font-semibold leading-[1.1] tracking-[-0.035em] text-its-navy"
             >
               {processV3.title}
             </h2>
           </div>
-          <p className="max-w-[520px] text-[17px] leading-[1.7] text-its-slate-ink lg:border-l lg:border-its-line lg:pl-8">
+          <p className="max-w-[520px] text-[16.5px] leading-[1.7] text-its-slate-ink lg:border-l lg:border-its-line lg:pl-8">
             {processV3.copy}
           </p>
         </div>
 
-        <ol className="relative mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
-          <span aria-hidden className="absolute left-0 right-0 top-[22px] hidden h-px bg-[#CDD5E0] xl:block" />
+        <ol className="relative mt-11 grid gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-6">
           {processV3.steps.map((step, index) => {
             const highlight = "highlight" in step && step.highlight;
+
             return (
               <li key={step.title} className="relative">
-                <Reveal delay={index * 0.04} className="h-full">
-                  <div className="flex h-full flex-col">
+                <Reveal delay={(index % 3) * 0.05}>
+                  {/* Same shape for every step. The marked one differs only
+                      in colour: a heavier rule, a ringed node and an accent
+                      label, so the column keeps its height. */}
+                  <div
+                    className={`pt-5 ${
+                      highlight ? "border-t-2 border-its-accent" : "border-t border-its-line"
+                    }`}
+                  >
                     <span
-                      className={`relative z-10 flex h-11 w-11 items-center justify-center rounded-full text-[13px] font-semibold tabular-nums ring-4 ring-its-offwhite ${
-                        highlight ? "bg-its-navy text-white" : "bg-white text-its-navy shadow-[0_0_0_1px_#CDD5E0]"
+                      aria-hidden
+                      className={`absolute left-0 rounded-full bg-its-accent ${
+                        highlight
+                          ? "-top-[5px] h-[11px] w-[11px] ring-4 ring-its-accent/20"
+                          : "-top-[3.5px] h-[7px] w-[7px]"
+                      }`}
+                    />
+                    <p
+                      className={`font-mono text-[11px] tracking-[0.16em] ${
+                        highlight ? "font-semibold text-its-accent-ink" : "text-its-slate"
                       }`}
                     >
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
-                    <div
-                      className={`mt-4 flex flex-1 flex-col rounded-[20px] border p-5 ${
-                        highlight ? "border-its-accent bg-white shadow-[0_14px_34px_rgba(217,120,104,0.14)]" : "border-its-line bg-white"
+                      {String(index + 1).padStart(2, "0")} · {step.sub}
+                    </p>
+                    <h3
+                      className={`mt-2 text-[16.5px] font-semibold leading-[1.3] tracking-[-0.02em] text-its-navy ${
+                        highlight ? "underline decoration-its-accent decoration-2 underline-offset-[6px]" : ""
                       }`}
                     >
-                      <p className={`text-[11px] font-semibold uppercase tracking-[0.14em] ${highlight ? "text-its-accent-ink" : "text-its-slate"}`}>
-                        {step.sub}
-                      </p>
-                      <h3 className="mt-1.5 text-[16px] font-semibold leading-[1.3] tracking-[-0.01em] text-its-navy">
-                        {step.title}
-                      </h3>
-                      <ul className="mt-3 space-y-1.5 text-[13.5px] leading-[1.5] text-its-slate-ink">
-                        {step.points.map((pt) => (
-                          <li key={pt}>{pt}</li>
-                        ))}
-                      </ul>
-                    </div>
+                      {step.title}
+                    </h3>
+                    <p className="mt-2.5 text-[13.5px] leading-[1.65] text-its-slate-ink">
+                      {step.description}
+                    </p>
                   </div>
                 </Reveal>
               </li>

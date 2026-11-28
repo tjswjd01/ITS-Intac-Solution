@@ -1,17 +1,20 @@
 import Link from "next/link";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 import { Eyebrow, navyButtonClassName, outlineButtonClassName } from "@/components/site/primitives";
 import { ctaV3 } from "@/content/directHire";
 
 
-/** Closing "Let's talk" card: white on white band, navy button,
- *  three plain points instead of a form (the site has no form backend yet). */
+/**
+ * Closing card. The three proof chips beside it repeated screening,
+ * bilingual talent and process transparency — all three are stated once in
+ * Why ITS above — so the card is now the ask and nothing else.
+ */
 export default function DirectHireCtaLight() {
   return (
     <section aria-labelledby="direct-hire-cta-heading" className="bg-its-offwhite py-12 md:py-16">
       <div className="layout-container">
-        <div className="grid gap-10 rounded-[28px] border border-its-line bg-white px-7 py-10 sm:px-10 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:items-center lg:px-14 lg:py-14">
+        <div className="rounded-[28px] border border-its-line bg-white px-7 py-10 sm:px-10 lg:px-14 lg:py-14">
           <div>
             <Eyebrow rule>{ctaV3.label}</Eyebrow>
             <h2
@@ -31,16 +34,6 @@ export default function DirectHireCtaLight() {
               </Link>
             </div>
           </div>
-          <ul className="space-y-3">
-            {ctaV3.points.map((pt) => (
-              <li key={pt} className="flex items-center gap-3 rounded-2xl border border-its-line bg-white px-5 py-4 text-[15px] font-medium text-its-navy">
-                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-its-accent-soft text-its-accent-ink">
-                  <Check className="h-3.5 w-3.5" strokeWidth={2.4} aria-hidden />
-                </span>
-                {pt}
-              </li>
-            ))}
-          </ul>
         </div>
       </div>
     </section>

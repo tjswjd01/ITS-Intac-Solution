@@ -322,7 +322,7 @@ export const heroV3 = {
   label: "Direct Placement",
   headline: ["The Right Talent.", "Carefully Selected."],
   subtitle: "Direct Hire Recruiting & Permanent Placement Services",
-  copy: "ITS manages recruiting, sourcing, screening and executive search so your team can focus on meeting and choosing the right person. Your company employs the candidate you select.",
+  copy: "ITS manages candidate sourcing, screening, evaluation, and search coordination so your team can focus on interviewing and selecting the right person. Your company directly hires and employs the candidate you choose.",
   primary: { label: "Request Talent", href: "/contact" },
   secondary: { label: "How We Recruit", href: "#process" },
 };
@@ -350,49 +350,89 @@ export const strengthsV3 = [
 ] as const;
 
 // From the deck's workforce-tier pyramid, generalized beyond one client.
-export const placement = {
-  label: "Who We Place",
-  title: "From Leadership to Specialized Technical Talent",
-  copy: "Three tiers of hiring need, each matched to the right engagement model.",
-  tiers: [
+export const recruitV4 = {
+  label: "Who We Recruit",
+  title: "From Leadership to Specialized Professional and Technical Talent.",
+  copy: "ITS recruits across business, engineering, and technical functions, aligning each search with the role's required experience, working environment, and hiring priorities.",
+  specialties: [
     {
-      key: "core",
-      tag: "Core",
-      title: "Executive & Management",
-      roles: ["C-level executives", "HR management", "Corporate administration"],
-      model: "Direct Placement",
-      featured: true,
+      key: "executive",
+      title: "Executive & Leadership",
+      roles: "Directors · Department Managers · Senior Management",
     },
     {
-      key: "specialized",
-      tag: "Specialized",
-      title: "Professional & Engineering",
-      roles: ["Application & field service engineers", "Process & quality engineers", "Finance, IT and supply chain professionals"],
-      model: "Direct Placement / Staffing",
+      key: "hr",
+      title: "HR & Administration",
+      roles: "HR Managers · HR Specialists · Executive Assistants · Administrative Professionals",
     },
     {
-      key: "scalable",
-      tag: "Scalable Workforce",
-      title: "Technical Workforce",
-      roles: ["Installation engineers", "Technicians", "Technical specialists"],
-      model: "Staffing / Managed Operations",
+      key: "finance",
+      title: "Finance & Accounting",
+      roles: "Finance Managers · Financial Analysts · Accountants",
+    },
+    {
+      key: "engineering",
+      title: "Engineering & Technical",
+      roles: "Field Service Engineers · Quality Engineers · Process Engineers",
+    },
+    {
+      key: "it",
+      title: "IT & Software",
+      roles: "Software Engineers · Software QA Engineers · Network Test Engineers",
+    },
+    {
+      key: "supply-chain",
+      title: "Supply Chain & Operations",
+      roles: "Supply Chain Analysts · Buyers · Operations Managers",
     },
   ],
-  specializationsTitle: "Functions we recruit for",
+  note: "These positions are examples of the searches ITS runs. They are not a claim that every role has been filled, and no executive-search outcome is stated without project records behind it.",
 } as const;
 
 // From the deck's six-step talent selection process.
 export const processV3 = {
   label: "How We Recruit",
-  title: "A Six-Step Selection Process",
-  copy: "Technical ability, practical experience and working conditions are reviewed before a candidate is recommended.",
+  title: "A Structured Six-Step Selection Process.",
+  copy: "Our search process considers relevant experience, practical qualifications, hiring conditions, and candidate fit before presenting candidates for your review.",
   steps: [
-    { title: "Job Order & Agreement", sub: "Scope", points: ["Role requirements in detail", "Working conditions and timeline", "Service agreement"] },
-    { title: "Targeted Sourcing", sub: "Search", points: ["Industry and technical networks", "Professional hiring platforms", "Engineer communities and referrals"] },
-    { title: "Technical Screening", sub: "Verify", points: ["Experience and credentials", "Technical background review", "Job-fit assessment"], highlight: true },
-    { title: "Compensation & Availability", sub: "Confirm", points: ["Expected pay and conditions", "Work authorization", "Start date and relocation"] },
-    { title: "Candidate Submission", sub: "Shortlist", points: ["Strengths and review points", "Interview scheduling", "Feedback collected and shared"] },
-    { title: "Offer & Onboarding", sub: "Hire", points: ["Offer and onboarding support", "Start date confirmed", "Post-hire follow-up"] },
+    {
+      sub: "Scope",
+      title: "Define the Role",
+      description:
+        "Confirm job requirements, responsibilities, working conditions, hiring timeline, and search expectations.",
+    },
+    {
+      sub: "Search",
+      title: "Targeted Sourcing",
+      description:
+        "Identify and reach relevant professionals through targeted networks, platforms, and referrals.",
+    },
+    {
+      sub: "Verify",
+      title: "Candidate Evaluation",
+      description:
+        "Review work experience, qualifications, technical background, and role alignment.",
+      // The step ITS leads on. Marked in accent, same shape as the rest.
+      highlight: true,
+    },
+    {
+      sub: "Confirm",
+      title: "Hiring Conditions",
+      description:
+        "Discuss compensation expectations, work authorization, availability, relocation needs, and other applicable conditions.",
+    },
+    {
+      sub: "Shortlist",
+      title: "Candidate Presentation",
+      description:
+        "Present qualified profiles, explain strengths and review points, and coordinate interviews and feedback.",
+    },
+    {
+      sub: "Hire",
+      title: "Offer Coordination",
+      description:
+        "Support offer communication, start-date coordination, and agreed post-hire follow-up. The client completes its own employment onboarding.",
+    },
   ],
   statement: ["Not more resumes.", "The right candidates."],
 } as const;
@@ -443,11 +483,73 @@ export const modelsV3 = {
   ],
 } as const;
 
+/**
+ * 03 — Direct Placement beside Staffing & Workforce Management.
+ *
+ * The rows are the owner's. They describe the standard models; a specific
+ * agreement can allocate a row differently, which the note says.
+ */
+export const comparisonV4 = {
+  label: "Direct Placement vs. Staffing",
+  title: "Same Search Support. Different Employment Model.",
+  copy: "ITS can assist with recruiting in both models. The key difference is which organization employs the candidate and manages employment administration.",
+  columns: ["Direct Placement", "Staffing & Workforce Management"],
+  rows: [
+    { label: "Candidate sourcing and screening", direct: "ITS", staffing: "ITS" },
+    { label: "Candidate presentation and coordination", direct: "ITS", staffing: "ITS" },
+    { label: "Employee selection", direct: "Client", staffing: "Client, subject to program terms" },
+    { label: "Employer of record / direct employment", direct: "Client", staffing: "ITS" },
+    { label: "Payroll and benefits administration", direct: "Client", staffing: "ITS, as applicable" },
+    { label: "Employment administration", direct: "Client", staffing: "ITS" },
+    { label: "Daily work direction", direct: "Client", staffing: "Client" },
+    { label: "Operational processes and performance KPIs", direct: "Client", staffing: "Client" },
+  ],
+  link: {
+    text: "Need ITS to manage day-to-day operations and agreed operational KPIs as well?",
+    label: "Explore Managed Operations",
+    href: "/services/operations",
+  },
+  staffingHref: "/services/workforce-solutions",
+  note: "The table describes the standard models. A specific agreement may allocate responsibilities differently.",
+} as const;
+
+/** 04 — why this search is run by ITS rather than anyone else. */
+export const whyItsV4 = {
+  label: "Why ITS",
+  title: "Recruiting Grounded in Real Business Needs.",
+  copy: "Our recruiting approach combines job-specific understanding, bilingual talent networks, local hiring knowledge, and thoughtful candidate evaluation.",
+  points: [
+    {
+      key: "industry",
+      title: "Industry & Technical Understanding",
+      description:
+        "Recruiting informed by practical familiarity with engineering, technology, operational, and business roles.",
+    },
+    {
+      key: "bilingual",
+      title: "Korean–English Bilingual Recruiting",
+      description:
+        "Connecting bilingual professionals with U.S.-based organizations, including Korean-affiliated businesses.",
+    },
+    {
+      key: "market",
+      title: "U.S. Hiring Market Knowledge",
+      description:
+        "Considering local hiring practices, compensation expectations, candidate availability, and work requirements.",
+    },
+    {
+      key: "evaluation",
+      title: "Thoughtful Candidate Evaluation",
+      description:
+        "Reviewing relevant experience, qualifications, practical job fit, and hiring conditions before recommending a candidate.",
+    },
+  ],
+} as const;
+
 export const ctaV3 = {
   label: "Let’s Talk",
   title: "Let’s Find the Right Talent for Your Team.",
-  copy: "Tell us about the role, the timeline and the kind of person you need. We will come back with how we would run the search.",
+  copy: "Tell us about the position, your hiring timeline, and the qualifications that matter most. We\u2019ll outline how ITS can support your search.",
   primary: { label: "Request Talent", href: "/contact" },
   secondary: { label: "View All Solutions", href: "/services" },
-  points: ["Engineering-informed screening", "Korean–English bilingual talent", "Structured, transparent process"],
 };

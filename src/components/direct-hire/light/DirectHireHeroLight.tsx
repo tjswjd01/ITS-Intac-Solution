@@ -1,22 +1,21 @@
 import Link from "next/link";
-import { ArrowRight, Cog, Globe, UserCheck, type LucideIcon } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 
 import { Eyebrow, navyButtonClassName } from "@/components/site/primitives";
-import { heroV3, strengthsV3 } from "@/content/directHire";
+import { heroV3 } from "@/content/directHire";
 
 import ShortlistIllustration from "./ShortlistIllustration";
 
 export const quietLinkClassName =
   "inline-flex min-h-12 items-center gap-2 px-2 text-[15px] font-semibold text-its-navy underline decoration-its-accent decoration-2 underline-offset-[6px] transition-colors hover:text-its-accent-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-its-navy";
 
-const icons: Record<(typeof strengthsV3)[number]["key"], LucideIcon> = {
-  engineering: Cog,
-  verified: UserCheck,
-  bilingual: Globe,
-};
-
-/** Light hero: headline left, shortlist illustration right, three strengths
- *  in a quiet divided row underneath. */
+/**
+ * Light hero: headline left, the shaped visual right.
+ *
+ * The three strengths that used to run underneath are gone: they repeated
+ * Why ITS further down the page, and the owner's revision asks for each
+ * point to be made once.
+ */
 export default function DirectHireHeroLight() {
   return (
     <section className="bg-its-offwhite pb-14 pt-28 md:pb-20 md:pt-36">
@@ -45,25 +44,6 @@ export default function DirectHireHeroLight() {
           <ShortlistIllustration />
         </div>
 
-        <ul
-          aria-label="What sets our recruiting apart"
-          className="mt-16 grid divide-y divide-its-line border-y border-its-line md:grid-cols-3 md:divide-x md:divide-y-0"
-        >
-          {strengthsV3.map((item) => {
-            const Icon = icons[item.key];
-            return (
-              <li key={item.key} className="flex items-start gap-4 py-6 md:px-8 md:py-7 md:first:pl-0 md:last:pr-0">
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-[10px] bg-its-accent-soft text-its-accent-ink">
-                  <Icon className="h-4 w-4" strokeWidth={1.7} aria-hidden />
-                </span>
-                <div>
-                  <h2 className="text-[16.5px] font-semibold tracking-[-0.01em] text-its-navy">{item.title}</h2>
-                  <p className="mt-1.5 text-[14.5px] leading-[1.6] text-its-slate-ink">{item.description}</p>
-                </div>
-              </li>
-            );
-          })}
-        </ul>
       </div>
     </section>
   );
