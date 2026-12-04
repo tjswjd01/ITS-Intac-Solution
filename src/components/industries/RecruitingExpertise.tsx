@@ -22,7 +22,7 @@ export default function RecruitingExpertise() {
         <div className="mx-auto max-w-[1280px]">
           <div className="mb-9 flex flex-col justify-between gap-4 md:mb-12 md:flex-row md:items-end">
             <div>
-              <Eyebrow index={2} rule>
+              <Eyebrow index={4} rule>
                 {recruitingExpertise.eyebrow}
               </Eyebrow>
               <h2

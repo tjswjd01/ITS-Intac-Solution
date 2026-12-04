@@ -1,122 +1,151 @@
 /**
  * Industries page content.
  *
- * Two sections, kept deliberately apart:
- *   01 — the client environments ITS works in (this file's `industries`)
- *   02 — the roles ITS recruits for (`recruitingExpertise`)
+ * Four sections, kept deliberately apart:
+ *   01 — the operation ITS runs itself, as the technical proof point
+ *   02 — the business environments ITS supplies and supports workforce in
+ *   03 — the professional functions ITS recruits for
+ *   04 — which engagement model carries which responsibility
  *
- * Scope rules from the owner brief: ITS supplies workforce, recruiting and
- * operational support to businesses in these environments. It does not operate
- * semiconductor fabs and does not independently deliver every specialist
- * service in these sectors. Automation stays a service under Solutions, not an
- * industry. TODO(owner): review every description before publishing.
+ * Scope rules from the owner brief: a supported environment or role does not
+ * mean ITS runs that client's operation. ITS supplies workforce, recruiting
+ * and — where contracted — managed operations. Nothing here states a
+ * placement record, a headcount or a client result.
+ * TODO(owner): review every description before publishing.
  */
 
-export type IndustryKey =
-  | "technology"
-  | "manufacturing"
-  | "logistics"
-  | "corporate";
-
 export const industriesHero = {
-  eyebrow: "Industries",
-  headline: ["One Operating Model,", "Four Kinds of Work."],
-  copy: "ITS works where people, process and technology meet. The engagement model is the same in every one of them; what changes is the work on the floor.",
+  /** The chip names the page; the line beside it names the four areas below. */
+  badge: { chip: "Industries", text: "Technology · Manufacturing · Logistics · Corporate" },
+  /** The headline is split so one word can carry the drawn underline. */
+  headline: { lead: "Where People, Process, and", accent: "Technology", trail: "Meet." },
+  copy: [
+    "ITS supports technology, industrial, logistics, and corporate business environments",
+    "through specialized recruiting, workforce management, and hands-on operational expertise.",
+  ],
   cta: { label: "Talk to Our Team", href: "/contact" },
-  image: "/images/who-warehouse.jpeg",
-  imageAlt: "An ITS operations floor with staged inventory and work stations",
-  callout: { value: "4", label: "areas we support" },
+  /** Real ITS photographs only — the floor, the line and the equipment ITS runs. */
+  photos: [
+    { src: "/images/who-warehouse.jpeg", alt: "Staged inventory on an operations floor ITS supports" },
+    { src: "/images/who-team.jpeg", alt: "Packing stations on a site ITS staffs" },
+    { src: "/images/its-hhp.png", alt: "The ITS mobile-device refurbishment line" },
+    { src: "/images/automation/equipment/grader.jpg", alt: "Grading equipment used on the ITS line" },
+    { src: "/images/IMG_E8933.JPG", alt: "Device testing equipment on the ITS line" },
+  ],
 };
 
-/** Section 01: where the work happens. Labels and order match /about. */
-export const industries: {
-  id: IndustryKey;
-  name: string;
-  short: string;
-  description: string;
-  support: string[];
-  solutions: { label: string; href: string }[];
-  image: string;
-  imageAlt: string;
-  /** The one card set in the accent, as the reference layout does. */
-  featured?: boolean;
-}[] = [
-  {
-    id: "technology",
-    name: "Technology & Electronics",
-    short: "Devices",
-    description:
-      "Device lifecycle operations, software and network testing, quality inspection, refurbishment, and the workforce behind them.",
-    support: [
-      "Device lifecycle and refurbishment line operations",
-      "Software, network testing and quality inspection",
-      "Engineering and IT recruiting",
-    ],
-    solutions: [
-      { label: "Managed Operations", href: "/services/operations" },
-      { label: "Automation Solutions", href: "/services/automation-solutions" },
-    ],
-    image: "/images/IMG_E8933.JPG",
-    imageAlt: "A mobile device seated in test equipment on an ITS line",
-    featured: true,
-  },
-  {
-    id: "manufacturing",
-    name: "Manufacturing & Industrial",
-    short: "Production",
-    description:
-      "Production environments, industrial equipment organizations and semiconductor businesses, supported through workforce, field service, operations and supply chain roles.",
-    support: [
-      "Production and manufacturing workforce",
-      "Semiconductor and advanced manufacturing staffing",
-      "Field service, operations and supply chain roles",
-    ],
-    solutions: [
-      { label: "Managed Operations", href: "/services/operations" },
-      { label: "Staffing & Workforce Management", href: "/services/workforce-solutions" },
-    ],
-    image: "/images/its-hhp.png",
-    imageAlt: "Assembly and verification stations across an ITS production floor",
-  },
-  {
-    id: "logistics",
-    name: "Logistics & Supply Chain",
-    short: "Warehouse",
-    description:
-      "Warehousing, distribution, inventory coordination, purchasing and logistics workforce support.",
-    support: [
-      "Warehouse, shipping and receiving associates",
-      "Inventory coordination and material handling",
-      "Purchasing and supply chain recruiting",
-    ],
-    solutions: [
-      { label: "Staffing & Workforce Management", href: "/services/workforce-solutions" },
-      { label: "Direct Placement", href: "/services/direct-hire" },
-    ],
-    image: "/images/who-warehouse.jpeg",
-    imageAlt: "Staged inventory and material handling equipment in a warehouse",
-  },
-  {
-    id: "corporate",
-    name: "Corporate & Business Services",
-    short: "Corporate",
-    description:
-      "Corporate business operations, administration, finance, HR, analytics and management support across client organizations.",
-    support: [
-      "Business administration and corporate operations",
-      "Finance, HR and analytics roles",
-      "Management and leadership recruiting",
-    ],
-    solutions: [
-      { label: "Direct Placement", href: "/services/direct-hire" },
-      { label: "Staffing & Workforce Management", href: "/services/workforce-solutions" },
-    ],
-    // TODO(owner): placeholder. No corporate or office photograph exists in the
-    // media library yet; supply one and replace this.
-    image: "/images/who-team.jpeg",
-    imageAlt: "Work stations on an ITS operations floor",
-  },
-];
+/**
+ * 01 — the operation ITS runs itself.
+ *
+ * The capability labels are names, not claims about other sectors: the
+ * detail (the twelve steps, the equipment, the measures) stays on the case
+ * study, and nothing here implies ITS operates every environment below.
+ */
+export const operationalExpertise = {
+  eyebrow: "Operational & Technical Expertise",
+  title: "Operational Expertise, Backed by Technical Know-How.",
+  copy: "ITS combines specialized workforce support with practical experience operating mobile-device refurbishment processes. Our capabilities include defined workflows, technical testing, repair, quality oversight, and applicable equipment and automation support.",
+  capabilities: [
+    "Mobile-device refurbishment operations",
+    "RF and functional testing",
+    "Repair and quality verification",
+    "Workforce and onsite coordination",
+    "Materials and process support",
+    "Equipment integration and refurbishment process automation",
+  ],
+  ctas: [
+    { label: "Explore Managed Operations", href: "/services/operations" },
+    { label: "View Refurbishment Case Study", href: "/case-studies/mobile-refurbishment" },
+  ],
+  image: "/images/IMG_E8915.JPG",
+  imageAlt: "Refurbishment machines built by ITS on the Texas line",
+};
+
+/**
+ * 01 — the four industry areas, matching the taxonomy on /about.
+ *
+ * Business environments ITS supplies and supports workforce in. The example
+ * roles are illustrative; a supported environment does not mean ITS runs
+ * that client's operation. U.S. Market Entry is a service, not an industry,
+ * so it is not a fifth tile.
+ */
+export const environments = {
+  eyebrow: "Our Industry Areas",
+  title: "Industries & Work Environments We Support",
+  copy: "From electronics production and industrial facilities to distribution operations and corporate teams, ITS connects clients with the people and operational support each environment requires.",
+  items: [
+    {
+      key: "technology",
+      title: "Technology & Electronics",
+      description:
+        "Mobile-device refurbishment and testing environments, electronics operations, quality verification, and related technical workforce support.",
+      examples:
+        "Device repair and testing technicians · QA inspectors · Software and network testing · Technical support",
+    },
+    {
+      key: "manufacturing",
+      title: "Manufacturing & Industrial",
+      description:
+        "Production, industrial equipment, semiconductor-related business environments, and the engineering, field service, and operational roles that support them.",
+      examples:
+        "Production associates · Field service engineers · Quality technicians · Operational and supply chain professionals",
+    },
+    {
+      key: "logistics",
+      title: "Logistics & Supply Chain",
+      description:
+        "Warehousing, distribution, packaging, inventory coordination, and fulfillment support across operational teams.",
+      examples:
+        "Forklift operators · Warehouse associates · Inventory control · Shipping and receiving · Packaging and kitting teams",
+    },
+    {
+      key: "corporate",
+      title: "Corporate & Business Services",
+      description:
+        "Professional staffing and direct-hire recruiting for business functions supporting U.S. organizations.",
+      examples:
+        "HR · Finance and accounting · Business and data analytics · Executive assistance · Supply chain · Management",
+    },
+  ],
+  note: "Illustrative roles and environments; specific services and availability depend on client requirements.",
+};
+
+/** 02 — the published cases, read from the case-study index so they cannot drift. */
+export const caseFeature = {
+  eyebrow: "Our Work in Practice",
+  title: "Our Work in Practice",
+  copy: "Explore examples of ITS operational expertise and workforce support across client environments.",
+  cta: { label: "View All Case Studies", href: "/case-studies" },
+};
+
+/** 04 — which model carries what. The service pages hold the detail. */
+export const engagementModels = {
+  eyebrow: "How ITS Supports Clients",
+  title: "The Right Support for the Work at Hand.",
+  copy: "Three distinct ways to work together, separated by who employs the workforce and who carries the operational result.",
+  items: [
+    {
+      key: "direct",
+      title: "Direct Placement",
+      description: "ITS finds and evaluates candidates; the client hires and manages them.",
+      cta: { label: "Explore Direct Placement", href: "/services/direct-hire" },
+    },
+    {
+      key: "staffing",
+      title: "Staffing & Workforce Management",
+      description:
+        "ITS employs and administers the workforce; the client directs daily work and operational results.",
+      cta: { label: "Explore Workforce Solutions", href: "/services/workforce-solutions" },
+    },
+    {
+      key: "managed",
+      title: "Managed Operations",
+      description:
+        "ITS manages the agreed workforce and operational execution, including defined process, quality and performance responsibilities.",
+      cta: { label: "Explore Managed Operations", href: "/services/operations" },
+    },
+  ],
+};
 
 /**
  * Section 02: the roles ITS recruits for — a summary only.
@@ -127,9 +156,9 @@ export const industries: {
  * two pages cannot drift apart.
  */
 export const recruitingExpertise = {
-  eyebrow: "Roles we recruit",
-  title: "Specialized Recruiting & Talent Expertise",
-  copy: "Professional recruiting across technical, operational, corporate and leadership functions. Where section 01 describes the floors we work on, these are the positions we fill on them.",
+  eyebrow: "Specialized Talent Across Functions",
+  title: "Specialized Talent Across Business and Technical Functions.",
+  copy: "ITS supports direct placement and workforce programs across specialized professional and operational roles.",
   items: [
     {
       key: "engineering",
@@ -169,36 +198,8 @@ export const recruitingExpertise = {
   ],
 };
 
-/** Capability chips for the scrolling row, alternating with photographs. */
-export const capabilityMarquee: ({ label: string } | { image: string; alt: string })[] = [
-  { label: "Line operations" },
-  { image: "/images/its-refurbish.png", alt: "An ITS refurbishment work station" },
-  { label: "Quality inspection" },
-  { image: "/images/who-warehouse.jpeg", alt: "Warehouse racking and staged pallets" },
-  { label: "Warehouse & material handling" },
-  { image: "/images/automation/amr-facility.jpg", alt: "An AMR robot moving materials" },
-  { label: "Engineering recruiting" },
-  { image: "/images/its-qa.png", alt: "Quality assurance checks on an ITS line" },
-  { label: "Bilingual supervision" },
-  { image: "/images/IMG_E8916.JPG", alt: "ITS-built equipment units on the floor" },
-  { label: "Equipment & automation" },
-];
-
-export const industriesBand = {
-  eyebrow: "The Same Model Everywhere",
-  title: "What Does Not Change From Floor to Floor.",
-  // Qualitative on purpose: no operating figures are published until the
-  // owner approves them. TODO(owner): approve figures to use here instead.
-  items: [
-    { key: "models", title: "Three engagement models", label: "Direct Placement, Staffing & Workforce Management, Managed Operations" },
-    { key: "scope", title: "One owner per scope", label: "Whatever we carry, we carry end to end" },
-    { key: "texas", title: "Texas base", label: "Headquartered in Plano, operating locally" },
-    { key: "bilingual", title: "Korean–English bilingual", label: "Across management and the floor" },
-  ],
-};
-
 export const industriesClosing = {
-  title: "Not sure which one you are?",
-  copy: "Most operations sit across two of these. Tell us what the floor does and we will tell you which model fits.",
-  label: "Talk to Our Team",
+  title: "Let's Discuss What Your Business Needs.",
+  copy: "Tell us about your industry, workforce requirements, or operational challenges. We'll help identify the right level of support.",
+  label: "Get in Touch",
 };

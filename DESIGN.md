@@ -144,8 +144,9 @@ These carry slide, stack, marquee or sticky behaviour the owner approved.
 Change their colour and copy, but leave their structure and motion alone:
 Home case studies (stacking), Home service gallery, the two logo marquees,
 `HoverServicesSlider`, `ServicesMosaic`, `FieldOperationsGallery`,
-`CapabilityMarquee`, `AboutCoreStrengths` and `HomeItsDifference` (both
-sticky photo columns).
+`AboutCoreStrengths` and `HomeItsDifference` (both sticky photo columns).
+(`CapabilityMarquee` was on this list until Nov 2026, when the Industries
+rebuild removed it: it repeated the same keywords without adding a fact.)
 
 The ITS Difference is a sticky photo on the left and five cards in ordinary
 vertical flow on the right. It is not a stacking section, and the owner's

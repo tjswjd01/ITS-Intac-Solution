@@ -44,14 +44,14 @@ const resourceItems: NavDropdownItem[] = [
 
 const industryItems: NavDropdownItem[] = [
   {
-    label: "Industry Overview",
-    subtext: "The sectors ITS operates in, and the work we support in each.",
+    label: "Industries",
+    subtext: "Explore the industries and workforce environments ITS supports.",
     href: "/industries",
     icon: Factory,
   },
   {
     label: "Case Studies",
-    subtext: "How ITS runs real operations, and what came of it.",
+    subtext: "See our operational experience and workforce solutions in practice.",
     href: "/case-studies",
     icon: Newspaper,
   },
