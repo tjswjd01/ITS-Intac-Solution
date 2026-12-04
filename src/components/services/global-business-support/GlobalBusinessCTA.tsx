@@ -4,6 +4,8 @@ import Link from "next/link";
 import { motion, useReducedMotion } from "framer-motion";
 import { MoveRight } from "lucide-react";
 
+import { closing } from "@/content/globalBusinessSupport";
+
 export default function GlobalBusinessCTA() {
   const prefersReducedMotion = useReducedMotion();
 
@@ -21,19 +23,18 @@ export default function GlobalBusinessCTA() {
           className="mx-auto flex max-w-[720px] flex-col items-center text-center"
         >
           <h2 className="text-[clamp(1.75rem,3.5vw,2.65rem)] font-medium leading-[1.08] tracking-[-0.04em] text-white">
-            Ready to Expand in the U.S.?
+            {closing.title}
           </h2>
 
           <p className="mt-5 text-[15px] leading-[1.8] text-white/75 md:text-base">
-            Partner with ITS for workforce setup, operational support, and
-            local business coordination.
+            {closing.copy}
           </p>
 
           <Link
-            href="/contact"
+            href={closing.cta.href}
             className="mt-8 inline-flex min-h-12 items-center gap-2 rounded-full bg-white px-7 py-3 text-[15px] font-medium text-[#13243F] shadow-[0_12px_32px_rgba(0,0,0,0.12)] transition duration-300 hover:-translate-y-px hover:bg-[#F8FAFC] hover:text-[#1C3257]"
           >
-            Schedule a Consultation
+            {closing.cta.label}
             <MoveRight className="h-4 w-4" aria-hidden />
           </Link>
         </motion.div>

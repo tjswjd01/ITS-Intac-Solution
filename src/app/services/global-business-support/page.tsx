@@ -3,10 +3,11 @@ import type { Metadata } from "next";
 import Header from "@/components/Header";
 import GlobalBusinessCTA from "@/components/services/global-business-support/GlobalBusinessCTA";
 import GlobalBusinessIntro from "@/components/services/global-business-support/GlobalBusinessIntro";
+import ExpansionStages from "@/components/services/global-business-support/ExpansionStages";
 import GlobalBusinessProcess from "@/components/services/global-business-support/GlobalBusinessProcess";
+import MarketInsights from "@/components/services/global-business-support/MarketInsights";
 import GlobalBusinessServices from "@/components/services/global-business-support/GlobalBusinessServices";
 import GlobalBusinessSupportHero from "@/components/services/global-business-support/GlobalBusinessSupportHero";
-import GlobalBusinessTrustSection from "@/components/services/global-business-support/GlobalBusinessTrustSection";
 import WhyChooseITSGlobal from "@/components/services/global-business-support/WhyChooseITSGlobal";
 
 export const metadata: Metadata = {
@@ -16,6 +17,15 @@ export const metadata: Metadata = {
   alternates: { canonical: "/services/global-business-support" },
 };
 
+/**
+ * Nov 2026: rebuilt on the owner's consolidated revision. The order is what
+ * ITS supports, the client's own stages, the practical market information,
+ * why ITS, and how an engagement starts.
+ *
+ * The "Trusted by" band is gone: its three figures — 20+ years, 1,000+
+ * workers deployed, 10+ states supported — had nothing behind them, and the
+ * revision rules them out by name.
+ */
 export default function GlobalBusinessSupportPage() {
   return (
     <main className="page-shell bg-white">
@@ -23,10 +33,13 @@ export default function GlobalBusinessSupportPage() {
 
       <GlobalBusinessSupportHero />
       <GlobalBusinessIntro />
+
       <GlobalBusinessServices />
+      <ExpansionStages />
+      <MarketInsights />
       <WhyChooseITSGlobal />
       <GlobalBusinessProcess />
-      <GlobalBusinessTrustSection />
+
       <GlobalBusinessCTA />
     </main>
   );
